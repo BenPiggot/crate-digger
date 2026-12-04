@@ -1,8 +1,11 @@
 import { type RawVersion, type RawRelease, toRelease } from "./discogs.js";
-import { 
-    normalizeCode, digitsOnly, 
-    normalizeText, missingValues,
-    runoutWords, hasAllWords,
+import {
+    normalizeCode,
+    digitsOnly,
+    normalizeText,
+    missingValues,
+    runoutWords,
+    hasAllWords,
 } from "./utils/text.js";
 
 export interface PressingClues {
@@ -177,7 +180,7 @@ export class PressingIdentifier {
         const runouts = this.getIdentifiers(c.release, "Matrix / Runout");
         if (clues.runout !== undefined && runouts.length > 0) {
             const clue = normalizeCode(clues.runout);
-            if (runouts.some((r) => hasAllWords(r, clue))){
+            if (runouts.some((r) => hasAllWords(r, clue))) {
                 result.score += this.weights.runout;
                 result.matched.push(`runout '${clues.runout}' matches`);
             } else {

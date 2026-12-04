@@ -182,9 +182,7 @@ export function formatPressingIdentification(
         if (hasRankingClues) {
             return formatNoMatchResponse(clues);
         } else {
-            const lines = [
-                `None of the pressings matched the clues provided.\n\n`,
-            ];
+            const lines = [`None of the pressings matched the clues provided.\n\n`];
             for (const match of i.matches) {
                 lines.push(`${describeMatch(match).join("\n")}`);
             }

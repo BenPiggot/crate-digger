@@ -373,3 +373,17 @@ export function toVersion(r: RawVersion): Release {
         master_id: null,
     };
 }
+
+export function releaseToVersion(r: Release): RawVersion {
+    return {
+        id: r.id,
+        title: r.title,
+        format: r.format_description ?? "",
+        major_formats: r.formats,
+        label: r.label ?? "",
+        catno: r.catno ?? "",
+        country: r.country ?? "",
+        released: r.year !== null ? String(r.year) : "",
+        resource_url: r.url ?? "",
+    };
+}

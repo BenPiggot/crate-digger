@@ -5,6 +5,7 @@ import type { Settings } from "./config.js";
 import {
     DiscogsClient,
     DiscogsError,
+    releaseToVersion,
     toRelease,
     toVersion,
     type RawVersion,
@@ -33,7 +34,7 @@ import type {
 } from "./models.js";
 import { PressingIdentifier, type Candidate, type PressingClues } from "./identify.js";
 import type { PressingMatch } from "./models.js";
-import { prefilter, PressingsIndex } from "./pressings.js";
+import { prefilter, PressingsIndex, type VersionsResult } from "./pressings.js";
 import { normalizeCode } from "./utils/text.js";
 // import { PressingsIndex } from "./pressings.js";
 
@@ -266,11 +267,9 @@ export class CrateDigger {
         };
         const { release } = await this.marketOverview(releaseId);
 
-        const rawVersions = await this.pressings.versions(
-            release.master_id ?? releaseId ?? 0,
-            opts,
-        );
-        const matching = rawVersions
+        const rawVersions = await this.versionFor(release, opts);
+
+        const matching = rawVersions.versions
             .filter((version) => this.matchesFilters(version, opts))
             .sort((a, b) => this.byInCollectionDesc(a, b));
         const candidates = matching.slice(0, this.settings.maxPressingsChecked);
@@ -314,7 +313,7 @@ export class CrateDigger {
             master_id: release.master_id,
             release_id: release.id,
             releases_for_sale: queriedReleasesForSale,
-            total_versions: rawVersions.length,
+            total_versions: rawVersions.versions.length,
             matching_versions: matching.length,
             checked: pressings.length,
             stats_failed: pressings.filter((p) => p.discogs_market === null).length,
@@ -387,5 +386,19 @@ export class CrateDigger {
         const release = await this.discogs.getRelease(target.releaseId);
         if (!release.master_id) throw new Error(`Release ${target.releaseId} has no master`);
         return release.master_id;
+    }
+
+    private async versionFor(
+        release: Release,
+        opts: { refresh?: boolean },
+    ): Promise<VersionsResult> {
+        // Implementation for fetching version for a release
+        if (release.master_id) {
+            return {
+                versions: await this.pressings.versions(release.master_id, opts),
+                noMaster: false,
+            };
+        }
+        return { versions: [releaseToVersion(release)], noMaster: true };
     }
 }

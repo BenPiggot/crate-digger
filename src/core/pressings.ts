@@ -64,6 +64,11 @@ export class PressingsIndex {
     }
 }
 
+export interface VersionsResult {
+    versions: RawVersion[];
+    noMaster: boolean;
+}
+
 export function prefilter(versions: RawVersion[], clues: PressingClues): RawVersion[] {
     return versions.filter((version) => {
         if (clues.format && !version?.format?.includes(clues.format)) return false;
