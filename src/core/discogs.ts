@@ -378,12 +378,12 @@ export function releaseToVersion(r: Release): RawVersion {
     return {
         id: r.id,
         title: r.title,
-        format: r.format_description ?? "",
+        ...(r.format_description !== null && { format: r.format_description }),
         major_formats: r.formats,
-        label: r.label ?? "",
-        catno: r.catno ?? "",
-        country: r.country ?? "",
-        released: r.year !== null ? String(r.year) : "",
-        resource_url: r.url ?? "",
+        ...(r.label !== null && { label: r.label }),
+        ...(r.catno !== null && { catno: r.catno }),
+        ...(r.country !== null && { country: r.country }),
+        ...(r.year !== null && { released: String(r.year) }),
+        ...(r.url !== null && { resource_url: r.url }),
     };
 }

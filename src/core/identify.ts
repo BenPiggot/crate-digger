@@ -61,9 +61,11 @@ export class PressingIdentifier {
     }
 
     rank(clues: PressingClues, candidates: Candidate[]): RankedCandidate[] {
-        return candidates
+        const ranked = candidates
             .map((candidate) => this.score(clues, candidate))
             .sort((a, b) => b.score - a.score);
+        console.log(ranked);
+        return ranked;
     }
 
     distinguishingCheck(
@@ -144,7 +146,6 @@ export class PressingIdentifier {
     private score(clues: PressingClues, c: Candidate): RankedCandidate {
         const result = { ...c, score: 0, matched: [] as string[], conflicts: [] as string[] };
         const r = toRelease(c.release);
-
         const check = (
             name: string,
             clue: string | undefined,
@@ -179,8 +180,7 @@ export class PressingIdentifier {
 
         const runouts = this.getIdentifiers(c.release, "Matrix / Runout");
         if (clues.runout !== undefined && runouts.length > 0) {
-            const clue = normalizeCode(clues.runout);
-            if (runouts.some((r) => hasAllWords(r, clue))) {
+            if (runouts.some((r) => hasAllWords(r, clues.runout ?? ""))) {
                 result.score += this.weights.runout;
                 result.matched.push(`runout '${clues.runout}' matches`);
             } else {

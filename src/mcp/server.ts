@@ -138,7 +138,8 @@ export function createServer(): McpServer {
                 "It returns one row per pressing, not individual copies: condition, seller and shipping for each copy " +
                 "aren't available through the Discogs API. Each row's sell_url is the Discogs page that lists those copies. " +
                 "The lowest price excludes shipping, and that copy may not ship to the buyer's country. " +
-                "To search specific sellers' inventories for individual copies, use find_copies.",
+                "To search specific sellers' inventories for individual copies, use find_copies." +
+                "If the release has no master ID, only that specific pressing will be checked.",
             inputSchema: {
                 release_id: z
                     .number()

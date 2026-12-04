@@ -1,6 +1,11 @@
-/** Catalog numbers and runouts: keep only ASCII letters and digits. "SUB BASE-50-A1" → "subbase50a1" */
+/** Catalog numbers : keep only ASCII letters and digits. "SUB BASE-50-A1" → "subbase50a1" */
 export function normalizeCode(text: string): string {
     return text.toLowerCase().replace(/[^a-z0-9]/g, "");
+}
+
+/** Runouts: keep only ASCII letters and digits. "SUB BASE-50-A1" → "subbase50a1" */
+export function normalizeRunout(text: string): string {
+    return text.toLowerCase().replace(/[^a-z0-9]/g, " ");
 }
 
 /** Barcodes: digits only. "5 022765 432501 >" → "5022765432501" */

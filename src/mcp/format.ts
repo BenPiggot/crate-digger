@@ -161,7 +161,7 @@ export function formatPressingsForSale(pressingsResult: FindPressingsForSaleResu
     if (r.pressings.length === 0) {
         return [...summary, "No pressings for sale."].join("\n");
     }
-
+    summary.push("Lowest prices exclude shipping; check sell_url for what ships to you");
     return `${summary.join("\n")}\n\n${lines.join("\n\n")}`;
 }
 

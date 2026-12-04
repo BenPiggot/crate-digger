@@ -96,6 +96,8 @@ export interface FindPressingsForSaleResult {
     checked: number;
     /** Stats requests that failed. */
     stats_failed: number;
+    /** Indicates if the release has no master ID. */
+    no_master: boolean;
 }
 
 export type FindPressingsForSaleOptions = Partial<SearchFilters> & {
@@ -267,9 +269,9 @@ export class CrateDigger {
         };
         const { release } = await this.marketOverview(releaseId);
 
-        const rawVersions = await this.versionFor(release, opts);
+        const versionResult = await this.versionsFor(release, opts);
 
-        const matching = rawVersions.versions
+        const matching = versionResult.versions
             .filter((version) => this.matchesFilters(version, opts))
             .sort((a, b) => this.byInCollectionDesc(a, b));
         const candidates = matching.slice(0, this.settings.maxPressingsChecked);
@@ -313,10 +315,11 @@ export class CrateDigger {
             master_id: release.master_id,
             release_id: release.id,
             releases_for_sale: queriedReleasesForSale,
-            total_versions: rawVersions.versions.length,
+            total_versions: versionResult.versions.length,
             matching_versions: matching.length,
             checked: pressings.length,
             stats_failed: pressings.filter((p) => p.discogs_market === null).length,
+            no_master: versionResult.noMaster
         };
     }
 
@@ -388,11 +391,10 @@ export class CrateDigger {
         return release.master_id;
     }
 
-    private async versionFor(
+    private async versionsFor(
         release: Release,
         opts: { refresh?: boolean },
     ): Promise<VersionsResult> {
-        // Implementation for fetching version for a release
         if (release.master_id) {
             return {
                 versions: await this.pressings.versions(release.master_id, opts),

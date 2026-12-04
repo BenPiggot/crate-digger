@@ -124,6 +124,7 @@ function mockListingDetails(http: ReturnType<typeof mockFetch>) {
 
 function mockPressingsForSale(http: ReturnType<typeof mockFetch>) {
     http.on("/releases/123", { ...RELEASE, master_id: 555 });
+    http.on("/releases/456", { ...RELEASE, master_id: null });
     http.on("/masters/555/versions", {
         pagination: { page: 1, pages: 1 },
         versions: [
@@ -460,5 +461,14 @@ describe("findPressingsForSale", () => {
             maxPrice: 100,
         });
         expect(pressingResult.pressings.map((p) => p.release.id)).toEqual([201]);
+    });
+
+    it("returns the release alone when the release has no master ID", async () => {
+        const http = mockFetch();
+        mockPressingsForSale(http);
+        const pressingResult = await make(http).findPressingsForSale(456, {
+            refresh: true,
+        });
+        expect(pressingResult.no_master).toBe(true);
     });
 });
