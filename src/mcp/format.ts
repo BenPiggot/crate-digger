@@ -134,9 +134,11 @@ export function formatPressingsForSale(pressingsResult: FindPressingsForSaleResu
     );
 
     const r = pressingsResult;
+
+    const masterSummaryText = r.master_id ? `Master ${r.master_id} has ${r.total_versions} versions. ` : 
+        `${r.release_id ? `Release ${r.release_id} has no master ` : ""}`;
     const summary: string[] = [
-        `Master ${r.master_id ?? "?"} has ${r.total_versions} versions. ` +
-            `Checked ${r.checked} vinyl pressings; ${r.pressings.length} have copies for sale. `,
+        `${masterSummaryText}Checked ${r.checked} pressings; ${r.pressings.length} have copies for sale. `,
     ];
 
     const asked = r.releases_for_sale > 0;

@@ -64,7 +64,7 @@ export class PressingIdentifier {
         const ranked = candidates
             .map((candidate) => this.score(clues, candidate))
             .sort((a, b) => b.score - a.score);
-        console.log(ranked);
+
         return ranked;
     }
 

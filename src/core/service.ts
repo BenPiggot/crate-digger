@@ -297,6 +297,7 @@ export class CrateDigger {
         }
 
         const forSale = pressings
+            .slice(0, opts.limit ? opts.limit : pressings.length)
             .filter((p) => (p.discogs_market?.num_for_sale ?? 0) > 0)
             .filter((p) => {
                 const lowestPrice = p.discogs_market?.lowest_price;
@@ -319,7 +320,7 @@ export class CrateDigger {
             matching_versions: matching.length,
             checked: pressings.length,
             stats_failed: pressings.filter((p) => p.discogs_market === null).length,
-            no_master: versionResult.noMaster
+            no_master: versionResult.noMaster,
         };
     }
 
@@ -341,8 +342,9 @@ export class CrateDigger {
         target: PressingTarget,
         clues: PressingClues,
     ): Promise<IdentifyPressingResult> {
-        const masterId = await this.masterIdFor(target);
-        const versions = await this.pressings.versions(masterId);
+        const release = await this.releaseFor(target);
+        const { versions, noMaster } = await this.versionsFor(release, {});
+
         const filteredVersions = prefilter(versions, clues);
 
         const candidateVersions = [...filteredVersions]
@@ -365,7 +367,7 @@ export class CrateDigger {
         const confident = this.identifier.isConfident(top);
 
         return {
-            master_id: masterId,
+            master_id: !noMaster ? release.master_id : null,
             matches: top.map((candidate) => ({
                 release: toRelease(candidate.release),
                 score: candidate.score,
@@ -384,13 +386,6 @@ export class CrateDigger {
         };
     }
 
-    private async masterIdFor(target: PressingTarget): Promise<number> {
-        if ("masterId" in target) return target.masterId;
-        const release = await this.discogs.getRelease(target.releaseId);
-        if (!release.master_id) throw new Error(`Release ${target.releaseId} has no master`);
-        return release.master_id;
-    }
-
     private async versionsFor(
         release: Release,
         opts: { refresh?: boolean },
@@ -402,5 +397,13 @@ export class CrateDigger {
             };
         }
         return { versions: [releaseToVersion(release)], noMaster: true };
+    }
+
+    private async releaseFor(target: PressingTarget): Promise<Release> {
+        if ("releaseId" in target) {
+            return await this.discogs.getRelease(target.releaseId);
+        }
+        return await this.discogs.getRelease(target.masterId);
+    
     }
 }

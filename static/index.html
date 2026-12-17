@@ -346,7 +346,6 @@
     <div class="summary">
       <div><span>Release</span><b>${esc(r.artist)} – ${esc(r.title)}</b>
         <span>${esc([r.year, r.country, r.label, r.catno].filter(Boolean).join(" · "))}</span></div>
-      <div><span>Copies found</span><b>${data.count}</b><span>${data.sellers_searched.length} seller${data.sellers_searched.length === 1 ? "" : "s"}${data.ebay_configured ? " + eBay" : ""}</span></div>
       <div><span>All of Discogs</span><b>${m.num_for_sale}</b><span>from ${money(m.lowest_price, m.currency)}</span></div>
     </div>
     <div class="scans">${data.sellers_searched

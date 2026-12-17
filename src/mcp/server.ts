@@ -179,10 +179,6 @@ export function createServer(): McpServer {
                     .max(100)
                     .default(50)
                     .describe("The maximum number of pressings to return."),
-                with_details: z
-                    .boolean()
-                    .default(true)
-                    .describe("Whether to include detailed information for each pressing."),
             },
         },
         safe(
@@ -194,7 +190,6 @@ export function createServer(): McpServer {
                 year,
                 refresh,
                 limit,
-                with_details,
             }) => {
                 const data = await digger.findPressingsForSale(release_id, {
                     maxPrice: max_price,
@@ -203,7 +198,6 @@ export function createServer(): McpServer {
                     released: year,
                     refresh,
                     limit,
-                    withDetails: with_details,
                 });
                 return formatPressingsForSale(data);
             },
