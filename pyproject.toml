@@ -1,7 +1,7 @@
 [project]
 name = "crate-digger"
 version = "0.1.0"
-description = "Find every copy of a specific vinyl pressing for sale: Discogs for identification, eBay for live listings. Ships as an MCP server and a small web UI."
+description = "Find every copy of a specific vinyl pressing for sale: Discogs for identification and live listings. Ships as an MCP server and a small web UI."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }

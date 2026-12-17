@@ -342,8 +342,17 @@ export class CrateDigger {
         target: PressingTarget,
         clues: PressingClues,
     ): Promise<IdentifyPressingResult> {
-        const release = await this.releaseFor(target);
-        const { versions, noMaster } = await this.versionsFor(release, {});
+        let versions: VersionsResult["versions"];
+        let masterId: number | null;
+        if ("releaseId" in target) {
+            const release = await this.releaseFor(target);
+            const result = await this.versionsFor(release, {});
+            versions = result.versions;
+            masterId = result.noMaster ? null : (release.master_id ?? null);
+        } else {
+            versions = await this.pressings.versions(target.masterId, {});
+            masterId = target.masterId;
+        }
 
         const filteredVersions = prefilter(versions, clues);
 
@@ -367,7 +376,7 @@ export class CrateDigger {
         const confident = this.identifier.isConfident(top);
 
         return {
-            master_id: !noMaster ? release.master_id : null,
+            master_id: masterId,
             matches: top.map((candidate) => ({
                 release: toRelease(candidate.release),
                 score: candidate.score,
@@ -399,11 +408,7 @@ export class CrateDigger {
         return { versions: [releaseToVersion(release)], noMaster: true };
     }
 
-    private async releaseFor(target: PressingTarget): Promise<Release> {
-        if ("releaseId" in target) {
-            return await this.discogs.getRelease(target.releaseId);
-        }
-        return await this.discogs.getRelease(target.masterId);
-    
+    private async releaseFor(target: { releaseId: number }): Promise<Release> {
+        return await this.discogs.getRelease(target.releaseId);
     }
 }
