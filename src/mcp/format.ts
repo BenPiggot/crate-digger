@@ -141,7 +141,7 @@ export function formatPressingsForSale(pressingsResult: FindPressingsForSaleResu
         ? `Master ${r.master_id} has ${r.total_versions} versions. `
         : `${r.release_id ? `Release ${r.release_id} has no master ` : ""}`;
     const summary: string[] = [
-        `${masterSummaryText}Checked ${r.checked} pressings; ${r.pressings.length} have copies for sale. `,
+        `${masterSummaryText}Checked ${r.checked} pressings; ${filterCopiesForSale(r.pressings)}`,
     ];
 
     const asked = r.releases_for_sale > 0;
@@ -276,4 +276,9 @@ function describeMatch(m: PressingMatch): string[] {
 
 function formatCopiesForSale(p: PressingForSale): string {
     return `Copies for sale: ${p.discogs_market?.num_for_sale ?? "?"} | Lowest price: ${p.discogs_market?.lowest_price ?? "?"} ${p.discogs_market?.currency ?? ""}`;
+}
+
+function filterCopiesForSale(pressings: PressingForSale[]): string {
+    const forSale = pressings.filter((p) => (p.discogs_market?.num_for_sale ?? 0) > 0);
+    return `${forSale.length} have copies for sale.`;
 }

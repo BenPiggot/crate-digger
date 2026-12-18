@@ -297,7 +297,6 @@ export class CrateDigger {
         }
 
         const forSale = pressings
-            .slice(0, opts.limit ? opts.limit : pressings.length)
             .filter((p) => {
                 const lowestPrice = p.discogs_market?.lowest_price;
                 return (
@@ -308,8 +307,12 @@ export class CrateDigger {
                 (a, b) =>
                     (a.discogs_market?.lowest_price ?? Infinity) -
                     (b.discogs_market?.lowest_price ?? Infinity),
-            );
-        const queriedReleasesForSale = forSale.filter((p) => p.release.id === releaseId).length;
+            )
+            .slice(0, opts.limit ? opts.limit : pressings.length);
+
+        const queriedReleasesForSale = forSale.filter(
+            (p) => p.release.id === releaseId && (p.discogs_market?.num_for_sale ?? 0) > 0,
+        ).length;
         return {
             pressings: forSale,
             master_id: release.master_id,
