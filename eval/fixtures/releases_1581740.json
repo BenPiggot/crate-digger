@@ -1,0 +1,222 @@
+{
+    "value": {
+        "id": 1581740,
+        "status": "Accepted",
+        "year": 1990,
+        "resource_url": "https://api.discogs.com/releases/1581740",
+        "uri": "https://www.discogs.com/release/1581740-Joey-Beltram-Beltram-Vol-1",
+        "artists": [
+            {
+                "name": "Joey Beltram",
+                "anv": "",
+                "join": "",
+                "role": "",
+                "tracks": "",
+                "id": 891,
+                "resource_url": "https://api.discogs.com/artists/891",
+                "thumbnail_url": "https://i.discogs.com/gwFzUSX6cBprusjhFT4Hnwfx3RUP4568_fKlzeJLnM4/rs:fit/g:sm/q:90/h:600/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg5MS0x/MzA5Mjc0NzkyLmpw/ZWc.jpeg"
+            }
+        ],
+        "artists_sort": "Joey Beltram",
+        "labels": [
+            {
+                "name": "R & S Records",
+                "catno": "RS 926",
+                "entity_type": "1",
+                "entity_type_name": "Label",
+                "id": 245,
+                "resource_url": "https://api.discogs.com/labels/245",
+                "thumbnail_url": "https://i.discogs.com/_N2CVV8Zx5dgxcfBExsvfC7yHaXzr5KTnwwQSRTwJHQ/rs:fit/g:sm/q:90/h:600/w:382/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI0NS0x/NjEyNTM1NDYzLTI4/NjUuanBlZw.jpeg"
+            }
+        ],
+        "series": [],
+        "companies": [
+            {
+                "name": "Foon",
+                "catno": "",
+                "entity_type": "30",
+                "entity_type_name": "Lacquer Cut At",
+                "id": 213793,
+                "resource_url": "https://api.discogs.com/labels/213793",
+                "thumbnail_url": "https://i.discogs.com/AHNxytfxcHfxTen1f-WIqRyN8a1fMeDij-71ZtEJmAs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxMzc5/My0xNjE0NTU4NTIx/LTUxNjguanBlZw.jpeg"
+            }
+        ],
+        "formats": [
+            {
+                "name": "Vinyl",
+                "qty": "1",
+                "descriptions": ["12\"", "45 RPM", "Misprint"],
+                "text": "White Info Side Label"
+            }
+        ],
+        "data_quality": "Needs Vote",
+        "community": {
+            "have": 80,
+            "want": 765,
+            "rating": { "count": 19, "average": 4.16 },
+            "submitter": {
+                "username": "BiOP",
+                "resource_url": "https://api.discogs.com/users/BiOP"
+            },
+            "contributors": [
+                { "username": "BiOP", "resource_url": "https://api.discogs.com/users/BiOP" },
+                {
+                    "username": "Fantasmagor",
+                    "resource_url": "https://api.discogs.com/users/Fantasmagor"
+                },
+                { "username": "mayday", "resource_url": "https://api.discogs.com/users/mayday" },
+                { "username": "djindio", "resource_url": "https://api.discogs.com/users/djindio" },
+                {
+                    "username": "Gabbahead",
+                    "resource_url": "https://api.discogs.com/users/Gabbahead"
+                },
+                { "username": "dub_e_72", "resource_url": "https://api.discogs.com/users/dub_e_72" }
+            ],
+            "data_quality": "Needs Vote",
+            "status": "Accepted"
+        },
+        "format_quantity": 1,
+        "date_added": "2008-12-23T03:40:32-08:00",
+        "date_changed": "2021-05-19T11:51:22-07:00",
+        "num_for_sale": 1,
+        "lowest_price": 64.09,
+        "master_id": 27621,
+        "master_url": "https://api.discogs.com/masters/27621",
+        "title": "Beltram Vol. 1",
+        "country": "Belgium",
+        "released": "1990",
+        "notes": "Recorded & mixed at the R&S Laboratories Ghent/Belgium. \r\nTrack A1 recorded & mixed at On-One Studio's New York. \r\nP & © R & S Records. Made In Belgium. \r\nMastered at Foon Mastering.\r\n\r\nMisprint that was pressed with the wrong (red) label on the A \"Black Side\".\r\n\r\nRunout etchings:\r\nThe last digit of 926 in the etching is a 5 changed into a 6 on both sides.\r\n\r\nThere is also a visible \"stamped etching\", not in the runout grooves, but under the label that appears to read \"APOLLO\" on both sides.\r\n\r\nImages of cover: cover on the left is from this record, cover on the right is from the record where draft is copied from, differences in color strenght and sharpness of text are very clearly. Cover of WHITE/RED label is much sharper in text and colors are much stronger and deeper.\r\n\r\nInfo label side doesn't have the vertical rectangle behind the logo.\r\n",
+        "released_formatted": "1990",
+        "identifiers": [
+            {
+                "type": "Matrix / Runout",
+                "value": "RS 926 • A1 FOON MASTERING",
+                "description": "A-side run-out"
+            },
+            { "type": "Matrix / Runout", "value": "RS 926 - B1", "description": "B-side run-out" },
+            { "type": "Rights Society", "value": "SABAM" }
+        ],
+        "videos": [
+            {
+                "uri": "https://www.youtube.com/watch?v=lk16KZTzVUo",
+                "title": "Joey Beltram - Energy Flash (1990)",
+                "description": "R&S Records",
+                "duration": 353,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=llYNLC9uP48",
+                "title": "Joey Beltram - Jazz 3033 [RS 926]",
+                "description": "Joey Beltram – Beltram Vol. 1\nLabel: R & S Records – RS 926\nFormat: Vinyl, 12\", 45 RPM, Gray Info Side Label\nCountry: Belgium\nReleased: 1990\nGenre: Electronic\nStyle: Breakbeat, Techno\n\nSuport the artist and buy the track\nhttps://www.discogs.com/master/276",
+                "duration": 211,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=zIyihBp8z90",
+                "title": "Joey Beltram - Subsonic Trance [RS 926]",
+                "description": "Joey Beltram – Beltram Vol. 1\nLabel: R & S Records – RS 926\nFormat: Vinyl, 12\", 45 RPM, Gray Info Side Label\nCountry: Belgium\nReleased: 1990\nGenre: Electronic\nStyle: Breakbeat, Techno\n\nSuport the artist and buy the track\nhttps://www.discogs.com/master/276",
+                "duration": 293,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=tGuQOArd7RA",
+                "title": "Joey Beltram - Psycho Bass [RS 926]",
+                "description": "Joey Beltram – Beltram Vol. 1\nLabel: R & S Records – RS 926\nFormat: Vinyl, 12\", 45 RPM, Gray Info Side Label\nCountry: Belgium\nReleased: 1990\nGenre: Electronic\nStyle: Breakbeat, Techno\n\nSuport the artist and buy the track\nhttps://www.discogs.com/master/276",
+                "duration": 301,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=gFEr8retE1A",
+                "title": "Joey Beltram - Energy Flash [RS 926]",
+                "description": "Joey Beltram – Beltram Vol. 1\nLabel: R & S Records – RS 926\nFormat: Vinyl, 12\", 45 RPM, Gray Info Side Label\nCountry: Belgium\nReleased: 1990\nGenre: Electronic\nStyle: Breakbeat, Techno\n\nSuport the artist and buy the track\nhttps://www.discogs.com/master/276",
+                "duration": 351,
+                "embed": true
+            }
+        ],
+        "genres": ["Electronic"],
+        "styles": ["Breakbeat", "Techno", "Acid"],
+        "tracklist": [
+            { "position": "", "type_": "heading", "title": "Black Side:", "duration": "" },
+            {
+                "position": "A1",
+                "type_": "track",
+                "title": "Energy Flash",
+                "extraartists": [
+                    {
+                        "name": "Joey Beltram",
+                        "anv": "",
+                        "join": "",
+                        "role": "Recorded By, Mixed By",
+                        "tracks": "",
+                        "id": 891,
+                        "resource_url": "https://api.discogs.com/artists/891"
+                    }
+                ],
+                "duration": "5:43"
+            },
+            { "position": "A2", "type_": "track", "title": "Jazz 3033", "duration": "3:28" },
+            { "position": "", "type_": "heading", "title": "This Side:", "duration": "" },
+            { "position": "B1", "type_": "track", "title": "Subsonic Trance", "duration": "4:48" },
+            { "position": "B2", "type_": "track", "title": "Psycho Bass", "duration": "5:00" }
+        ],
+        "extraartists": [
+            {
+                "name": "Joey Beltram",
+                "anv": "",
+                "join": "",
+                "role": "Producer, Written-By",
+                "tracks": "",
+                "id": 891,
+                "resource_url": "https://api.discogs.com/artists/891"
+            },
+            {
+                "name": "Per Martinsen",
+                "anv": "Per M. (The Alien)",
+                "join": "",
+                "role": "Programmed By, Engineer",
+                "tracks": "",
+                "id": 52170,
+                "resource_url": "https://api.discogs.com/artists/52170"
+            }
+        ],
+        "images": [
+            {
+                "type": "primary",
+                "uri": "https://i.discogs.com/BUB0lh-yGG6U3Tp7xsi7oFDxXheliQDkLfA6RzZL7HM/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE3/NDAtMTIzMDAzMjUx/OC5qcGVn.jpeg",
+                "resource_url": "https://i.discogs.com/BUB0lh-yGG6U3Tp7xsi7oFDxXheliQDkLfA6RzZL7HM/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE3/NDAtMTIzMDAzMjUx/OC5qcGVn.jpeg",
+                "uri150": "https://i.discogs.com/RoUFTvg9IftuHw1KvhGbproM3BudU4guxMwPhmKvq8M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE3/NDAtMTIzMDAzMjUx/OC5qcGVn.jpeg",
+                "width": 594,
+                "height": 600
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/-PwqgxxiRjBwkQO_RpjeC_fjOC_5g9jTBDIf7VPmcds/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE3/NDAtMTIzMDAzMjUz/NC5qcGVn.jpeg",
+                "resource_url": "https://i.discogs.com/-PwqgxxiRjBwkQO_RpjeC_fjOC_5g9jTBDIf7VPmcds/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE3/NDAtMTIzMDAzMjUz/NC5qcGVn.jpeg",
+                "uri150": "https://i.discogs.com/ijPAnFqHMaoYA4qrGNfprO_sR4jmI1dlHwLkcP9klvc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE3/NDAtMTIzMDAzMjUz/NC5qcGVn.jpeg",
+                "width": 594,
+                "height": 600
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/AeZoSLyZzepUvVh9erWPlYnXGcpDQdIVDYF6zUsVxvw/rs:fit/g:sm/q:90/h:302/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE3/NDAtMTIzMDAzMjU0/OS5qcGVn.jpeg",
+                "resource_url": "https://i.discogs.com/AeZoSLyZzepUvVh9erWPlYnXGcpDQdIVDYF6zUsVxvw/rs:fit/g:sm/q:90/h:302/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE3/NDAtMTIzMDAzMjU0/OS5qcGVn.jpeg",
+                "uri150": "https://i.discogs.com/Bh6u15hNMHR2xeBKdNOe8rqZfSUsu-W0wV1KapxRyms/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE3/NDAtMTIzMDAzMjU0/OS5qcGVn.jpeg",
+                "width": 600,
+                "height": 302
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/j7sAWhCSe1a9CB5RgN6N5MueyXQCxA3QdG-JagCRNOY/rs:fit/g:sm/q:90/h:296/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE3/NDAtMTIzMDAzMjU2/MS5qcGVn.jpeg",
+                "resource_url": "https://i.discogs.com/j7sAWhCSe1a9CB5RgN6N5MueyXQCxA3QdG-JagCRNOY/rs:fit/g:sm/q:90/h:296/w:599/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE3/NDAtMTIzMDAzMjU2/MS5qcGVn.jpeg",
+                "uri150": "https://i.discogs.com/1cJYVSEbkBRP8jeOu9IiqDXTP597TWKOmSat9n8rF4Q/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE3/NDAtMTIzMDAzMjU2/MS5qcGVn.jpeg",
+                "width": 599,
+                "height": 296
+            }
+        ],
+        "thumb": "https://i.discogs.com/RoUFTvg9IftuHw1KvhGbproM3BudU4guxMwPhmKvq8M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE1ODE3/NDAtMTIzMDAzMjUx/OC5qcGVn.jpeg",
+        "estimated_weight": 230,
+        "blocked_from_sale": false,
+        "is_offensive": false
+    },
+    "fetched_at": 1797498156982
+}

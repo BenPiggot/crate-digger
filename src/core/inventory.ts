@@ -170,12 +170,24 @@ export class InventoryIndex {
                     error: `Refresh failed, using older scan: ${e.message}`,
                 };
             }
+            if (listings.length > 0) {
+                const partialScan: SellerScan = {
+                    seller,
+                    listings,
+                    fetchedAt: Date.now(),
+                    fromCache: false,
+                    truncated: true,
+                    error: `Scan stopped early: ${e.message}`,
+                };
+                await this.save(partialScan);
+                return partialScan;
+            }
             return {
                 seller,
                 listings: [],
                 fetchedAt: Date.now(),
                 fromCache: false,
-                truncated: false,
+                truncated: true,
                 error: e.message,
             };
         }

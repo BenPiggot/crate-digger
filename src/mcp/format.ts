@@ -1,6 +1,14 @@
+import type { PressingClues } from "../core/identify.js";
 import type { SellerScanSummary } from "../core/listing-source.js";
-import type { Copy, MarketStats, Release, ReleaseSearchResult } from "../core/models.js";
-import type { FindPressingsForSaleResult } from "../core/service.js";
+import type {
+    Copy,
+    MarketStats,
+    PressingForSale,
+    PressingMatch,
+    Release,
+    ReleaseSearchResult,
+} from "../core/models.js";
+import type { FindPressingsForSaleResult, IdentifyPressingResult } from "../core/service.js";
 
 export function formatReleases(releases: ReleaseSearchResult[]): string {
     if (releases.length === 0) {
@@ -116,31 +124,28 @@ export function formatCopyDetails(copy: Copy): string {
 
 export function formatPressingsForSale(pressingsResult: FindPressingsForSaleResult): string {
     const pressings = pressingsResult.pressings;
-    console.error(`Pressings for sale: ${pressings.length}`);
-    console.error(`Total versions: ${pressingsResult.total_versions}`);
-    console.error(`Matching versions: ${pressingsResult.matching_versions}`);
-    console.error(`Checked pressings: ${pressingsResult.checked}`);
-    console.error(`Stats failed: ${pressingsResult.stats_failed}`);
-    console.error(`Releases for sale: ${pressingsResult.releases_for_sale}`);
-    console.error(`Release ID: ${pressingsResult.release_id}`);
     const lines = pressings.map((p) =>
         [
+            p.discogs_market?.num_for_sale === 0 ? "Checked: none for sale." : "",
             `Release ID: ${p.release.id}`,
             `Label: ${p.release.label ?? "?"} | Catno: ${p.release.catno ?? "?"}`,
             `Country: ${p.release.country ?? "?"} | Year: ${p.release.year ?? "?"} | Format: ${[...p.release.formats, p.release.format_description].filter(Boolean).join(", ")}`,
-            `Copies for sale: ${p.discogs_market?.num_for_sale ?? "?"} | Lowest price: ${p.discogs_market?.lowest_price ?? "?"} ${p.discogs_market?.currency ?? ""}`,
+            p.discogs_market?.num_for_sale ? formatCopiesForSale(p) : "",
             `Link: ${p.sell_url}`,
         ].join("\n"),
     );
 
     const r = pressingsResult;
+
+    const masterSummaryText = r.master_id
+        ? `Master ${r.master_id} has ${r.total_versions} versions. `
+        : `${r.release_id ? `Release ${r.release_id} has no master ` : ""}`;
     const summary: string[] = [
-        `Master ${r.master_id ?? "?"} has ${r.total_versions} versions. ` +
-            `Checked ${r.checked} vinyl pressings; ${r.pressings.length} have copies for sale. `,
+        `${masterSummaryText}Checked ${r.checked} pressings; ${r.pressings.length} have copies for sale. `,
     ];
 
     const asked = r.releases_for_sale > 0;
-    console.error(`Releases for sale: ${r.releases_for_sale}`);
+
     summary.push(
         asked
             ? `Release ${r.release_id} (the one you asked about) has copies for sale.`
@@ -161,6 +166,114 @@ export function formatPressingsForSale(pressingsResult: FindPressingsForSaleResu
     if (r.pressings.length === 0) {
         return [...summary, "No pressings for sale."].join("\n");
     }
-
+    summary.push("Lowest prices exclude shipping; check sell_url for what ships to you");
     return `${summary.join("\n")}\n\n${lines.join("\n\n")}`;
+}
+
+export function formatPressingIdentification(
+    identification: IdentifyPressingResult,
+    clues: PressingClues,
+): string {
+    const i = identification;
+
+    if (i.matching_versions === 0) {
+        return formatNoMatchResponse(clues);
+    }
+
+    if (i?.matches[0] && i.matches[0].score <= 0) {
+        const hasRankingClues = [clues.catno, clues.barcode, clues.runout, clues.details].some(
+            (c) => c !== undefined,
+        );
+        if (hasRankingClues) {
+            return formatNoMatchResponse(clues);
+        } else {
+            const lines = [`None of the pressings matched the clues provided.\n\n`];
+            for (const match of i.matches) {
+                lines.push(`${describeMatch(match).join("\n")}`);
+            }
+            lines.push(
+                `Double-check the catalog number and runout, or the record may belong to a different master.`,
+            );
+            return lines.join("\n");
+        }
+    }
+
+    const summary = `Master ${i.master_id}: ${i.total_versions} versions, ${i.matching_versions} after filters, ${i.checked} checked.`;
+
+    if (i.confident) {
+        const r = i.matches[0]?.release;
+        const conflicts = i.matches[0]?.conflicts ?? [];
+        const matched = i.matches[0]?.matched ?? [];
+        const lines = [
+            summary,
+            `Most likely: ${r?.id ?? ""} (clear match)\n`,
+            describeMatch(i.matches[0]!).join("\n"),
+        ];
+        if (matched.length > 0) lines.push(`  Matched: ${matched.join("; ")}`);
+        if (conflicts.length > 0) lines.push(`  Conflicts: ${conflicts.join("; ")}`);
+        lines.push(r?.url ?? "");
+
+        if (i.matches.length > 1) {
+            const runnerUp = i.matches[1]?.release;
+            lines.push(
+                `Runner-up: ${runnerUp?.id ?? ""}, ${runnerUp?.label ?? "?"} ${runnerUp?.catno ?? "?"} (${runnerUp?.country ?? "?"} ${runnerUp?.year ?? "?"}), [score: ${i.matches[1]?.score ?? "?"} vs ${i.matches[0]?.score ?? "?"}]`,
+            );
+        }
+        return lines.join("\n");
+    }
+
+    if (!i.confident && i.next_check) {
+        const lines = [summary, `Not sure yet. Two pressings are close matches.`];
+
+        lines.push(`1: ${describeMatch(i.matches[0]!).join("\n")}`);
+        lines.push(`2: ${describeMatch(i.matches[1]!).join("\n")}`);
+
+        lines.push(`Next check: ${i.next_check ?? "?"}`);
+        return lines.join("\n");
+    }
+
+    const lines = [
+        `Discogs' data doesn't show a difference between the candidates that you could check on the record.`,
+        `Compare your copy with the photos on each Discogs page\n\n`,
+        `Top Candidates:`,
+    ];
+
+    lines.push(`1: ${describeMatch(i.matches[0]!).join("\n")}`);
+    lines.push(`2: ${describeMatch(i.matches[1]!).join("\n")}`);
+    return lines.join("\n");
+}
+
+function formatNoMatchResponse(clues: PressingClues, i?: IdentifyPressingResult): string {
+    const parts = [
+        clues.format ?? "vinyl", // the prefilter's default
+        clues.country === undefined ? null : `from ${clues.country}`,
+        clues.year === undefined ? null : `in ${clues.year}`,
+    ].filter((p) => p !== null);
+
+    const loosen = [
+        clues.country === undefined ? null : "country",
+        clues.year === undefined ? null : "year",
+    ].filter((p) => p !== null);
+
+    return [
+        `None of the ${i?.matching_versions} pressings found for ${parts.join(" ")} .`,
+        loosen.length > 0 ? `Try without the ${loosen.join(" or ")}.` : "",
+    ]
+        .filter(Boolean)
+        .join("\n");
+}
+
+function describeMatch(m: PressingMatch): string[] {
+    const r = m.release;
+    return [
+        `${r.id}: ${r.label ?? "?"} ${r.catno ?? "?"} (${r.country ?? "?"}, ${r.year ?? "?"}), ${r.formats.join(", ")}`,
+        ...(m.matched.length > 0 ? [`  Matched: ${m.matched.join("; ")}`] : []),
+        ...(m.conflicts.length > 0 ? [`  Conflicts: ${m.conflicts.join("; ")}`] : []),
+        ...(r.runouts.length > 0 ? [`  Runouts: ${r.runouts.join(", ")}`] : []),
+        ...(r.url !== null ? [`  ${r.url}`] : []),
+    ];
+}
+
+function formatCopiesForSale(p: PressingForSale): string {
+    return `Copies for sale: ${p.discogs_market?.num_for_sale ?? "?"} | Lowest price: ${p.discogs_market?.lowest_price ?? "?"} ${p.discogs_market?.currency ?? ""}`;
 }

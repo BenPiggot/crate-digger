@@ -4,7 +4,7 @@ Find copies of a **specific vinyl pressing** for sale on Discogs: which pressing
 
 crate-digger runs two ways from the same TypeScript core:
 
-- **MCP server**: tools an LLM (Claude Desktop, Claude Code, or any MCP client) can call, e.g. _"Which pressings of Remarc's 'R.I.P. / Ice Cream & Syrup' are for sale?"_
+- **MCP server**: tools an LLM (Claude Desktop, Claude Code, or any MCP client) can call, e.g. _"Which pressings of Remarc's 'R.I.P. / Ice Cream & Syrup' are for sale?"_ or _"My copy has an orange label and 'BSK 3010' in the runout: which pressing is it?"_
 - **Web UI**: a small local page. Search for a record, pick the exact pressing, and get a sortable table of copies from your chosen sellers.
 
 ![crate-digger web UI, shown with sample data](screenshot.png)
@@ -19,6 +19,13 @@ crate-digger runs two ways from the same TypeScript core:
                                                          │     1. filter by format (vinyl by default), country, year
                                                          │     2. check the most common pressings first (capped)
                                                          │     3. marketplace stats per pressing: copies for sale, lowest price
+                                                         │
+ identify_pressing ──────────────────────────────────────┤
+                                                         ├─► the release's master ──► every version (pressing)
+                                                         │     1. drop versions that conflict with format, country or year
+                                                         │     2. fetch each remaining release's identifiers (most common first, capped)
+                                                         │     3. score catno, barcode, runout and other details, allowing for misreadings
+                                                         │     4. best match, or the top candidates and what to check to tell them apart
                                                          │
  find_copies ────────────────────────────────────────────┤
                                                          ├─► Discogs marketplace stats (count, lowest price)
@@ -39,7 +46,7 @@ Along the way:
 
 - **Exact pressings only.** Inventory listings are tied to a Discogs release ID, so there's no fuzzy matching.
 - **Rate-limit aware.** Requests are spaced to stay under Discogs' 60/minute limit, and 429 responses are retried with backoff.
-- **Cached.** Seller inventory scans (12 hours), version lists (24 hours) and marketplace stats (3 hours) are saved to disk and reused, so repeat searches are fast. All lifetimes are configurable.
+- **Cached.** Seller inventory scans (12 hours), version lists (24 hours), full release details (24 hours) and marketplace stats (3 hours) are saved to disk and reused, so repeat searches are fast. All lifetimes are configurable.
 - **Resilient.** An unknown seller, a failed refresh or a failed stats request is reported in the results and doesn't stop the search. Stale cached data is used if a refresh fails.
 
 ## Setup
@@ -58,9 +65,9 @@ npm run build
 | `DISCOGS_TOKEN`                                                 | **Required.** discogs.com → Settings → Developers → _Generate new token_                                     |
 | `DISCOGS_SELLERS`                                               | Default sellers to search, comma-separated Discogs usernames. You can also pass sellers per search.          |
 | `CURRENCY`                                                      | Currency for prices (default `USD`)                                                                          |
-| `INVENTORY_TTL_HOURS`, `VERSIONS_TTL_HOURS`, `STATS_TTL_HOURS`  | Cache lifetimes for seller inventories (default 12), version lists (default 24) and marketplace stats (default 3) |
+| `INVENTORY_TTL_HOURS`, `VERSIONS_TTL_HOURS`, `RELEASES_TTL_HOURS`, `STATS_TTL_HOURS` | Cache lifetimes for seller inventories (default 12), version lists (default 24), release details (default 24) and marketplace stats (default 3) |
 | `MAX_INVENTORY_PAGES`                                           | Scan cap per seller (default 100 pages = 10,000 listings)                                                    |
-| `MAX_PRESSINGS_CHECKED`                                         | How many pressings `find_pressings_for_sale` checks, most common first (default 25)                          |
+| `MAX_PRESSINGS_CHECKED`                                         | How many pressings `find_pressings_for_sale` and `identify_pressing` check, most common first (default 25)   |
 | `CACHE_DIR`                                                     | Cache location (default `~/.cache/crate-digger`)                                                             |
 | `USER_AGENT`                                                    | User agent sent to Discogs                                                                                   |
 | `PORT`                                                          | Port for the web UI (default 8000)                                                                           |
@@ -122,6 +129,7 @@ npx @modelcontextprotocol/inspector node --env-file-if-exists=.env dist/mcp.js
 | `get_market_overview(release_id)`                                       | Release details + Discogs copies-for-sale count and lowest price                                                                                                         |
 | `find_pressings_for_sale(release_id, format, country, year, max_price)` | Every pressing of the release's album with copies for sale: count, lowest price and a link to the copies on Discogs. Vinyl by default; reports how many pressings were checked |
 | `find_copies(release_id, sellers, max_price, refresh)`                  | Copies of the exact pressing from the chosen sellers: price, media/sleeve grading, ships-from, seller rating, shipping policy, link                                      |
+| `identify_pressing(master_id \| release_id, format, country, year, label, catno, barcode, runout, details)` | Work out which exact pressing a physical record is from what's printed or etched on it. Returns the match, or the closest candidates and a check that tells them apart |
 | `refresh_seller_inventories(sellers)`                                   | Rescan sellers now to warm the cache                                                                                                                                     |
 | `get_copy_details(item_id)`                                             | Full details for one Discogs listing                                                                                                                                     |
 
@@ -141,6 +149,8 @@ src/
     discogs.ts         Discogs API client (rate limiting, retries, pagination)
     inventory.ts       seller inventory scanning + on-disk cache
     pressings.ts       a master's versions and per-pressing market stats
+    identify.ts        pressing identification: clue matching, ranking, distinguishing checks
+    utils/text.ts      text normalization for fuzzy matching (catno, barcode, runout)
     cache.ts           generic on-disk cache with expiry
     listing-source.ts  interface for places copies come from
     service.ts         orchestration (CrateDigger), shared by both front ends
@@ -158,7 +168,8 @@ tests/               Vitest tests
 
 - `find_copies` searches only the sellers you choose, not all of Discogs. Per-copy details for every seller aren't available through the API, so `find_pressings_for_sale` links to the Discogs page for individual copies.
 - The lowest price excludes shipping, and the cheapest copy may not ship to you. Shipping depends on the buyer's location, so crate-digger shows each seller's shipping policy rather than a single number.
-- Planned (see [PLAN.md](PLAN.md)): identifying the exact pressing from a description of the record (label details, matrix/runout etchings) and a chat panel in the web UI that answers questions using these tools.
+- `identify_pressing` checks up to `MAX_PRESSINGS_CHECKED` versions after filtering, so on albums with many pressings the right one can be missed if the format, country or year clues are left out. It's available through the MCP server only, not yet in the web UI.
+- Planned (see [PLAN.md](PLAN.md)): a chat panel in the web UI that answers questions using these tools.
 - Ideas: price-drop alerts for a wantlist, suggesting sellers from a release's past listings, currency conversion, deploying the UI.
 
 ## License

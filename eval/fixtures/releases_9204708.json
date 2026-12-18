@@ -1,0 +1,207 @@
+{
+    "value": {
+        "id": 9204708,
+        "status": "Accepted",
+        "year": 2016,
+        "resource_url": "https://api.discogs.com/releases/9204708",
+        "uri": "https://www.discogs.com/release/9204708-Sex-Pistols-Never-Mind-The-Bollocks-Heres-The-Sex-Pistols",
+        "artists": [
+            {
+                "name": "Sex Pistols",
+                "anv": "",
+                "join": "",
+                "role": "",
+                "tracks": "",
+                "id": 31753,
+                "resource_url": "https://api.discogs.com/artists/31753",
+                "thumbnail_url": "https://i.discogs.com/l7HeBh9CTjT6vdRh62zDC7dG6QyscBnGxjgj0alzCJY/rs:fit/g:sm/q:90/h:383/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMxNzUz/LTE1Mjc5NDg3MDEt/NTQxNC5qcGVn.jpeg"
+            }
+        ],
+        "artists_sort": "Sex Pistols",
+        "labels": [
+            {
+                "name": "Universal",
+                "catno": "479 072-7",
+                "entity_type": "1",
+                "entity_type_name": "Label",
+                "id": 22532,
+                "resource_url": "https://api.discogs.com/labels/22532",
+                "thumbnail_url": "https://i.discogs.com/vTVFwZIDmjswdFyctldou7deQu6ucxj6uGjQbQwbsbU/rs:fit/g:sm/q:90/h:350/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIyNTMy/LTEzMDA4ODg4NzQu/anBlZw.jpeg"
+            }
+        ],
+        "series": [],
+        "companies": [],
+        "formats": [
+            {
+                "name": "Vinyl",
+                "qty": "1",
+                "descriptions": ["LP", "Album", "Limited Edition", "Reissue"],
+                "text": "Yellow"
+            }
+        ],
+        "data_quality": "Needs Vote",
+        "community": {
+            "have": 426,
+            "want": 598,
+            "rating": { "count": 34, "average": 4.47 },
+            "submitter": {
+                "username": "Pyklet",
+                "resource_url": "https://api.discogs.com/users/Pyklet"
+            },
+            "contributors": [
+                { "username": "Pyklet", "resource_url": "https://api.discogs.com/users/Pyklet" },
+                {
+                    "username": "punkhank",
+                    "resource_url": "https://api.discogs.com/users/punkhank"
+                },
+                {
+                    "username": "themovierad",
+                    "resource_url": "https://api.discogs.com/users/themovierad"
+                },
+                {
+                    "username": "What-AVinyl",
+                    "resource_url": "https://api.discogs.com/users/What-AVinyl"
+                },
+                {
+                    "username": "SamCollects",
+                    "resource_url": "https://api.discogs.com/users/SamCollects"
+                },
+                { "username": "u24u2", "resource_url": "https://api.discogs.com/users/u24u2" },
+                {
+                    "username": "Punkipaule",
+                    "resource_url": "https://api.discogs.com/users/Punkipaule"
+                }
+            ],
+            "data_quality": "Needs Vote",
+            "status": "Accepted"
+        },
+        "format_quantity": 1,
+        "date_added": "2016-10-16T05:12:10-07:00",
+        "date_changed": "2025-10-23T01:18:32-07:00",
+        "num_for_sale": 9,
+        "lowest_price": 52.45,
+        "master_id": 30445,
+        "master_url": "https://api.discogs.com/masters/30445",
+        "title": "Never Mind The Bollocks Here's The Sex Pistols",
+        "country": "UK",
+        "released": "2016-10-14",
+        "released_formatted": "14 Oct 2016",
+        "identifiers": [
+            { "type": "Barcode", "value": "00602547907271" },
+            {
+                "type": "Matrix / Runout",
+                "value": "102223E1/A1  www.gzvinyl.com - 3708818-A",
+                "description": "A-side Matrix"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "102223E2/A2  3708818-B )",
+                "description": "B-side Matrix"
+            }
+        ],
+        "videos": [
+            {
+                "uri": "https://www.youtube.com/watch?v=LD2i99QPVI0",
+                "title": "Sex Pistols - Never Mind The Bollocks, Here's The Sex Pistols [Full Album] (HQ)",
+                "description": "Sex Pistols' only studio album. Released on November 11, 1977.\n\nTrack List:\n\n1 - Holidays In The Sun 0:00\n2 - Bodies 03:23\n3 - No Feelings 06:27\n4 - Liar 09:18\n5 - God Save The Queen 12:00\n6 - Problems 15:19\n7 - Seventeen 19:30\n8 - Anarchy In The U.K. 21:",
+                "duration": 0,
+                "embed": true
+            }
+        ],
+        "genres": ["Rock"],
+        "styles": ["Punk"],
+        "tracklist": [
+            { "position": "A1", "type_": "track", "title": "Holidays In The Sun", "duration": "" },
+            { "position": "A2", "type_": "track", "title": "Bodies", "duration": "" },
+            { "position": "A3", "type_": "track", "title": "No Feelings", "duration": "" },
+            { "position": "A4", "type_": "track", "title": "Liar", "duration": "" },
+            { "position": "A5", "type_": "track", "title": "Problems", "duration": "" },
+            { "position": "A6", "type_": "track", "title": "God Save The Queen", "duration": "" },
+            { "position": "B1", "type_": "track", "title": "Seventeen", "duration": "" },
+            { "position": "B2", "type_": "track", "title": "Anarchy In The U.K.", "duration": "" },
+            { "position": "B3", "type_": "track", "title": "Sub-Mission", "duration": "" },
+            { "position": "B4", "type_": "track", "title": "Pretty Vacant", "duration": "" },
+            { "position": "B5", "type_": "track", "title": "New York", "duration": "" },
+            { "position": "B6", "type_": "track", "title": "EMI", "duration": "" }
+        ],
+        "images": [
+            {
+                "type": "primary",
+                "uri": "https://i.discogs.com/APEgDDq6yOkZ6zoI2C4_QHf82w1XQ_0B8slRSb_yhJg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTQ3NjYyMDg4/NC01MTQ5LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/APEgDDq6yOkZ6zoI2C4_QHf82w1XQ_0B8slRSb_yhJg/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTQ3NjYyMDg4/NC01MTQ5LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/BWejIhLZWW6I8rI0H61KtdZsOgnkkRwdUIcB8tu9WvM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTQ3NjYyMDg4/NC01MTQ5LmpwZWc.jpeg",
+                "width": 600,
+                "height": 597
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/zjvUCcAtvKkSDiOtgIZIk2xPOTG7BkTqCTwlpCnIq5c/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTQ3NjYyMDg4/Ny0yNDYyLmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/zjvUCcAtvKkSDiOtgIZIk2xPOTG7BkTqCTwlpCnIq5c/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTQ3NjYyMDg4/Ny0yNDYyLmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/Crib59wNSwO2g3BxDWTRJ-Mydm0K9Sr3zbRj4oPDJHU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTQ3NjYyMDg4/Ny0yNDYyLmpwZWc.jpeg",
+                "width": 600,
+                "height": 592
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/qNQ-gI1lYMttcAtLtUZ6CKnVPNGlKV5KGoLSxJtFB6U/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTQ4MzY3MjQw/OC0yMDMyLmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/qNQ-gI1lYMttcAtLtUZ6CKnVPNGlKV5KGoLSxJtFB6U/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTQ4MzY3MjQw/OC0yMDMyLmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/fV7OH5BBxcV6F5LkiOxi7uO1rLRQuS_KRU10cAZWRoo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTQ4MzY3MjQw/OC0yMDMyLmpwZWc.jpeg",
+                "width": 600,
+                "height": 450
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/AAIVuSovnj2NX5PnxR34Q03N3AjFOXN1yQLn4gNWrEc/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU3NzMwODY1/OC00OTI1LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/AAIVuSovnj2NX5PnxR34Q03N3AjFOXN1yQLn4gNWrEc/rs:fit/g:sm/q:90/h:600/w:597/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU3NzMwODY1/OC00OTI1LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/33Y8PgdlZetqnHiRXWULdNO-XlVyPmzWWxf9jYXrLM8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU3NzMwODY1/OC00OTI1LmpwZWc.jpeg",
+                "width": 597,
+                "height": 600
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/yqCgTXibkkTeRl9wbA-y9AvqDQALpTseO6QKOFEAacY/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/MS0zNDIyLmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/yqCgTXibkkTeRl9wbA-y9AvqDQALpTseO6QKOFEAacY/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/MS0zNDIyLmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/A1oFeENEnk3l0paw4VWFWTf84HzLIW-M9eOVFgs4F-c/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/MS0zNDIyLmpwZWc.jpeg",
+                "width": 600,
+                "height": 450
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/Y91ZTfFVmdEfETtPqbe_GayXH3MmUYjYDYrr7HnveB0/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/MS02Njk0LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/Y91ZTfFVmdEfETtPqbe_GayXH3MmUYjYDYrr7HnveB0/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/MS02Njk0LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/hSz5YnedzTWHPkxSH0QNN2wqZM5d1iGW1J-TmCiOHb8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/MS02Njk0LmpwZWc.jpeg",
+                "width": 600,
+                "height": 450
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/-sW04C44IooPbz0z2im5SPXkIAWiQEHsi4-8ocy-YFs/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/Mi01NzYwLmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/-sW04C44IooPbz0z2im5SPXkIAWiQEHsi4-8ocy-YFs/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/Mi01NzYwLmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/YAJs9_RVh_UudwAFqjtEc8gZY6pzy4V9crY__aT8SDU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/Mi01NzYwLmpwZWc.jpeg",
+                "width": 600,
+                "height": 450
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/Xhgd9rr9wQHAVyYOsVg__lMy64nzZGyooARxWlpwiF4/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/Mi02NjEyLmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/Xhgd9rr9wQHAVyYOsVg__lMy64nzZGyooARxWlpwiF4/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/Mi02NjEyLmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/RbDXjTADCTDo2fKRScv1iX5L9lJ7hCEiDb69M6llGiQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/Mi02NjEyLmpwZWc.jpeg",
+                "width": 600,
+                "height": 450
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/yJbnsNPH9HbnTGUZ_C_q9PohJ3h9RgJ8ZITL4s86Fr0/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/Mi04MTcyLmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/yJbnsNPH9HbnTGUZ_C_q9PohJ3h9RgJ8ZITL4s86Fr0/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/Mi04MTcyLmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/Z_YpYnwE9ZIxfBDGE1kQsxEQco1lHycNuEmFNvaBN9g/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTU4NTA3NTQ4/Mi04MTcyLmpwZWc.jpeg",
+                "width": 600,
+                "height": 450
+            }
+        ],
+        "thumb": "https://i.discogs.com/BWejIhLZWW6I8rI0H61KtdZsOgnkkRwdUIcB8tu9WvM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkyMDQ3/MDgtMTQ3NjYyMDg4/NC01MTQ5LmpwZWc.jpeg",
+        "estimated_weight": 230,
+        "blocked_from_sale": false,
+        "is_offensive": false
+    },
+    "fetched_at": 1797498141991
+}

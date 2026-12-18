@@ -1,0 +1,308 @@
+{
+    "value": {
+        "id": 1261892,
+        "status": "Accepted",
+        "year": 1978,
+        "resource_url": "https://api.discogs.com/releases/1261892",
+        "uri": "https://www.discogs.com/release/1261892-Sex-Pistols-Never-Mind-The-Bollocks-Heres-The-Sex-Pistols",
+        "artists": [
+            {
+                "name": "Sex Pistols",
+                "anv": "",
+                "join": "",
+                "role": "",
+                "tracks": "",
+                "id": 31753,
+                "resource_url": "https://api.discogs.com/artists/31753",
+                "thumbnail_url": "https://i.discogs.com/l7HeBh9CTjT6vdRh62zDC7dG6QyscBnGxjgj0alzCJY/rs:fit/g:sm/q:90/h:383/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTMxNzUz/LTE1Mjc5NDg3MDEt/NTQxNC5qcGVn.jpeg"
+            }
+        ],
+        "artists_sort": "Sex Pistols",
+        "labels": [
+            {
+                "name": "Virgin",
+                "catno": "V 2086",
+                "entity_type": "1",
+                "entity_type_name": "Label",
+                "id": 750,
+                "resource_url": "https://api.discogs.com/labels/750",
+                "thumbnail_url": "https://i.discogs.com/l7MqdVik3dZV0Vxh1EPMGDz95ydeYSmjPKQjdwDc7uA/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTc1MC0x/NjE1MDQyNjg5LTc3/NDMucG5n.jpeg"
+            }
+        ],
+        "series": [],
+        "companies": [
+            {
+                "name": "Virgin Records Ltd.",
+                "catno": "",
+                "entity_type": "13",
+                "entity_type_name": "Phonographic Copyright (p)",
+                "id": 26760,
+                "resource_url": "https://api.discogs.com/labels/26760",
+                "thumbnail_url": "https://i.discogs.com/o1VQoiLdpvZgC2yr8LVKZaGVCQTEdP01CBlmr9ENc3A/rs:fit/g:sm/q:90/h:155/w:541/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NzYw/LTE2MjcxMjgzMzEt/MzkwNC5qcGVn.jpeg"
+            },
+            {
+                "name": "Warner Bros. Music Ltd.",
+                "catno": "",
+                "entity_type": "21",
+                "entity_type_name": "Published By",
+                "id": 264571,
+                "resource_url": "https://api.discogs.com/labels/264571",
+                "thumbnail_url": "https://i.discogs.com/N5IAbuVA2yD_7IOEQ1wmROEGzU50Pkahlg2Y5l5Vnmk/rs:fit/g:sm/q:90/h:34/w:207/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NDU3/MS0xNTcyOTM5ODQ4/LTI0NTIuanBlZw.jpeg"
+            },
+            {
+                "name": "Copyright Control",
+                "catno": "",
+                "entity_type": "21",
+                "entity_type_name": "Published By",
+                "id": 48207,
+                "resource_url": "https://api.discogs.com/labels/48207",
+                "thumbnail_url": "https://i.discogs.com/YSCMEY8Esx1UlDlBP31zJU6tN7SVv6ACBIh6JeQZqIk/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQ4MjA3/LTE3NDQ1NTcxNTQt/NzA3NC5qcGVn.jpeg"
+            },
+            {
+                "name": "CBS Pressing Plant, Aston Clinton",
+                "catno": "",
+                "entity_type": "17",
+                "entity_type_name": "Pressed By",
+                "id": 553982,
+                "resource_url": "https://api.discogs.com/labels/553982",
+                "thumbnail_url": "https://i.discogs.com/uJGOIG3RRJpQPbCNsf4T3q0LFcTj1g3sGVfShINaHaQ/rs:fit/g:sm/q:90/h:554/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU1Mzk4/Mi0xMzcwNzgzMjUx/LTcxMTYuanBlZw.jpeg"
+            }
+        ],
+        "formats": [
+            { "name": "Vinyl", "qty": "1", "descriptions": ["LP", "Album", "Repress", "Stereo"] }
+        ],
+        "data_quality": "Correct",
+        "community": {
+            "have": 736,
+            "want": 570,
+            "rating": { "count": 57, "average": 4.58 },
+            "submitter": {
+                "username": "anagrama",
+                "resource_url": "https://api.discogs.com/users/anagrama"
+            },
+            "contributors": [
+                {
+                    "username": "anagrama",
+                    "resource_url": "https://api.discogs.com/users/anagrama"
+                },
+                {
+                    "username": "Dr.SultanAszazin",
+                    "resource_url": "https://api.discogs.com/users/Dr.SultanAszazin"
+                },
+                {
+                    "username": "jarijeff",
+                    "resource_url": "https://api.discogs.com/users/jarijeff"
+                },
+                {
+                    "username": "Johnny_Rotten",
+                    "resource_url": "https://api.discogs.com/users/Johnny_Rotten"
+                },
+                { "username": "kwulf", "resource_url": "https://api.discogs.com/users/kwulf" },
+                { "username": "nocure", "resource_url": "https://api.discogs.com/users/nocure" },
+                {
+                    "username": "hompahey",
+                    "resource_url": "https://api.discogs.com/users/hompahey"
+                },
+                { "username": "MrJCG", "resource_url": "https://api.discogs.com/users/MrJCG" },
+                {
+                    "username": "CassettesBkk",
+                    "resource_url": "https://api.discogs.com/users/CassettesBkk"
+                },
+                { "username": "jutta78", "resource_url": "https://api.discogs.com/users/jutta78" },
+                {
+                    "username": "thirteen21",
+                    "resource_url": "https://api.discogs.com/users/thirteen21"
+                },
+                {
+                    "username": "etnofunk",
+                    "resource_url": "https://api.discogs.com/users/etnofunk"
+                },
+                {
+                    "username": "vinylrecycling",
+                    "resource_url": "https://api.discogs.com/users/vinylrecycling"
+                }
+            ],
+            "data_quality": "Correct",
+            "status": "Accepted"
+        },
+        "format_quantity": 1,
+        "date_added": "2008-03-11T03:54:46-07:00",
+        "date_changed": "2023-01-11T01:21:59-08:00",
+        "num_for_sale": 6,
+        "lowest_price": 17.2,
+        "master_id": 30445,
+        "master_url": "https://api.discogs.com/masters/30445",
+        "title": "Never Mind The Bollocks Here's The Sex Pistols",
+        "country": "UK",
+        "released": "1978",
+        "notes": "℗ 1977 Virgin Records Ltd.\nMade in England\n\nMatlock - Warner Brothers Music Ltd.\nJones, Cook, Rotten, Vicious - Copyright Control.\n\nThe rear cover of this variant lists 'Belsen Was A Gas' despite it not being on the album, lists 'Liar' twice, and doesn't mention 'God Save The Queen', 'Holidays In The Sun' or 'Pretty Vacant', all of which are present.\nNon-glossy matt-finish sleeve.\nThe A-side label is green and the B-side label is red.\n\n- Seventh main pressing\n- Matlock correctly credited to 'E.M.I.'\n- No timing on tracks\n\nRunouts are etched, except for 'C' & 'F' stampers at 9 o'clock.",
+        "released_formatted": "1978",
+        "identifiers": [
+            { "type": "Matrix / Runout", "value": "V 2086-A", "description": "Side A label" },
+            { "type": "Matrix / Runout", "value": "V 2086-B", "description": "Side B label" },
+            {
+                "type": "Matrix / Runout",
+                "value": "V-2086.A-9 tone C",
+                "description": "Side A runout"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "V-2086-B-10 tone F",
+                "description": "Side B runout"
+            }
+        ],
+        "videos": [
+            {
+                "uri": "https://www.youtube.com/watch?v=LD2i99QPVI0",
+                "title": "Sex Pistols - Never Mind The Bollocks, Here's The Sex Pistols [Full Album] (HQ)",
+                "description": "Sex Pistols' only studio album. Released on November 11, 1977.\n\nTrack List:\n\n1 - Holidays In The Sun 0:00\n2 - Bodies 03:23\n3 - No Feelings 06:27\n4 - Liar 09:18\n5 - God Save The Queen 12:00\n6 - Problems 15:19\n7 - Seventeen 19:30\n8 - Anarchy In The U.K. 21:",
+                "duration": 0,
+                "embed": true
+            }
+        ],
+        "genres": ["Rock"],
+        "styles": ["Punk"],
+        "tracklist": [
+            {
+                "position": "A1",
+                "type_": "track",
+                "title": "Holidays In The Sun",
+                "duration": "3:22"
+            },
+            { "position": "A2", "type_": "track", "title": "Bodies", "duration": "3:03" },
+            { "position": "A3", "type_": "track", "title": "No Feelings", "duration": "2:51" },
+            { "position": "A4", "type_": "track", "title": "Liar", "duration": "2:42" },
+            {
+                "position": "A5",
+                "type_": "track",
+                "title": "God Save The Queen",
+                "duration": "4:11"
+            },
+            { "position": "A6", "type_": "track", "title": "Problems", "duration": "3:20" },
+            { "position": "B1", "type_": "track", "title": "Seventeen", "duration": "2:03" },
+            {
+                "position": "B2",
+                "type_": "track",
+                "title": "Anarchy In The UK",
+                "duration": "3:32"
+            },
+            { "position": "B3", "type_": "track", "title": "Submission", "duration": "4:13" },
+            { "position": "B4", "type_": "track", "title": "Pretty Vacant", "duration": "3:17" },
+            { "position": "B5", "type_": "track", "title": "New York", "duration": "3:06" },
+            { "position": "B6", "type_": "track", "title": "E.M.I.", "duration": "3:08" }
+        ],
+        "extraartists": [
+            {
+                "name": "Tony Bridge",
+                "anv": "Tone",
+                "join": "",
+                "role": "Lacquer Cut By",
+                "tracks": "",
+                "id": 394112,
+                "resource_url": "https://api.discogs.com/artists/394112"
+            },
+            {
+                "name": "Bill Price",
+                "anv": "",
+                "join": "",
+                "role": "Producer",
+                "tracks": "",
+                "id": 78723,
+                "resource_url": "https://api.discogs.com/artists/78723"
+            },
+            {
+                "name": "Chris Thomas",
+                "anv": "",
+                "join": "",
+                "role": "Producer",
+                "tracks": "",
+                "id": 31213,
+                "resource_url": "https://api.discogs.com/artists/31213"
+            },
+            {
+                "name": "Glen Matlock",
+                "anv": "Matlock",
+                "join": "",
+                "role": "Written-By",
+                "tracks": "A3 to B6",
+                "id": 349817,
+                "resource_url": "https://api.discogs.com/artists/349817"
+            },
+            {
+                "name": "Johnny Rotten",
+                "anv": "Rotten",
+                "join": "",
+                "role": "Written-By",
+                "tracks": "",
+                "id": 296197,
+                "resource_url": "https://api.discogs.com/artists/296197"
+            },
+            {
+                "name": "Paul Cook",
+                "anv": "Cook",
+                "join": "",
+                "role": "Written-By",
+                "tracks": "",
+                "id": 250492,
+                "resource_url": "https://api.discogs.com/artists/250492"
+            },
+            {
+                "name": "Sid Vicious",
+                "anv": "Vicious",
+                "join": "",
+                "role": "Written-By",
+                "tracks": "A1, A2",
+                "id": 309283,
+                "resource_url": "https://api.discogs.com/artists/309283"
+            },
+            {
+                "name": "Steve Jones (2)",
+                "anv": "Jones",
+                "join": "",
+                "role": "Written-By",
+                "tracks": "",
+                "id": 200566,
+                "resource_url": "https://api.discogs.com/artists/200566"
+            }
+        ],
+        "images": [
+            {
+                "type": "primary",
+                "uri": "https://i.discogs.com/2RWNnAG12cqkwE3LzgEuqTqyauUVrM3qyc27I_qVtBE/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE4/OTItMTY3MzQyODQw/Mi0xNjg1LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/2RWNnAG12cqkwE3LzgEuqTqyauUVrM3qyc27I_qVtBE/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE4/OTItMTY3MzQyODQw/Mi0xNjg1LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/iuXaaOw6O4JTgLUzhxtr6qrIdYSwILAl4yZ9NJMmVw8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE4/OTItMTY3MzQyODQw/Mi0xNjg1LmpwZWc.jpeg",
+                "width": 600,
+                "height": 582
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/iNHKMSVJ9FG1nwyJ1_4t13K-BSxdbQYhOXKLuukML8A/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE4/OTItMTY3MzQyODQw/My0xNzY1LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/iNHKMSVJ9FG1nwyJ1_4t13K-BSxdbQYhOXKLuukML8A/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE4/OTItMTY3MzQyODQw/My0xNzY1LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/D_DGuKoZ840bRtkiVRXyP2PbjmPH7YMdw8bk-cNIuCE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE4/OTItMTY3MzQyODQw/My0xNzY1LmpwZWc.jpeg",
+                "width": 600,
+                "height": 599
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/VPk3EDCEnq7Cu9VGh0CGH3So-dryfgFR2tSAO5rTbYA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE4/OTItMTY3MzQyODM4/Ni01MDY1LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/VPk3EDCEnq7Cu9VGh0CGH3So-dryfgFR2tSAO5rTbYA/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE4/OTItMTY3MzQyODM4/Ni01MDY1LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/VZcuXYtQA0kzU5AlnLuoVcuK_ClJERNKIcwRLdhtmaQ/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE4/OTItMTY3MzQyODM4/Ni01MDY1LmpwZWc.jpeg",
+                "width": 600,
+                "height": 599
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/pFynsSW6TbMWwfhjUGHUBMSBkJYeOEEoyMf-AdQ3Dnk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE4/OTItMTY3MzQyODM5/OS04NjA1LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/pFynsSW6TbMWwfhjUGHUBMSBkJYeOEEoyMf-AdQ3Dnk/rs:fit/g:sm/q:90/h:599/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE4/OTItMTY3MzQyODM5/OS04NjA1LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/o-xjfF4SyVWc1MQJICWuF9R-AN84OmBhqGzy5_sJRM4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE4/OTItMTY3MzQyODM5/OS04NjA1LmpwZWc.jpeg",
+                "width": 600,
+                "height": 599
+            }
+        ],
+        "thumb": "https://i.discogs.com/iuXaaOw6O4JTgLUzhxtr6qrIdYSwILAl4yZ9NJMmVw8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNjE4/OTItMTY3MzQyODQw/Mi0xNjg1LmpwZWc.jpeg",
+        "estimated_weight": 230,
+        "blocked_from_sale": false,
+        "is_offensive": false
+    },
+    "fetched_at": 1797498135983
+}

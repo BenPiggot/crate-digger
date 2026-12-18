@@ -1,0 +1,151 @@
+[
+    {
+        "name": "Rumours, US first press, BSK 3010",
+        "target": { "masterId": 38722 },
+        "clues": {
+            "country": "US",
+            "catno": "BSK 3010",
+            "runout": "BSK-1-3010 RE-1 Masterdisk"
+        },
+        "expected_release_id": 526351,
+        "notes": "From my copy; runout partly smudged",
+        "kind": "all_info"
+    },
+    {
+        "name": "Rumours, US first press, BSK 3010",
+        "target": { "masterId": 38722 },
+        "clues": {
+            "country": "US"
+        },
+        "expected_release_id": 526351,
+        "notes": "",
+        "kind": "country_only"
+    },
+    {
+        "name": "Rumours, US first press, BSK 3010",
+        "target": { "masterId": 38722 },
+        "clues": {
+            "country": "US",
+            "catno": "3010",
+            "runout": "BSK"
+        },
+        "expected_release_id": 526351,
+        "notes": "Runout hard to read",
+        "kind": "partial_catno"
+    },
+    {
+        "name": "The Rolling Stones, Sticky Fingers, UK first edition",
+        "target": { "masterId": 23828 },
+        "clues": {
+            "country": "UK",
+            "catno": "COC 59100",
+            "runout": "COC 59100 A3 D T.M.L. ROLLING STONES RECORDS"
+        },
+        "expected_release_id": 1812972,
+        "notes": "",
+        "kind": "all_info"
+    },
+    {
+        "name": "The Rolling Stones, Sticky Fingers",
+        "target": { "masterId": 23828 },
+        "clues": {
+            "country": "UK",
+            "catno": "COC 59100",
+            "runout": "COC 59100 83 B"
+        },
+        "expected_release_id": 1812972,
+        "kind": "partial_runout"
+    },
+    {
+        "name": "Led Zeppelin, Led Zeppelin II, US first edition",
+        "target": { "masterId": 4170 },
+        "clues": {
+            "country": "US",
+            "catno": "SD 8236",
+            "runout": "ST-A-691671 PR"
+        },
+        "expected_release_id": 1182335,
+        "notes": "",
+        "kind": "all_info"
+    },
+    {
+        "name": "Led Zeppelin, Led Zeppelin II, US first edition",
+        "target": { "masterId": 4170 },
+        "clues": {
+            "country": "US",
+            "catno": "",
+            "runout": "ST-A-69167 PR"
+        },
+        "expected_release_id": 1182335,
+        "notes": "",
+        "kind": "partial_runout"
+    },
+    {
+        "name": "Led Zeppelin, Led Zeppelin II, US first edition",
+        "target": { "masterId": 4170 },
+        "clues": {
+            "country": "US",
+            "catno": "8236",
+            "runout": "ST-A-69167"
+        },
+        "expected_release_id": 1182335,
+        "notes": "",
+        "kind": "partial_runout"
+    },
+    {
+        "name": "The Sex Pistols, Never Mind the Bollocks, UK first edition",
+        "target": { "masterId": 30445 },
+        "clues": {
+            "country": "UK",
+            "catno": "V 2086",
+            "runout": "V 2086-A"
+        },
+        "expected_release_id": 429208,
+        "notes": "From my copy; runout partly smudged",
+        "kind": "all_info"
+    },
+    {
+        "name": "The Sex Pistols, Never Mind the Bollocks",
+        "target": { "masterId": 30445 },
+        "clues": {
+            "country": "UK"
+        },
+        "expected_release_id": 429208,
+        "notes": "From my copy; runout partly smudged",
+        "kind": "country_only"
+    },
+    {
+        "name": "Joey Beltram, Energy Flash",
+        "target": { "masterId": 27621 },
+        "clues": {
+            "country": "Belgium"
+        },
+        "expected_release_id": 2085,
+        "notes": "",
+        "kind": "country_only"
+    },
+    {
+        "name": "Joey Beltram, Energy Flash",
+        "target": { "masterId": 27621 },
+        "clues": {
+            "country": "Belgium",
+            "catno": "RS 926",
+            "runout": "RS 926 • A1 FOON MASTERING"
+        },
+        "expected_release_id": 2085,
+        "notes": "",
+        "kind": "all_info"
+    },
+    {
+        "name": "Joey Beltram, Energy Flash",
+        "target": { "masterId": 27621 },
+        "clues": {
+            "country": "Belgium",
+            "catno": "RS 926",
+            "runout": "RS 926"
+        },
+        "expected_release_id": 2085,
+        "notes": "",
+        "kind": "partial_runout"
+    }
+]

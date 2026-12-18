@@ -1,6 +1,6 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import { CrateDigger } from "../core/service.js";
+import { CrateDigger, InvalidInputError } from "../core/service.js";
 import { settingsFromEnv } from "../core/config.js";
 import {
     formatReleases,
@@ -9,8 +9,10 @@ import {
     formatSellerInventories,
     formatCopyDetails,
     formatPressingsForSale,
+    formatPressingIdentification,
 } from "./format.js";
 import { safe } from "./clean.js";
+import { blankToUndefined } from "../core/utils/text.js";
 
 export function createServer(): McpServer {
     const server = new McpServer({
@@ -129,43 +131,145 @@ export function createServer(): McpServer {
         "find_pressings_for_sale",
         {
             description:
-                "Find all pressings for sale for a given release. Returns a list of copies with details such as price, condition, and seller information. " +
-                "Per-copy details aren't available through the API, and that the link is where to see individual copies.",
+                "For an album, find which pressings (versions) have copies for sale anywhere on Discogs, " +
+                "with the number for sale and the lowest price for each. " +
+                "Give the release_id of any one pressing; the tool looks up that release's master and checks " +
+                "the master's other pressings too, most common first. Vinyl only unless `format` is set. " +
+                "It returns one row per pressing, not individual copies: condition, seller and shipping for each copy " +
+                "aren't available through the Discogs API. Each row's sell_url is the Discogs page that lists those copies. " +
+                "The lowest price excludes shipping, and that copy may not ship to the buyer's country. " +
+                "To search specific sellers' inventories for individual copies, use find_copies." +
+                "If the release has no master ID, only that specific pressing will be checked.",
             inputSchema: {
-                release_id: z.number().int().min(1),
-                format: z.string().optional(),
-                country: z.string().optional(),
-                year: z.string().optional(),
-                max_price: z.number().optional(),
-                refresh: z.boolean().default(false),
-                limit: z.number().int().min(1).max(100).default(50),
-                with_details: z.boolean().default(true),
+                release_id: z
+                    .number()
+                    .int()
+                    .min(1)
+                    .describe(
+                        "The Discogs release ID of any pressing of the album. Its master's other pressings will also be checked.",
+                    ),
+                format: z
+                    .string()
+                    .optional()
+                    .describe(
+                        "Discogs formats include 'Vinyl', 'CD', 'Cassette'. 'Vinyl' is the default.",
+                    ),
+                country: z
+                    .string()
+                    .optional()
+                    .describe("Country as Discogs lists it: 'US', 'UK', 'Germany'"),
+                year: z
+                    .string()
+                    .optional()
+                    .describe("The year the pressing was released, e.g., '1984'."),
+                max_price: z
+                    .number()
+                    .optional()
+                    .describe(
+                        "A maximum price in a particular currency by which to filter the pressing results returned. The default currency is USD.",
+                    ),
+                refresh: z
+                    .boolean()
+                    .default(false)
+                    .describe("Skip caching and fetch fresh data (which will be slower)."),
+                limit: z
+                    .number()
+                    .int()
+                    .min(1)
+                    .max(100)
+                    .default(50)
+                    .describe("The maximum number of pressings to return."),
+            },
+        },
+        safe(async ({ release_id, max_price, format, country, year, refresh, limit }) => {
+            const data = await digger.findPressingsForSale(release_id, {
+                maxPrice: max_price,
+                format,
+                country,
+                released: year,
+                refresh,
+                limit,
+            });
+            return formatPressingsForSale(data);
+        }),
+    );
+
+    server.registerTool(
+        "identify_pressing",
+        {
+            description:
+                "Work out which exact pressing (Discogs release) a physical record is, from what's printed or etched on its barcode, runout, " +
+                "and other identifying details such whether the pressing was a promo, white label, acetate, or special edition. " +
+                "In the case where a clear match is found, return the matching release details. In the case where no clear match is found, " +
+                "return the closest matches and a distinguishing check to narrow down the candidates.",
+            inputSchema: {
+                master_id: z.number().int().min(1).optional(),
+                release_id: z.number().int().min(1).optional(),
+                format: z
+                    .string()
+                    .optional()
+                    .describe("The format of the pressing, e.g., 'vinyl', 'CD', 'cassette'."),
+                country: z.string().optional().describe("The country of the pressing."),
+                year: z
+                    .string()
+                    .optional()
+                    .describe("Only if printed on the record or sleeve; don't guess."),
+                label: z.string().optional().describe("The label of the pressing."),
+                catno: z.string().optional().describe("The catalog number of the pressing."),
+                barcode: z.string().optional().describe("The barcode of the pressing."),
+                runout: z
+                    .string()
+                    .optional()
+                    .describe(
+                        "Text etched in the runout area near the label, copied exactly as read, including spaces and symbols",
+                    ),
+                details: z
+                    .string()
+                    .optional()
+                    .describe(
+                        "Other identifying details, such as whether the pressing is a promo, white label, acetate, or special edition.",
+                    ),
             },
         },
         safe(
             async ({
                 release_id,
-                max_price,
+                master_id,
                 format,
                 country,
                 year,
-                refresh,
-                limit,
-                with_details,
+                label,
+                catno,
+                barcode,
+                runout,
+                details,
             }) => {
-                const data = await digger.findPressingsForSale(release_id, {
-                    maxPrice: max_price,
-                    format,
-                    country,
-                    released: year,
-                    refresh,
-                    limit,
-                    withDetails: with_details,
-                });
-                return formatPressingsForSale(data);
+                const target =
+                    master_id !== undefined
+                        ? { masterId: master_id }
+                        : release_id !== undefined
+                          ? { releaseId: release_id }
+                          : undefined;
+
+                if (target === undefined) {
+                    throw new InvalidInputError("Either master_id or release_id must be provided.");
+                }
+
+                const clues = {
+                    format: blankToUndefined(format),
+                    country: blankToUndefined(country),
+                    year: blankToUndefined(year),
+                    label: blankToUndefined(label),
+                    catno: blankToUndefined(catno),
+                    barcode: blankToUndefined(barcode),
+                    runout: blankToUndefined(runout),
+                    details: blankToUndefined(details),
+                };
+
+                const data = await digger.identifyPressing(target, clues);
+                return formatPressingIdentification(data, clues);
             },
         ),
     );
-
     return server;
 }

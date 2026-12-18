@@ -1,0 +1,693 @@
+{
+    "value": {
+        "id": 4095522,
+        "status": "Accepted",
+        "year": 1982,
+        "resource_url": "https://api.discogs.com/releases/4095522",
+        "uri": "https://www.discogs.com/release/4095522-Led-Zeppelin-Led-Zeppelin-II",
+        "artists": [
+            {
+                "name": "Led Zeppelin",
+                "anv": "",
+                "join": "",
+                "role": "",
+                "tracks": "",
+                "id": 34278,
+                "resource_url": "https://api.discogs.com/artists/34278",
+                "thumbnail_url": "https://i.discogs.com/0GwiBVLOq6Y6agdZ_R1Unhe4X3WRPdg5qZgll_CKZYk/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTM0Mjc4/LTE2MDQzNzIyNDYt/OTY1NS5qcGVn.jpeg"
+            }
+        ],
+        "artists_sort": "Led Zeppelin",
+        "labels": [
+            {
+                "name": "Atlantic",
+                "catno": "SD 19127",
+                "entity_type": "1",
+                "entity_type_name": "Label",
+                "id": 681,
+                "resource_url": "https://api.discogs.com/labels/681",
+                "thumbnail_url": "https://i.discogs.com/PvGehzQPvOW9qMVS-EDAeOmU6qODkqTEQ5bW03gpVyo/rs:fit/g:sm/q:90/h:426/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTY4MS0x/NTEwNjgyMTM0LTgz/NTAucG5n.jpeg"
+            }
+        ],
+        "series": [],
+        "companies": [
+            {
+                "name": "Warner Communications",
+                "catno": "",
+                "entity_type": "4",
+                "entity_type_name": "Record Company",
+                "id": 552180,
+                "resource_url": "https://api.discogs.com/labels/552180",
+                "thumbnail_url": "https://i.discogs.com/S_f58w7fIK9rNZ3U5whQEZTIi2iFjwgB2vgoNCBgAvk/rs:fit/g:sm/q:90/h:156/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTU1MjE4/MC0xNDQ0NjE2MTQy/LTk2NTcucG5n.jpeg"
+            },
+            {
+                "name": "Atlantic Recording Corporation",
+                "catno": "",
+                "entity_type": "10",
+                "entity_type_name": "Manufactured By",
+                "id": 23937,
+                "resource_url": "https://api.discogs.com/labels/23937",
+                "thumbnail_url": "https://i.discogs.com/jZjSYAVRpExbW53RcsYGsNM2qn9G7zXCv1S5e7iLyzQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzOTM3/LTE3ODE1MDQxMDAt/ODMxNC5qcGVn.jpeg"
+            },
+            {
+                "name": "Atlantic Recording Corporation",
+                "catno": "",
+                "entity_type": "14",
+                "entity_type_name": "Copyright (c)",
+                "id": 23937,
+                "resource_url": "https://api.discogs.com/labels/23937",
+                "thumbnail_url": "https://i.discogs.com/jZjSYAVRpExbW53RcsYGsNM2qn9G7zXCv1S5e7iLyzQ/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIzOTM3/LTE3ODE1MDQxMDAt/ODMxNC5qcGVn.jpeg"
+            },
+            {
+                "name": "Superhype Music, Inc.",
+                "catno": "",
+                "entity_type": "21",
+                "entity_type_name": "Published By",
+                "id": 305753,
+                "resource_url": "https://api.discogs.com/labels/305753",
+                "thumbnail_url": "https://i.discogs.com/W2kt9q2-SGp0CohHtI40xIWpWCNsWAR20zCnBJFz_Ac/rs:fit/g:sm/q:90/h:70/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNTc1/My0xMzgxMDc3MDY1/LTU3OTUuanBlZw.jpeg"
+            },
+            {
+                "name": "Sheffield Lab Matrix",
+                "catno": "Δ1977",
+                "entity_type": "29",
+                "entity_type_name": "Mastered At",
+                "id": 264158,
+                "resource_url": "https://api.discogs.com/labels/264158",
+                "thumbnail_url": "https://i.discogs.com/4FhXgp_VqhNH4pHP_n1XGG28ZIB1xSQ_fHfDaGODq24/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NDE1/OC0xNDIwMTQ3MTQ2/LTI5NTIuanBlZw.jpeg"
+            },
+            {
+                "name": "Allied Record Company",
+                "catno": "B-14604",
+                "entity_type": "29",
+                "entity_type_name": "Mastered At",
+                "id": 211933,
+                "resource_url": "https://api.discogs.com/labels/211933",
+                "thumbnail_url": "https://i.discogs.com/0p-fsXnngE7bz_bQzVXfJGqcLUifCcCV-3KuDypUVb4/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxMTkz/My0xMzIyNjE1Mzc3/LmpwZWc.jpeg"
+            },
+            {
+                "name": "Allied Record Company",
+                "catno": "B-14605",
+                "entity_type": "29",
+                "entity_type_name": "Mastered At",
+                "id": 211933,
+                "resource_url": "https://api.discogs.com/labels/211933",
+                "thumbnail_url": "https://i.discogs.com/0p-fsXnngE7bz_bQzVXfJGqcLUifCcCV-3KuDypUVb4/rs:fit/g:sm/q:90/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxMTkz/My0xMzIyNjE1Mzc3/LmpwZWc.jpeg"
+            },
+            {
+                "name": "Specialty Records Corporation",
+                "catno": "",
+                "entity_type": "17",
+                "entity_type_name": "Pressed By",
+                "id": 27576,
+                "resource_url": "https://api.discogs.com/labels/27576",
+                "thumbnail_url": "https://i.discogs.com/IQROIH8NzDpc0CjYKMj534Emj2givhq6a7joL2TKf5I/rs:fit/g:sm/q:90/h:375/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3NTc2/LTEzMzk0OTkzMDUt/MTI0NS5qcGVn.jpeg"
+            }
+        ],
+        "formats": [
+            {
+                "name": "Vinyl",
+                "qty": "1",
+                "descriptions": ["LP", "Album", "Reissue"],
+                "text": "Specialty Pressing, Gatefold"
+            }
+        ],
+        "data_quality": "Needs Vote",
+        "community": {
+            "have": 1501,
+            "want": 1005,
+            "rating": { "count": 140, "average": 4.56 },
+            "submitter": {
+                "username": "MJG196",
+                "resource_url": "https://api.discogs.com/users/MJG196"
+            },
+            "contributors": [
+                { "username": "MJG196", "resource_url": "https://api.discogs.com/users/MJG196" },
+                {
+                    "username": "vokuhila",
+                    "resource_url": "https://api.discogs.com/users/vokuhila"
+                },
+                { "username": "nadsat", "resource_url": "https://api.discogs.com/users/nadsat" },
+                {
+                    "username": "Mineralman2",
+                    "resource_url": "https://api.discogs.com/users/Mineralman2"
+                },
+                {
+                    "username": "adrian-79",
+                    "resource_url": "https://api.discogs.com/users/adrian-79"
+                },
+                {
+                    "username": "usernamechanged1",
+                    "resource_url": "https://api.discogs.com/users/usernamechanged1"
+                },
+                {
+                    "username": "mr_mando",
+                    "resource_url": "https://api.discogs.com/users/mr_mando"
+                },
+                {
+                    "username": "Billandbrigitte",
+                    "resource_url": "https://api.discogs.com/users/Billandbrigitte"
+                },
+                {
+                    "username": "LukeDuke76",
+                    "resource_url": "https://api.discogs.com/users/LukeDuke76"
+                },
+                { "username": "CykoMF", "resource_url": "https://api.discogs.com/users/CykoMF" },
+                {
+                    "username": ".fromthepast",
+                    "resource_url": "https://api.discogs.com/users/.fromthepast"
+                },
+                { "username": "Trytone", "resource_url": "https://api.discogs.com/users/Trytone" },
+                { "username": "bobEE", "resource_url": "https://api.discogs.com/users/bobEE" },
+                {
+                    "username": "fearious",
+                    "resource_url": "https://api.discogs.com/users/fearious"
+                },
+                {
+                    "username": "TonyRoch",
+                    "resource_url": "https://api.discogs.com/users/TonyRoch"
+                },
+                {
+                    "username": "widbnetwork",
+                    "resource_url": "https://api.discogs.com/users/widbnetwork"
+                },
+                {
+                    "username": "BrooklynBeard",
+                    "resource_url": "https://api.discogs.com/users/BrooklynBeard"
+                }
+            ],
+            "data_quality": "Needs Vote",
+            "status": "Accepted"
+        },
+        "format_quantity": 1,
+        "date_added": "2012-12-09T09:26:47-08:00",
+        "date_changed": "2026-04-18T11:22:57-07:00",
+        "num_for_sale": 23,
+        "lowest_price": 14.19,
+        "master_id": 4170,
+        "master_url": "https://api.discogs.com/masters/4170",
+        "title": "Led Zeppelin II",
+        "country": "US",
+        "released": "1982",
+        "notes": "A Specialty Records Corporation repressing of a 1981 Allied pressing, which was an extension of the 1977 reissue \"edition.\"\n\nAll selections are published by Superhype Music, Inc., ASCAP\n\n1969 Atlantic Recording Corporation\nPrinted In The U.S.A.\n\nAtlantic Recording Corporation\n1841 Broadway, New York, New York 10023\n\n\"SLM △\" in the runout etching indicates that the lacquer disc was processed at, and the metal parts used to manufacture the record were made at Sheffield Lab Matrix, subcontracted by Allied Record Company. \"E A S T\" embossed around the center hole indicate it was pressed at Specialty Records Corporation using metal parts that were originally made for use at Allied Record Company.\n\nRunouts are etched.",
+        "released_formatted": "1982",
+        "identifiers": [
+            { "type": "Rights Society", "value": "ASCAP" },
+            { "type": "Pressing Plant ID", "value": "SP", "description": "Labels and runouts" },
+            { "type": "Other", "value": "E A S T", "description": "Embossed, inner pressing ring" },
+            { "type": "Matrix / Runout", "value": "ST-A-691671 SP", "description": "Label A" },
+            { "type": "Matrix / Runout", "value": "ST-A-691672 SP", "description": "Label B" },
+            {
+                "type": "Matrix / Runout",
+                "value": "+ SLMΔ1977 ST-A-691671 Z B-14604-Z SP 0-1",
+                "description": "Runout A, variant 1"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "+ SLMΔ1977X ST-A-691672-Z B-14605 0-1",
+                "description": "Runout B, variant 1"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "+ SLM △1977 ST-A-691671 Z [Allied 'ɑ' logo] B-14604-Z SP 0-1 SM1-4",
+                "description": "Runout A, variant 2"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "+ SLM △1977X ST-A-691672-Z [Allied 'ɑ' logo] B-14605 0-1 SM1-2",
+                "description": "Runout B, variant 2"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "+ SLM △1977 ST-A-691671 Z [Allied 'ɑ' logo] B-14604-Z SP 0-1 SM1-3",
+                "description": "Runout A, variant 3"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "+ SLM △1977X ST-A-691672-Z [Allied 'ɑ' logo] B-14605 0-1 SM1-4",
+                "description": "Runout B, variant 3"
+            }
+        ],
+        "videos": [
+            {
+                "uri": "https://www.youtube.com/watch?v=W2bxOJX-E3M",
+                "title": "Led Zeppelin - Led Zeppelin II (Remaster) [Official Full Album]",
+                "description": "Listen to Led Zeppelin II (Remastered) https://lnk.to/LZIIRMSTRAY\n\n► Listen to Mothership https://lnk.to/StreamMothership \n\n♪ Watch all episodes of Led Zeppelin History https://lnk.to/LedZeppelinHistoryID\n\n🕭 Subscribe to the Led Zeppelin channel https://l",
+                "duration": 0,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=R5dnKvDV7Eg",
+                "title": "Whole Lotta Love | 1969 | Led Zeppelin | Led Zeppelin II | 1982 MOFI LP",
+                "description": "Site: www.sonic-recreation.com\n\nPayPal DONATIONS Welcome at ▼ \ngeophonics@msn.com\n\nReleased: 1969\nCountry: US\nLabel: MOFI\nCatalog: MFSL 1-065\nGenre: Rock, Blues Rock\nPressing: Victor Company Of Japan, Ltd.\nNote: 1982 MFSL Remaster\n\nT R A C K L I S T:\n01 W",
+                "duration": 335,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=xbcnGzG30Vw",
+                "title": "Heartbreaker | 1969 | Led Zeppelin | II | 1982 MFSL LP",
+                "description": "Site: www.sonic-recreation.com\n\nPayPal DONATIONS Welcome at ▼ \ngeophonics@msn.com\n\nReleased: 1969 / 1982 MFSL\nCountry: US\nLabel: MFSL\nCatalog: MFSL 1-065\nGenre: Rock, Blues Rock\n\nT R A C K L I S T:\n01 Whole Lotta Love\n02 What Is And What Should Never Be\n0",
+                "duration": 255,
+                "embed": true
+            }
+        ],
+        "genres": ["Rock", "Blues", "Pop"],
+        "styles": ["Hard Rock"],
+        "tracklist": [
+            {
+                "position": "A1",
+                "type_": "track",
+                "title": "Whole Lotta Love",
+                "extraartists": [
+                    {
+                        "name": "Jimmy Page",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180585,
+                        "resource_url": "https://api.discogs.com/artists/180585"
+                    },
+                    {
+                        "name": "John Bonham",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 457468,
+                        "resource_url": "https://api.discogs.com/artists/457468"
+                    },
+                    {
+                        "name": "John Paul Jones",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 60149,
+                        "resource_url": "https://api.discogs.com/artists/60149"
+                    },
+                    {
+                        "name": "Robert Plant",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180586,
+                        "resource_url": "https://api.discogs.com/artists/180586"
+                    }
+                ],
+                "duration": "5:33"
+            },
+            {
+                "position": "A2",
+                "type_": "track",
+                "title": "What Is And What Should Never Be",
+                "extraartists": [
+                    {
+                        "name": "Jimmy Page",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180585,
+                        "resource_url": "https://api.discogs.com/artists/180585"
+                    },
+                    {
+                        "name": "Robert Plant",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180586,
+                        "resource_url": "https://api.discogs.com/artists/180586"
+                    }
+                ],
+                "duration": "4:47"
+            },
+            {
+                "position": "A3",
+                "type_": "track",
+                "title": "The Lemon Song",
+                "extraartists": [
+                    {
+                        "name": "Jimmy Page",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180585,
+                        "resource_url": "https://api.discogs.com/artists/180585"
+                    },
+                    {
+                        "name": "John Bonham",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 457468,
+                        "resource_url": "https://api.discogs.com/artists/457468"
+                    },
+                    {
+                        "name": "John Paul Jones",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 60149,
+                        "resource_url": "https://api.discogs.com/artists/60149"
+                    },
+                    {
+                        "name": "Robert Plant",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180586,
+                        "resource_url": "https://api.discogs.com/artists/180586"
+                    }
+                ],
+                "duration": "6:20"
+            },
+            {
+                "position": "A4",
+                "type_": "track",
+                "title": "Thank You",
+                "extraartists": [
+                    {
+                        "name": "Jimmy Page",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180585,
+                        "resource_url": "https://api.discogs.com/artists/180585"
+                    },
+                    {
+                        "name": "Robert Plant",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180586,
+                        "resource_url": "https://api.discogs.com/artists/180586"
+                    }
+                ],
+                "duration": "3:50"
+            },
+            {
+                "position": "B1",
+                "type_": "track",
+                "title": "Heartbreaker",
+                "extraartists": [
+                    {
+                        "name": "Jimmy Page",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180585,
+                        "resource_url": "https://api.discogs.com/artists/180585"
+                    },
+                    {
+                        "name": "John Bonham",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 457468,
+                        "resource_url": "https://api.discogs.com/artists/457468"
+                    },
+                    {
+                        "name": "John Paul Jones",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 60149,
+                        "resource_url": "https://api.discogs.com/artists/60149"
+                    },
+                    {
+                        "name": "Robert Plant",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180586,
+                        "resource_url": "https://api.discogs.com/artists/180586"
+                    }
+                ],
+                "duration": "4:15"
+            },
+            {
+                "position": "B2",
+                "type_": "track",
+                "title": "Living Loving Maid (She's Just A Woman)",
+                "extraartists": [
+                    {
+                        "name": "Jimmy Page",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180585,
+                        "resource_url": "https://api.discogs.com/artists/180585"
+                    },
+                    {
+                        "name": "Robert Plant",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180586,
+                        "resource_url": "https://api.discogs.com/artists/180586"
+                    }
+                ],
+                "duration": "2:40"
+            },
+            {
+                "position": "B3",
+                "type_": "track",
+                "title": "Ramble On",
+                "extraartists": [
+                    {
+                        "name": "Jimmy Page",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180585,
+                        "resource_url": "https://api.discogs.com/artists/180585"
+                    },
+                    {
+                        "name": "Robert Plant",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180586,
+                        "resource_url": "https://api.discogs.com/artists/180586"
+                    }
+                ],
+                "duration": "4:35"
+            },
+            {
+                "position": "B4",
+                "type_": "track",
+                "title": "Moby Dick",
+                "extraartists": [
+                    {
+                        "name": "Jimmy Page",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180585,
+                        "resource_url": "https://api.discogs.com/artists/180585"
+                    },
+                    {
+                        "name": "John Bonham",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 457468,
+                        "resource_url": "https://api.discogs.com/artists/457468"
+                    },
+                    {
+                        "name": "John Paul Jones",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 60149,
+                        "resource_url": "https://api.discogs.com/artists/60149"
+                    }
+                ],
+                "duration": "4:25"
+            },
+            {
+                "position": "B5",
+                "type_": "track",
+                "title": "Bring It On Home",
+                "extraartists": [
+                    {
+                        "name": "Jimmy Page",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180585,
+                        "resource_url": "https://api.discogs.com/artists/180585"
+                    },
+                    {
+                        "name": "Robert Plant",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 180586,
+                        "resource_url": "https://api.discogs.com/artists/180586"
+                    }
+                ],
+                "duration": "4:19"
+            }
+        ],
+        "extraartists": [
+            {
+                "name": "David Juniper",
+                "anv": "",
+                "join": "",
+                "role": "Artwork",
+                "tracks": "",
+                "id": 2019389,
+                "resource_url": "https://api.discogs.com/artists/2019389"
+            },
+            {
+                "name": "Andy Johns",
+                "anv": "Andrew Johns",
+                "join": "",
+                "role": "Engineer",
+                "tracks": "",
+                "id": 249830,
+                "resource_url": "https://api.discogs.com/artists/249830"
+            },
+            {
+                "name": "Chris Huston",
+                "anv": "",
+                "join": "",
+                "role": "Engineer",
+                "tracks": "",
+                "id": 295367,
+                "resource_url": "https://api.discogs.com/artists/295367"
+            },
+            {
+                "name": "Eddie Kramer",
+                "anv": "Edwin H. Kramer",
+                "join": "",
+                "role": "Engineer",
+                "tracks": "",
+                "id": 253216,
+                "resource_url": "https://api.discogs.com/artists/253216"
+            },
+            {
+                "name": "George Chkiantz",
+                "anv": "",
+                "join": "",
+                "role": "Engineer",
+                "tracks": "",
+                "id": 289710,
+                "resource_url": "https://api.discogs.com/artists/289710"
+            },
+            {
+                "name": "Eddie Kramer",
+                "anv": "Edwin H. Kramer",
+                "join": "",
+                "role": "Engineer [Director Of Engineering]",
+                "tracks": "",
+                "id": 253216,
+                "resource_url": "https://api.discogs.com/artists/253216"
+            },
+            {
+                "name": "Peter Grant",
+                "anv": "",
+                "join": "",
+                "role": "Executive-Producer",
+                "tracks": "",
+                "id": 259439,
+                "resource_url": "https://api.discogs.com/artists/259439"
+            },
+            {
+                "name": "Jimmy Page",
+                "anv": "",
+                "join": "",
+                "role": "Producer",
+                "tracks": "",
+                "id": 180585,
+                "resource_url": "https://api.discogs.com/artists/180585"
+            }
+        ],
+        "images": [
+            {
+                "type": "primary",
+                "uri": "https://i.discogs.com/e1raRFtN9nyaXUG2XyF9C1FDd93sRgn75KZicdvdGJs/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjIx/MS0yMDU3LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/e1raRFtN9nyaXUG2XyF9C1FDd93sRgn75KZicdvdGJs/rs:fit/g:sm/q:90/h:591/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjIx/MS0yMDU3LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/SEfv9iaqF0MZiVxWNag5gvLwnpSbc0iPvW4FVT0NN1E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjIx/MS0yMDU3LmpwZWc.jpeg",
+                "width": 600,
+                "height": 591
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/6dfRALtKc0rFI_IPsQUNrKjZHiddK_bWkS0xjf34eTU/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjIx/NC05NDU4LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/6dfRALtKc0rFI_IPsQUNrKjZHiddK_bWkS0xjf34eTU/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjIx/NC05NDU4LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/HxpJrHt_9l4AnQTonk_MSp53A5fNofhOlVQX6n7Yaq4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjIx/NC05NDU4LmpwZWc.jpeg",
+                "width": 596,
+                "height": 600
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/8UF_wweYO5oFl38nKlxRvCYqqT906j_Xs3aJKBRt0nY/rs:fit/g:sm/q:90/h:297/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI0/MS0yMjgyLmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/8UF_wweYO5oFl38nKlxRvCYqqT906j_Xs3aJKBRt0nY/rs:fit/g:sm/q:90/h:297/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI0/MS0yMjgyLmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/jDMdUFdB8s_zwX89uofLiRzXAmLKR2Tp_XrKZkpXoJE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI0/MS0yMjgyLmpwZWc.jpeg",
+                "width": 600,
+                "height": 297
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/gJRq_-2RePgfVOn7-uWT2G_QyIRDAtCkdE-2F2ACQUY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI1/NC01NDQzLmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/gJRq_-2RePgfVOn7-uWT2G_QyIRDAtCkdE-2F2ACQUY/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI1/NC01NDQzLmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/Tq57SUBIFxSGLzGgZ7p5LTLwGSdXc3OHXILR5bwXMcc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI1/NC01NDQzLmpwZWc.jpeg",
+                "width": 600,
+                "height": 594
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/z7l8Bi8eOt08hZuo3jOOrybSU1RnbUl9TwTqURD5qfk/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI1/Ny0zNDU4LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/z7l8Bi8eOt08hZuo3jOOrybSU1RnbUl9TwTqURD5qfk/rs:fit/g:sm/q:90/h:590/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI1/Ny0zNDU4LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/f2wgL8uYGvG3efDDJvjd5-DURd_OK_NVooXIARr0Imc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI1/Ny0zNDU4LmpwZWc.jpeg",
+                "width": 600,
+                "height": 590
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/dvLKPwuacAt0-AzZxhA5gJ0-cCASuU_kwedIlbNa_vc/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI2/MC0zODQwLmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/dvLKPwuacAt0-AzZxhA5gJ0-cCASuU_kwedIlbNa_vc/rs:fit/g:sm/q:90/h:600/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI2/MC0zODQwLmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/WHFL_9hkuYuDhlKqnGmDLpSxh-sTgRi49O4IXB_dyzE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI2/MC0zODQwLmpwZWc.jpeg",
+                "width": 598,
+                "height": 600
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/KTpZgnsp00qZRerCCjL1lfgs8DrHoaHzECJnrq0QWuE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI2/Mi02NTg5LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/KTpZgnsp00qZRerCCjL1lfgs8DrHoaHzECJnrq0QWuE/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI2/Mi02NTg5LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/vW0fd96-PdfFzBOG1-7IKfFkLoKBpYDMMWe-_btsTWI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjI2/Mi02NTg5LmpwZWc.jpeg",
+                "width": 600,
+                "height": 598
+            }
+        ],
+        "thumb": "https://i.discogs.com/SEfv9iaqF0MZiVxWNag5gvLwnpSbc0iPvW4FVT0NN1E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQwOTU1/MjItMTc1MjkzNjIx/MS0yMDU3LmpwZWc.jpeg",
+        "estimated_weight": 230,
+        "blocked_from_sale": false,
+        "is_offensive": false
+    },
+    "fetched_at": 1797498115995
+}

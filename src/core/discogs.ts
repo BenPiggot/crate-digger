@@ -37,7 +37,8 @@ export interface RawRelease {
     labels?: { name?: string; catno?: string }[];
     formats?: { name?: string; descriptions?: string[] }[];
     format?: string;
-    identifiers?: { type?: string; value?: string }[];
+    identifiers?: { type?: string; value?: string; description?: string }[];
+    notes?: string;
     thumb?: string;
     uri?: string;
     master_id?: number;
@@ -332,6 +333,10 @@ export function toRelease(r: RawRelease): Release {
         .filter((i) => i.type === "Barcode")
         .map((i) => (i.value ?? "").replace(/\D/g, ""))
         .filter(Boolean);
+    const runouts = (r.identifiers ?? [])
+        .filter((i) => i.type === "Matrix / Runout")
+        .map((i) => (i.value ?? "").trim())
+        .filter(Boolean);
     return {
         id: r.id,
         title: r.title ?? "",
@@ -343,6 +348,7 @@ export function toRelease(r: RawRelease): Release {
         formats,
         format_description: r.format ?? null,
         barcodes: [...new Set(barcodes)],
+        runouts: [...new Set(runouts)],
         thumb: r.thumb ?? null,
         url: r.uri ?? null,
         master_id: r.master_id ?? null,
@@ -361,8 +367,23 @@ export function toVersion(r: RawVersion): Release {
         formats: r.major_formats ?? [],
         format_description: r.format ?? null,
         barcodes: [],
+        runouts: [],
         thumb: r.thumb ?? null,
         url: r.resource_url ?? null,
         master_id: null,
+    };
+}
+
+export function releaseToVersion(r: Release): RawVersion {
+    return {
+        id: r.id,
+        title: r.title,
+        ...(r.format_description !== null && { format: r.format_description }),
+        major_formats: r.formats,
+        ...(r.label !== null && { label: r.label }),
+        ...(r.catno !== null && { catno: r.catno }),
+        ...(r.country !== null && { country: r.country }),
+        ...(r.year !== null && { released: String(r.year) }),
+        ...(r.url !== null && { resource_url: r.url }),
     };
 }

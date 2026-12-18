@@ -21,7 +21,9 @@
         "format:check": "prettier --check .",
         "test": "vitest run",
         "test:watch": "vitest",
-        "check": "npm run typecheck && npm run lint && npm run format:check && npm test"
+        "check": "npm run typecheck && npm run lint && npm run format:check && npm test",
+        "eval": "tsx eval/scripts/eval-identify.ts",
+        "eval:record": "tsx eval/scripts/eval-identify.ts --record"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",

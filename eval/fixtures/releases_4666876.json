@@ -1,0 +1,271 @@
+{
+    "value": {
+        "id": 4666876,
+        "status": "Accepted",
+        "year": 1990,
+        "resource_url": "https://api.discogs.com/releases/4666876",
+        "uri": "https://www.discogs.com/release/4666876-Joey-Beltram-Beltram-Vol-1",
+        "artists": [
+            {
+                "name": "Joey Beltram",
+                "anv": "",
+                "join": "",
+                "role": "",
+                "tracks": "",
+                "id": 891,
+                "resource_url": "https://api.discogs.com/artists/891",
+                "thumbnail_url": "https://i.discogs.com/gwFzUSX6cBprusjhFT4Hnwfx3RUP4568_fKlzeJLnM4/rs:fit/g:sm/q:90/h:600/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTg5MS0x/MzA5Mjc0NzkyLmpw/ZWc.jpeg"
+            }
+        ],
+        "artists_sort": "Joey Beltram",
+        "labels": [
+            {
+                "name": "R & S Records",
+                "catno": "RS 926",
+                "entity_type": "1",
+                "entity_type_name": "Label",
+                "id": 245,
+                "resource_url": "https://api.discogs.com/labels/245",
+                "thumbnail_url": "https://i.discogs.com/_N2CVV8Zx5dgxcfBExsvfC7yHaXzr5KTnwwQSRTwJHQ/rs:fit/g:sm/q:90/h:600/w:382/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI0NS0x/NjEyNTM1NDYzLTI4/NjUuanBlZw.jpeg"
+            }
+        ],
+        "series": [],
+        "companies": [
+            {
+                "name": "R&S Laboratories",
+                "catno": "",
+                "entity_type": "23",
+                "entity_type_name": "Recorded At",
+                "id": 280028,
+                "resource_url": "https://api.discogs.com/labels/280028"
+            },
+            {
+                "name": "R&S Laboratories",
+                "catno": "",
+                "entity_type": "27",
+                "entity_type_name": "Mixed At",
+                "id": 280028,
+                "resource_url": "https://api.discogs.com/labels/280028"
+            },
+            {
+                "name": "On-One Studios",
+                "catno": "",
+                "entity_type": "23",
+                "entity_type_name": "Recorded At",
+                "id": 392706,
+                "resource_url": "https://api.discogs.com/labels/392706",
+                "thumbnail_url": "https://i.discogs.com/O_xMhWg-sxJtQuDJ5NhFGhZ_26GR7P93Rb1-6n6kNWc/rs:fit/g:sm/q:90/h:406/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5Mjcw/Ni0xNzE2MzAwNjky/LTU2OTUuanBlZw.jpeg"
+            },
+            {
+                "name": "On-One Studios",
+                "catno": "",
+                "entity_type": "27",
+                "entity_type_name": "Mixed At",
+                "id": 392706,
+                "resource_url": "https://api.discogs.com/labels/392706",
+                "thumbnail_url": "https://i.discogs.com/O_xMhWg-sxJtQuDJ5NhFGhZ_26GR7P93Rb1-6n6kNWc/rs:fit/g:sm/q:90/h:406/w:598/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTM5Mjcw/Ni0xNzE2MzAwNjky/LTU2OTUuanBlZw.jpeg"
+            },
+            {
+                "name": "R & S Records",
+                "catno": "",
+                "entity_type": "13",
+                "entity_type_name": "Phonographic Copyright (p)",
+                "id": 245,
+                "resource_url": "https://api.discogs.com/labels/245",
+                "thumbnail_url": "https://i.discogs.com/_N2CVV8Zx5dgxcfBExsvfC7yHaXzr5KTnwwQSRTwJHQ/rs:fit/g:sm/q:90/h:600/w:382/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI0NS0x/NjEyNTM1NDYzLTI4/NjUuanBlZw.jpeg"
+            },
+            {
+                "name": "R & S Records",
+                "catno": "",
+                "entity_type": "14",
+                "entity_type_name": "Copyright (c)",
+                "id": 245,
+                "resource_url": "https://api.discogs.com/labels/245",
+                "thumbnail_url": "https://i.discogs.com/_N2CVV8Zx5dgxcfBExsvfC7yHaXzr5KTnwwQSRTwJHQ/rs:fit/g:sm/q:90/h:600/w:382/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI0NS0x/NjEyNTM1NDYzLTI4/NjUuanBlZw.jpeg"
+            },
+            {
+                "name": "Foon",
+                "catno": "",
+                "entity_type": "29",
+                "entity_type_name": "Mastered At",
+                "id": 213793,
+                "resource_url": "https://api.discogs.com/labels/213793",
+                "thumbnail_url": "https://i.discogs.com/AHNxytfxcHfxTen1f-WIqRyN8a1fMeDij-71ZtEJmAs/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTIxMzc5/My0xNjE0NTU4NTIx/LTUxNjguanBlZw.jpeg"
+            }
+        ],
+        "formats": [
+            {
+                "name": "Vinyl",
+                "qty": "1",
+                "descriptions": ["12\"", "45 RPM"],
+                "text": "Gray Label"
+            }
+        ],
+        "data_quality": "Needs Vote",
+        "community": {
+            "have": 208,
+            "want": 740,
+            "rating": { "count": 35, "average": 4.6 },
+            "submitter": {
+                "username": "sellmyrecords",
+                "resource_url": "https://api.discogs.com/users/sellmyrecords"
+            },
+            "contributors": [
+                {
+                    "username": "sellmyrecords",
+                    "resource_url": "https://api.discogs.com/users/sellmyrecords"
+                },
+                {
+                    "username": "Mentasm76",
+                    "resource_url": "https://api.discogs.com/users/Mentasm76"
+                },
+                { "username": "razors", "resource_url": "https://api.discogs.com/users/razors" },
+                { "username": "mazi", "resource_url": "https://api.discogs.com/users/mazi" },
+                { "username": "ToenS", "resource_url": "https://api.discogs.com/users/ToenS" },
+                { "username": "-MKII-", "resource_url": "https://api.discogs.com/users/-MKII-" },
+                {
+                    "username": "dub_e_72",
+                    "resource_url": "https://api.discogs.com/users/dub_e_72"
+                },
+                { "username": "chyara", "resource_url": "https://api.discogs.com/users/chyara" }
+            ],
+            "data_quality": "Needs Vote",
+            "status": "Accepted"
+        },
+        "format_quantity": 1,
+        "date_added": "2013-06-18T15:25:17-07:00",
+        "date_changed": "2022-11-08T02:46:19-08:00",
+        "num_for_sale": 5,
+        "lowest_price": 23.08,
+        "master_id": 27621,
+        "master_url": "https://api.discogs.com/masters/27621",
+        "title": "Beltram Vol. 1",
+        "country": "Belgium",
+        "released": "1990",
+        "notes": "This version has \"Order To Dance\" printed in white on the A side label compared to [r2085] which has \"Order To Dance\" printed in red on both sides.\n\nThe A Side label is black and there's no artist or track information.\nThe B Side label is gray and contains the artist and track information for both sides.\n\nRecorded & mixed at the R&S Laboratories Ghent/Belgium\nTrack A1 recorded & mixed at On-One Studio's New York\nP & © R & S Records\nMade In Belgium",
+        "released_formatted": "1990",
+        "identifiers": [
+            { "type": "Rights Society", "value": "SABAM TM" },
+            {
+                "type": "Matrix / Runout",
+                "value": "RS 926 • A1 FOON MASTERING",
+                "description": "Runout side A"
+            },
+            { "type": "Matrix / Runout", "value": "RS 926 - B1", "description": "Runout side B" }
+        ],
+        "videos": [
+            {
+                "uri": "https://www.youtube.com/watch?v=lk16KZTzVUo",
+                "title": "Joey Beltram - Energy Flash (1990)",
+                "description": "R&S Records",
+                "duration": 353,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=llYNLC9uP48",
+                "title": "Joey Beltram - Jazz 3033 [RS 926]",
+                "description": "Joey Beltram – Beltram Vol. 1\nLabel: R & S Records – RS 926\nFormat: Vinyl, 12\", 45 RPM, Gray Info Side Label\nCountry: Belgium\nReleased: 1990\nGenre: Electronic\nStyle: Breakbeat, Techno\n\nSuport the artist and buy the track\nhttps://www.discogs.com/master/276",
+                "duration": 211,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=zIyihBp8z90",
+                "title": "Joey Beltram - Subsonic Trance [RS 926]",
+                "description": "Joey Beltram – Beltram Vol. 1\nLabel: R & S Records – RS 926\nFormat: Vinyl, 12\", 45 RPM, Gray Info Side Label\nCountry: Belgium\nReleased: 1990\nGenre: Electronic\nStyle: Breakbeat, Techno\n\nSuport the artist and buy the track\nhttps://www.discogs.com/master/276",
+                "duration": 293,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=tGuQOArd7RA",
+                "title": "Joey Beltram - Psycho Bass [RS 926]",
+                "description": "Joey Beltram – Beltram Vol. 1\nLabel: R & S Records – RS 926\nFormat: Vinyl, 12\", 45 RPM, Gray Info Side Label\nCountry: Belgium\nReleased: 1990\nGenre: Electronic\nStyle: Breakbeat, Techno\n\nSuport the artist and buy the track\nhttps://www.discogs.com/master/276",
+                "duration": 301,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=gFEr8retE1A",
+                "title": "Joey Beltram - Energy Flash [RS 926]",
+                "description": "Joey Beltram – Beltram Vol. 1\nLabel: R & S Records – RS 926\nFormat: Vinyl, 12\", 45 RPM, Gray Info Side Label\nCountry: Belgium\nReleased: 1990\nGenre: Electronic\nStyle: Breakbeat, Techno\n\nSuport the artist and buy the track\nhttps://www.discogs.com/master/276",
+                "duration": 351,
+                "embed": true
+            }
+        ],
+        "genres": ["Electronic"],
+        "styles": ["Techno", "Breakbeat", "Acid"],
+        "tracklist": [
+            { "position": "", "type_": "heading", "title": "Black Side:", "duration": "" },
+            {
+                "position": "A1",
+                "type_": "track",
+                "title": "Energy Flash",
+                "extraartists": [
+                    {
+                        "name": "Joey Beltram",
+                        "anv": "",
+                        "join": "",
+                        "role": "Recorded By, Mixed By",
+                        "tracks": "",
+                        "id": 891,
+                        "resource_url": "https://api.discogs.com/artists/891"
+                    }
+                ],
+                "duration": "5:43"
+            },
+            { "position": "A2", "type_": "track", "title": "Jazz 3033", "duration": "3:28" },
+            { "position": "", "type_": "heading", "title": "This Side:", "duration": "" },
+            { "position": "B1", "type_": "track", "title": "Subsonic Trance", "duration": "4:48" },
+            { "position": "B2", "type_": "track", "title": "Psycho Bass", "duration": "5:00" }
+        ],
+        "extraartists": [
+            {
+                "name": "Per Martinsen",
+                "anv": "Per M. (The Alien)",
+                "join": "",
+                "role": "Programmed By, Engineer",
+                "tracks": "",
+                "id": 52170,
+                "resource_url": "https://api.discogs.com/artists/52170"
+            },
+            {
+                "name": "Joey Beltram",
+                "anv": "",
+                "join": "",
+                "role": "Written-By, Producer",
+                "tracks": "",
+                "id": 891,
+                "resource_url": "https://api.discogs.com/artists/891"
+            }
+        ],
+        "images": [
+            {
+                "type": "primary",
+                "uri": "https://i.discogs.com/X8pRbLC3ruVUlraJ2YmQEw5HrOG3sN3PaDD7DyiTIlU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjY4/NzYtMTY2NzkwNDM3/Mi0yOTk0LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/X8pRbLC3ruVUlraJ2YmQEw5HrOG3sN3PaDD7DyiTIlU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjY4/NzYtMTY2NzkwNDM3/Mi0yOTk0LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/MqzW9dryWzvie4ulRdTQY5mVYJDOrjnhy7bRxlf8ylk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjY4/NzYtMTY2NzkwNDM3/Mi0yOTk0LmpwZWc.jpeg",
+                "width": 600,
+                "height": 595
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/bY10kjc9UwG6rSpSFQFJuT28pIu6nPGk1unuoR0HOjA/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjY4/NzYtMTQ3MDMxNjAw/Ny0zODI0LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/bY10kjc9UwG6rSpSFQFJuT28pIu6nPGk1unuoR0HOjA/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjY4/NzYtMTQ3MDMxNjAw/Ny0zODI0LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/J5DyQwJHKg44fo2wrq7oGMXPcpYWxfl94i-rJtkWQQ8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjY4/NzYtMTQ3MDMxNjAw/Ny0zODI0LmpwZWc.jpeg",
+                "width": 600,
+                "height": 598
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/fTOHP3JG3yRi0ZdvQ2n5v_HW36-4bV4-bHnDHa4ETLM/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjY4/NzYtMTM3MTU5Mzc2/Mi00MzE3LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/fTOHP3JG3yRi0ZdvQ2n5v_HW36-4bV4-bHnDHa4ETLM/rs:fit/g:sm/q:90/h:579/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjY4/NzYtMTM3MTU5Mzc2/Mi00MzE3LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/OfAap1Af1hWqSglT8vAwvt7ADrHycexHDksRIq0lLlE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjY4/NzYtMTM3MTU5Mzc2/Mi00MzE3LmpwZWc.jpeg",
+                "width": 600,
+                "height": 579
+            }
+        ],
+        "thumb": "https://i.discogs.com/MqzW9dryWzvie4ulRdTQY5mVYJDOrjnhy7bRxlf8ylk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTQ2NjY4/NzYtMTY2NzkwNDM3/Mi0yOTk0LmpwZWc.jpeg",
+        "estimated_weight": 230,
+        "blocked_from_sale": false,
+        "is_offensive": false
+    },
+    "fetched_at": 1797498155006
+}
