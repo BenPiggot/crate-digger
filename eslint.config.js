@@ -5,7 +5,7 @@ import globals from "globals";
 import tseslint from "typescript-eslint";
 
 export default tseslint.config(
-    { ignores: ["dist/", "coverage/", "node_modules/", ".github/"] },
+    { ignores: ["dist/", "coverage/", ".github/modernize/"] },
     eslint.configs.recommended,
     // Type-aware rules catch async mistakes such as un-awaited promises.
     ...tseslint.configs.recommendedTypeChecked,

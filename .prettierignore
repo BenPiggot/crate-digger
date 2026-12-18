@@ -3,4 +3,4 @@ coverage/
 package-lock.json
 PLAN.md
 README.md
-eval/fixtures/
+.github/modernize/
