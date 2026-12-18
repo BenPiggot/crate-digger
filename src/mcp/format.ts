@@ -279,6 +279,6 @@ function formatCopiesForSale(p: PressingForSale): string {
 }
 
 function filterCopiesForSale(pressings: PressingForSale[]): string {
-    const forSale = pressings.filter((p) => p.discogs_market?.num_for_sale ?? 0 > 0);
+    const forSale = pressings.filter((p) => (p.discogs_market?.num_for_sale ?? 0) > 0);
     return `${forSale.length} have copies for sale.`;
 }
