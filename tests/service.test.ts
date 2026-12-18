@@ -438,11 +438,11 @@ describe("copyDetails and refreshSellers", () => {
 });
 
 describe("findPressingsForSale", () => {
-    it("returns pressings for sale, cheapest first", async () => {
+    it("returns all pressings, cheapest first", async () => {
         const http = mockFetch();
         mockPressingsForSale(http);
         const pressingResult = await make(http).findPressingsForSale(123);
-        expect(pressingResult.pressings.map((p) => p.release.id)).toEqual([123, 201, 202]);
+        expect(pressingResult.pressings.map((p) => p.release.id)).toEqual([123, 201, 202, 204]);
         expect(pressingResult).toMatchObject({
             checked: 4,
             release_id: 123,

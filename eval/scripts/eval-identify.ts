@@ -23,8 +23,8 @@ const settings = {
 };
 
 if (!record) {
-    // eslint-disable-next-line @typescript-eslint/no-base-to-string
     globalThis.fetch = (input) =>
+        // eslint-disable-next-line @typescript-eslint/no-base-to-string
         Promise.reject(new Error(`Not recorded: ${String(input)}. Run eval:record first.`));
 }
 
