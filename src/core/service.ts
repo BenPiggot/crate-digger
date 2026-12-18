@@ -298,7 +298,6 @@ export class CrateDigger {
 
         const forSale = pressings
             .slice(0, opts.limit ? opts.limit : pressings.length)
-            .filter((p) => (p.discogs_market?.num_for_sale ?? 0) > 0)
             .filter((p) => {
                 const lowestPrice = p.discogs_market?.lowest_price;
                 return (

@@ -22,7 +22,7 @@ export const DEFAULT_SETTINGS: Settings = {
     userAgent: "crate-digger/0.1 +https://github.com/BenPiggot/crate-digger",
     discogsSellers: [],
     cacheDir: "~/.cache/crate-digger",
-    inventoryTtlHours: 12,
+    inventoryTtlHours: 48,
     maxInventoryPages: 100,
     statsTtlHours: 3,
     versionsTtlHours: 24,

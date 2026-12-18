@@ -3,6 +3,7 @@ import type { SellerScanSummary } from "../core/listing-source.js";
 import type {
     Copy,
     MarketStats,
+    PressingForSale,
     PressingMatch,
     Release,
     ReleaseSearchResult,
@@ -125,10 +126,11 @@ export function formatPressingsForSale(pressingsResult: FindPressingsForSaleResu
     const pressings = pressingsResult.pressings;
     const lines = pressings.map((p) =>
         [
+            p.discogs_market?.num_for_sale === 0 ? "Checked: none for sale." : "",
             `Release ID: ${p.release.id}`,
             `Label: ${p.release.label ?? "?"} | Catno: ${p.release.catno ?? "?"}`,
             `Country: ${p.release.country ?? "?"} | Year: ${p.release.year ?? "?"} | Format: ${[...p.release.formats, p.release.format_description].filter(Boolean).join(", ")}`,
-            `Copies for sale: ${p.discogs_market?.num_for_sale ?? "?"} | Lowest price: ${p.discogs_market?.lowest_price ?? "?"} ${p.discogs_market?.currency ?? ""}`,
+            p.discogs_market?.num_for_sale ?  formatCopiesForSale(p) : "",
             `Link: ${p.sell_url}`,
         ].join("\n"),
     );
@@ -269,4 +271,8 @@ function describeMatch(m: PressingMatch): string[] {
         ...(r.runouts.length > 0 ? [`  Runouts: ${r.runouts.join(", ")}`] : []),
         ...(r.url !== null ? [`  ${r.url}`] : []),
     ];
+}
+
+function formatCopiesForSale(p: PressingForSale): string {
+    return `Copies for sale: ${p.discogs_market?.num_for_sale ?? "?"} | Lowest price: ${p.discogs_market?.lowest_price ?? "?"} ${p.discogs_market?.currency ?? ""}`
 }
