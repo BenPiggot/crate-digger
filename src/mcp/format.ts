@@ -130,15 +130,16 @@ export function formatPressingsForSale(pressingsResult: FindPressingsForSaleResu
             `Release ID: ${p.release.id}`,
             `Label: ${p.release.label ?? "?"} | Catno: ${p.release.catno ?? "?"}`,
             `Country: ${p.release.country ?? "?"} | Year: ${p.release.year ?? "?"} | Format: ${[...p.release.formats, p.release.format_description].filter(Boolean).join(", ")}`,
-            p.discogs_market?.num_for_sale ?  formatCopiesForSale(p) : "",
+            p.discogs_market?.num_for_sale ? formatCopiesForSale(p) : "",
             `Link: ${p.sell_url}`,
         ].join("\n"),
     );
 
     const r = pressingsResult;
 
-    const masterSummaryText = r.master_id ? `Master ${r.master_id} has ${r.total_versions} versions. ` : 
-        `${r.release_id ? `Release ${r.release_id} has no master ` : ""}`;
+    const masterSummaryText = r.master_id
+        ? `Master ${r.master_id} has ${r.total_versions} versions. `
+        : `${r.release_id ? `Release ${r.release_id} has no master ` : ""}`;
     const summary: string[] = [
         `${masterSummaryText}Checked ${r.checked} pressings; ${r.pressings.length} have copies for sale. `,
     ];
@@ -274,5 +275,5 @@ function describeMatch(m: PressingMatch): string[] {
 }
 
 function formatCopiesForSale(p: PressingForSale): string {
-    return `Copies for sale: ${p.discogs_market?.num_for_sale ?? "?"} | Lowest price: ${p.discogs_market?.lowest_price ?? "?"} ${p.discogs_market?.currency ?? ""}`
+    return `Copies for sale: ${p.discogs_market?.num_for_sale ?? "?"} | Lowest price: ${p.discogs_market?.lowest_price ?? "?"} ${p.discogs_market?.currency ?? ""}`;
 }

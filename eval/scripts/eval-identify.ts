@@ -19,12 +19,13 @@ const settings = {
     cacheDir: "eval/fixtures",
     versionsTtlHours: FOREVER,
     releasesTtlHours: FOREVER,
-    statsTtlHours: FOREVER
-}
+    statsTtlHours: FOREVER,
+};
 
 if (!record) {
     // eslint-disable-next-line @typescript-eslint/no-base-to-string
-    globalThis.fetch = (input) => Promise.reject(new Error(`Not recorded: ${String(input)}. Run eval:record first.`))
+    globalThis.fetch = (input) =>
+        Promise.reject(new Error(`Not recorded: ${String(input)}. Run eval:record first.`));
 }
 
 const cases: EvalCase[] = JSON.parse(await readFile("eval/pressings.json", "utf-8")) as EvalCase[];
@@ -35,7 +36,7 @@ let top2 = 0;
 let confidentAndWrong = 0;
 const misses: string[] = [];
 
-for (const c of cases) { 
+for (const c of cases) {
     const result = await digger.identifyPressing(c.target, c.clues);
     const ids = result.matches.map((m) => m.release.id);
     const rank = ids.indexOf(c.expected_release_id);
@@ -44,10 +45,10 @@ for (const c of cases) {
     if (result.confident && rank !== 0) confidentAndWrong++;
     if (rank !== 0) {
         misses.push(
-                `${c.name}: expected ${c.expected_release_id}, got [${ids.join(", ")}]` +
+            `${c.name}: expected ${c.expected_release_id}, got [${ids.join(", ")}]` +
                 (rank === -1 ? " (not in top 3)" : ` (ranked ${rank + 1})`),
-            );
-    }   
+        );
+    }
 }
 
 const pct = (n: number) => `${((100 * n) / cases.length).toFixed(0)}%`;

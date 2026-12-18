@@ -181,27 +181,17 @@ export function createServer(): McpServer {
                     .describe("The maximum number of pressings to return."),
             },
         },
-        safe(
-            async ({
-                release_id,
-                max_price,
+        safe(async ({ release_id, max_price, format, country, year, refresh, limit }) => {
+            const data = await digger.findPressingsForSale(release_id, {
+                maxPrice: max_price,
                 format,
                 country,
-                year,
+                released: year,
                 refresh,
                 limit,
-            }) => {
-                const data = await digger.findPressingsForSale(release_id, {
-                    maxPrice: max_price,
-                    format,
-                    country,
-                    released: year,
-                    refresh,
-                    limit,
-                });
-                return formatPressingsForSale(data);
-            },
-        ),
+            });
+            return formatPressingsForSale(data);
+        }),
     );
 
     server.registerTool(

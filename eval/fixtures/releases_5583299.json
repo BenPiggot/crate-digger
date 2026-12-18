@@ -1,1 +1,668 @@
-{"value":{"id":5583299,"status":"Accepted","year":1971,"resource_url":"https://api.discogs.com/releases/5583299","uri":"https://www.discogs.com/release/5583299-The-Rolling-Stones-Sticky-Fingers","artists":[{"name":"The Rolling Stones","anv":"","join":"","role":"","tracks":"","id":20991,"resource_url":"https://api.discogs.com/artists/20991","thumbnail_url":"https://i.discogs.com/SKVv6IV3G9qYXZwYk6lAao1OnVbogks50GvVk6eISqk/rs:fit/g:sm/q:90/h:600/w:521/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIwOTkx/LTE2NTY5NjI2MTUt/OTA3Ny5qcGVn.jpeg"}],"artists_sort":"Rolling Stones, The","labels":[{"name":"Rolling Stones Records","catno":"COC 59100","entity_type":"1","entity_type_name":"Label","id":33962,"resource_url":"https://api.discogs.com/labels/33962","thumbnail_url":"https://i.discogs.com/quOCHnuCamP6CtR7lrq9EkaU46OPf0CETLhZOz6CTDA/rs:fit/g:sm/q:90/h:562/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzOTYy/LTE3OTIzMTcxNTUt/MTc1NS5qcGVn.jpeg"}],"series":[],"companies":[{"name":"Kinney Record Group International","catno":"","entity_type":"9","entity_type_name":"Distributed By","id":640338,"resource_url":"https://api.discogs.com/labels/640338"},{"name":"Mirage Music","catno":"","entity_type":"21","entity_type_name":"Published By","id":266163,"resource_url":"https://api.discogs.com/labels/266163","thumbnail_url":"https://i.discogs.com/FYS48dqm0oT1SUculaB-VC6QX0AJmRuawsISWvJr-2s/rs:fit/g:sm/q:90/h:145/w:170/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NjE2/My0xNjMyMDUzNTU0/LTY2MjIuanBlZw.jpeg"}],"formats":[{"name":"Vinyl","qty":"1","descriptions":["LP","Album"],"text":"Gatefold Zipper cover"}],"data_quality":"Needs Vote","community":{"have":3011,"want":2802,"rating":{"count":263,"average":4.33},"submitter":{"username":"stivesrecords","resource_url":"https://api.discogs.com/users/stivesrecords"},"contributors":[{"username":"stivesrecords","resource_url":"https://api.discogs.com/users/stivesrecords"},{"username":"valparaiso","resource_url":"https://api.discogs.com/users/valparaiso"},{"username":"Tarantxon","resource_url":"https://api.discogs.com/users/Tarantxon"},{"username":"DiscogsUpdateBot","resource_url":"https://api.discogs.com/users/DiscogsUpdateBot"},{"username":"holeforce","resource_url":"https://api.discogs.com/users/holeforce"},{"username":"kosats_","resource_url":"https://api.discogs.com/users/kosats_"},{"username":"RECORDSCOUT","resource_url":"https://api.discogs.com/users/RECORDSCOUT"},{"username":"Opdiner","resource_url":"https://api.discogs.com/users/Opdiner"},{"username":"andrelin","resource_url":"https://api.discogs.com/users/andrelin"},{"username":"MarcelMaria","resource_url":"https://api.discogs.com/users/MarcelMaria"},{"username":"rdvriese","resource_url":"https://api.discogs.com/users/rdvriese"},{"username":"ab32365","resource_url":"https://api.discogs.com/users/ab32365"},{"username":"zelik","resource_url":"https://api.discogs.com/users/zelik"},{"username":"Giorgioneone","resource_url":"https://api.discogs.com/users/Giorgioneone"},{"username":"vinylrecycling","resource_url":"https://api.discogs.com/users/vinylrecycling"}],"data_quality":"Needs Vote","status":"Accepted"},"format_quantity":1,"date_added":"2014-04-11T05:12:17-07:00","date_changed":"2025-12-30T01:04:31-08:00","num_for_sale":17,"lowest_price":98.71,"master_id":23828,"master_url":"https://api.discogs.com/masters/23828","title":"Sticky Fingers","country":"UK","released":"1971","notes":"\"Small\" metal zipper on front \nA printing error allowed a few copies to leave the factory with a gatefold sleeve instead of a top opening sleeve.\nThe runouts are stamped except for \"T.M.L. ROLLING STONES RECORDS\" which is etched.","released_formatted":"1971","identifiers":[{"type":"Matrix / Runout","value":"COC 59100-A","description":"Label A"},{"type":"Matrix / Runout","value":"COC 59100-B","description":"Label B"},{"type":"Matrix / Runout","value":"COC 59100 A4 T.M.L. ROLLING STONES RECORDS","description":"A-Side runout variant 1"},{"type":"Matrix / Runout","value":"COC 59100 B3 T.M.L. ROLLING STONES RECORDS","description":"B-Side runout variant 1"},{"type":"Matrix / Runout","value":"COC 59100 A3 T.M.L. ROLLING STONES RECORDS","description":"A-Side runout variant 2"},{"type":"Matrix / Runout","value":"COC 59100 B4 T.M.L. ROLLING STONES RECORDS","description":"B-Side runout variant 2"},{"type":"Matrix / Runout","value":"COC-59100- A4 T.M.L. ROLLING STONES RECORDS","description":"A-Side runout  variant 3"},{"type":"Matrix / Runout","value":"COC 59100 B4 T.M.L. ROLLING STONES RECORDS","description":"B-Side runout variant 3"},{"type":"Matrix / Runout","value":"COC 59100 A3 T.M.L. ROLLING STONES RECORDS","description":"A-Side runout variant 4"},{"type":"Matrix / Runout","value":"COC 59100 B3 T.M.L. ROLLING STONES RECORDS","description":"B-Side runout variant 4"}],"videos":[{"uri":"https://www.youtube.com/watch?v=59K2kF6o9Tk","title":"the rolling stones   brown sugar","description":" ","duration":231,"embed":true},{"uri":"https://www.youtube.com/watch?v=U0c9B1nyuKM","title":"The Rolling Stones - Sticky Fingers Including Bonus Tracks Full Album (2023)","description":"The Rolling Stones - Sticky Fingers Including Bonus Tracks Full Album (2023)  \nTrack 01. - \"I Don't Know The Reason Why (Hillside Blues)\" (M. Jagger - K. Richards) Recorded at \"Elektra Studios\", Los Angeles, US (October 1969) - Unreleased\nTrack 02 - \"Silv","duration":0,"embed":true},{"uri":"https://www.youtube.com/watch?v=2Nf90YKfQXA","title":"Brown Sugar","description":"Provided to YouTube by Universal Music Group\n\nBrown Sugar · The Rolling Stones\n\nHot Rocks 1964-1971\n\n℗ 1971 ABKCO Music & Records Inc.\n\nReleased on: 1972-01-11\n\nProducer: Jimmy Miller\nComposer Lyricist: Mick Jagger\nComposer Lyricist: Keith Richards\n\nAuto-","duration":230,"embed":true},{"uri":"https://www.youtube.com/watch?v=qpB8XyFSY5E","title":"Moonlight Mile (2009 Mix)","description":"Provided to YouTube by Universal Music Group\n\nMoonlight Mile (2009 Mix) · The Rolling Stones\n\nSticky Fingers\n\n℗ 1971 Promotone B.V., under exclusive licence to Universal International Music B.V\n\nReleased on: 2009-01-01\n\nBassvocalist: Bill Wyman\nComposer L","duration":358,"embed":true},{"uri":"https://www.youtube.com/watch?v=3B0Y3LUqr1Q","title":"Rolling Stones - Brown Sugar - 1971 - Top of The Pops - BBC UK.","description":" ","duration":226,"embed":true},{"uri":"https://www.youtube.com/watch?v=UFLJFl7ws_0","title":"Rolling Stones-Wild Horses","description":"From the album sticky fingers....enjoy:D\r\nlyrics:\r\nChildhood living is easy to do\r\nThe things you wanted I bought them for you\r\nGraceless lady you know who I am\r\nYou know I cant let you slide through my hands\r\n\r\nWild horses couldnt drag me away\r\nWild, wil","duration":341,"embed":true},{"uri":"https://www.youtube.com/watch?v=hxXV2UftL7Q","title":"The Rolling Stones - Brown Sugar (Top of the Pops 1971)","description":"The Rolling Stones perform 'Brown Sugar' live on Top of the Pops in March 1971.","duration":247,"embed":true},{"uri":"https://www.youtube.com/watch?v=Mu6-yRSXGR0","title":"The Rolling Stones - Sticky Fingers - (B1- B4)","description":"he Rolling Stones - Sticky Fingers - (B1-B4)\nRecorded: March 22-31, 1969 December 2-4, 1969\nStudio: Muscle Shoals Sound Studios, Alabama Olympic and Trident Studios, London Stargroves Studios, Newbury\nProducer: Jimmy Miller \nReleased: April 23, 1971 \nLabe","duration":0,"embed":true},{"uri":"https://www.youtube.com/watch?v=WkV0_p4abWM","title":"Brown sugar - Rolling Stones live (subtitulada)","description":"Brown Sugar es un tema rock compuesto por Mick Jagger y Keith Richards para su banda, The Rolling Stones, incluido en el álbum Sticky Fingers de 1971 y lanzado como sencillo.\nLa letra refleja el abuso de los terratenientes ingleses frente a sus esclavos n","duration":228,"embed":true},{"uri":"https://www.youtube.com/watch?v=Avrv8t_nEI0","title":"Dead Flowers (2009 Mix)","description":"Provided to YouTube by Universal Music Group\n\nDead Flowers (2009 Mix) · The Rolling Stones\n\nSticky Fingers\n\n℗ 1971 Promotone B.V., under exclusive licence to Universal International Music B.V\n\nReleased on: 2009-01-01\n\nBassvocalist: Bill Wyman\nVocalist, Co","duration":245,"embed":true},{"uri":"https://www.youtube.com/watch?v=MYLD4Fh_9vI","title":"The Rolling Stones - Brown Sugar [Live] HD  Marquee Club 1971 NEW","description":"The show was an intimate, rare club appearance and very little footage has been released, until now. Part of the “From The Vault” series of live concerts from the band’s archive, The Rolling Stones From The Vault: The Marquee – Live In 1971\n\nThe Rolling S","duration":268,"embed":true},{"uri":"https://www.youtube.com/watch?v=0ym_57YSHa4","title":"Sway (2009 Mix)","description":"Provided to YouTube by Universal Music Group\n\nSway (2009 Mix) · The Rolling Stones\n\nSticky Fingers\n\n℗ 1971 Promotone B.V., under exclusive licence to Universal International Music B.V\n\nReleased on: 2009-01-01\n\nComposer Lyricist: Keith Richards\nBassvocalis","duration":233,"embed":true},{"uri":"https://www.youtube.com/watch?v=r9M1xPuul4Y","title":"The Rolling Stones Explain \"Brown Sugar\"","description":"The Rolling Stones Explain \"Brown Sugar\"","duration":154,"embed":true},{"uri":"https://www.youtube.com/watch?v=JpMYjvHWqaY","title":"The Rolling Stones – Sticky Fingers -  1971 -  Album Side B - 5.1 surround STEREO in","description":"The Rolling Stones – Sticky Fingers -  1971 -  Album Side B - 5.1 surround  M1Z","duration":0,"embed":true},{"uri":"https://www.youtube.com/watch?v=n0JaJsdyrfY","title":"The Rolling Stones: Brown Sugar -  With Lyrics","description":"The Rolling Stones: Brown Sugar -  With Lyrics\n\nA collection of songs of the channel's most popular Shorts, from the 70's, complete with song lyrics.\n\nCopyright Disclaimer: According to Section 107 of the Copyright Act of 1976, certain uses of copyrighted","duration":228,"embed":true},{"uri":"https://www.youtube.com/watch?v=pxrWuOsGFmU","title":"The Rolling Stones - Sticky Fingers (1971) LP","description":"The Rolling Stones - Sticky Fingers 🎶 1971 First Press. Made in England🇬🇧👖\nTriple platinum masterpiece of musical industry. This is the coolest cover art, I've ever met. Courageous and stylish, fresh and screaming, just like Andy Warhol's style. It's been","duration":16,"embed":true},{"uri":"https://www.youtube.com/watch?v=low5u_zGaB0","title":"Rolling Stones “Brown Sugar” Live At The Max Los Angeles USA 1990 Full HD","description":"","duration":284,"embed":true},{"uri":"https://www.youtube.com/watch?v=-IvOo-R1DTU","title":"The Rolling Stones Recording of Sticky Fingers","description":"the rolling stones recording of sticky fingers\n\n0:00 Intro\n02:40 Hyde Park Concert\n03:20 Ned Kelly\n03:41 Trouble with Marriane Faithful\n05:50 Tate Murder\n07:30 US Tour\n11:20 You Gotta Move\n12:05 Brown Sugar\n13:13 Wild Horses\n15:50 Altamont Festival\n20:10 ","duration":0,"embed":true},{"uri":"https://www.youtube.com/watch?v=C0bxMWdOMbs","title":"Rolling Stones - Brown Sugar (live) HD","description":"Live A Bigger Bang Tour. Austin, Texas. 2006","duration":416,"embed":true},{"uri":"https://www.youtube.com/watch?v=m_8ASC23gXI","title":"Brown Sugar (Remastered)","description":"Provided to YouTube by Universal Music Group\n\nBrown Sugar (Remastered) · The Rolling Stones\n\n1971: The Year That Music Changed Everything\n\n℗ 1971 Promotone B.V.\n\nReleased on: 2021-05-21\n\nComposer Lyricist, Vocalist: Mick Jagger\nComposer Lyricist: Keith Ri","duration":229,"embed":true},{"uri":"https://www.youtube.com/watch?v=4rlGoDD-Vt8","title":"The Stones Brown Sugar Relax in the Hotel (1969) Rock & Roll's Star System","description":"Fragmento del Documental \"Gimme Shelter\"","duration":116,"embed":true},{"uri":"https://www.youtube.com/watch?v=GuVax7iMM6Y","title":"The Rolling Stones - BROWN SUGAR (ALTERNATE VERSION FEAT. ERIC CLAPTON) ft. Eric Clapton","description":"Rolling Stones LIVE with Jimmy Fallon\nTalking new album, new music, new era\nStreaming globally here on Youtube from Hackney, London…\nThis Wednesday September 6th 2023\n \nWelcome to Hackney Diamonds 💥\n \nGlobal times below //\n \n2.30PM BST\n6.30AM PST\n9.30AM E","duration":249,"embed":true},{"uri":"https://www.youtube.com/watch?v=R57-wRf2u0w","title":"Mick Jagger & Tina Turner - Brown Sugar [HD] - Live in Tokyo, Japan (1988)","description":"Mick Jagger & Tina Turner - Brown Sugar [HD] - Live in Tokyo, Japan (1988)\n\n🔔 Subscribe to Live & Loud channel: http://bit.ly/44hzHM1\n\nMick Jagger and Tina Turner stand as two of the most influential figures in popular music history, each defining the tra","duration":232,"embed":true},{"uri":"https://www.youtube.com/watch?v=T3wQeKgWeV8","title":"The Rolling Stones - Brown Sugar (Havana Moon)","description":"- A brand new studio album from The Rolling Stones… Hackney Diamonds 💥\nOut October 20th & available to pre-order now:\nhttps://therollingstones.lnk.to/Hackn...\n \nWatch the band introduce the album LIVE in conversation with Jimmy Fallon:\nhttps://therollings","duration":384,"embed":true},{"uri":"https://www.youtube.com/watch?v=DYjfJfoWmt4","title":"The Rolling Stones - Brown Sugar (A Bigger Bang Live On Copacabana Beach)","description":"- A brand new studio album from The Rolling Stones… Hackney Diamonds 💥\nOut October 20th & available to pre-order now:\nhttps://therollingstones.lnk.to/Hackn...\n \nWatch the band introduce the album LIVE in conversation with Jimmy Fallon:\nhttps://therollings","duration":339,"embed":true},{"uri":"https://www.youtube.com/watch?v=cdjjafcNsQU","title":"Brown Sugar (Live / Remastered 2009)","description":"Provided to YouTube by Universal Music Group\n\nBrown Sugar (Live / Remastered 2009) · The Rolling Stones\n\nLove You Live\n\n℗ 2009 Promotone B.V., under exclusive licence to Universal International Music B.V.\n\nReleased on: 1977-09-23\n\nComposer Lyricist, Vocal","duration":191,"embed":true},{"uri":"https://www.youtube.com/watch?v=ZmouFs9ErVI","title":"The Rolling Stones – Brown Sugar","description":"Steel Wheels/Urban Jungle tour - Live at the Max\nWembley Stadium, London, England - 25th August 1990.\nEnglish closed captions available [CC].","duration":323,"embed":true},{"uri":"https://www.youtube.com/watch?v=s5aMoWGeaV8","title":"The Rolling Stones - Brown Sugar (Live At The Fonda Theatre 2015)","description":"- A brand new studio album from The Rolling Stones… Hackney Diamonds 💥\nOut October 20th & available to pre-order now:\nhttps://therollingstones.lnk.to/Hackn...\n \nWatch the band introduce the album LIVE in conversation with Jimmy Fallon:\nhttps://therollings","duration":427,"embed":true},{"uri":"https://www.youtube.com/watch?v=Fmfi3UbDPnQ","title":"The Rolling Stones - Brown Sugar (Live) - OFFICIAL","description":"- A brand new studio album from The Rolling Stones… Hackney Diamonds 💥\nOut October 20th & available to pre-order now:\nhttps://therollingstones.lnk.to/Hackn...\n \nWatch the band introduce the album LIVE in conversation with Jimmy Fallon:\nhttps://therollings","duration":203,"embed":true},{"uri":"https://www.youtube.com/watch?v=ryWIbjsnndo","title":"The Rolling Stones - Sway - Live  OFFICIAL","description":"- A brand new studio album from The Rolling Stones… Hackney Diamonds 💥\nOut October 20th & available to pre-order now:\nhttps://therollingstones.lnk.to/Hackn...\n \nWatch the band introduce the album LIVE in conversation with Jimmy Fallon:\nhttps://therollings","duration":236,"embed":true},{"uri":"https://www.youtube.com/watch?v=r0BLg9NXpSY","title":"Sway (2009 Mix)","description":"Provided to YouTube by Universal Music Group\n\nSway (2009 Mix) · The Rolling Stones\n\nSticky Fingers\n\n℗ 1971 Promotone B.V., under exclusive licence to Universal International Music B.V\n\nReleased on: 1971-04-23\n\nComposer Lyricist: Keith Richards\nBassvocalis","duration":233,"embed":true},{"uri":"https://www.youtube.com/watch?v=y0xbggIRxF8","title":"The Rolling Stones - Sway 1970","description":"","duration":207,"embed":true},{"uri":"https://www.youtube.com/watch?v=hZ8Bc6jz-W8","title":"Rolling Stones-Sway","description":"the song \"sway\" off the album \"sticky fingers\"","duration":234,"embed":true},{"uri":"https://www.youtube.com/watch?v=u9BagHtCQvQ","title":"Sway ((Original Single Stereo Version))","description":"Provided to YouTube by Universal Music Group\n\nSway ((Original Single Stereo Version)) · The Rolling Stones\n\nSingles 1968-1971\n\n℗ 1994 EMI Music Netherlands B.V. under license courtesy of Virgin Records Ltd.\n\nReleased on: 1964-01-01\n\nComposer Lyricist: Mic","duration":228,"embed":true},{"uri":"https://www.youtube.com/watch?v=fj8Obro0cyo","title":"ROLLING STONES: Sway (7\" Single-Version)","description":"B-Side of US-Wild Horses 7\" Single (Released: 12th June 1971)\nRecorded: 21st October - November 1970, Newbury, Stargroves (Mick Jagger’s House)\nwith Rolling Stones Mobile and Olympic Sound Studios, London.\nNicky Hopkins on Piano. Producer: Jimmy Miller. S","duration":208,"embed":true},{"uri":"https://www.youtube.com/watch?v=wk0crTGCwfE","title":"The Rolling Stones - Sway (Lyrics)","description":"The Rolling Stones - Sway with lyrics","duration":234,"embed":true},{"uri":"https://www.youtube.com/watch?v=YBreA78I8kw","title":"Sway - Rolling Stones","description":"","duration":345,"embed":true},{"uri":"https://www.youtube.com/watch?v=6gAWWQ0vahg","title":"THE ROLLING STONES  Sway","description":"Released 23 April 1971-\nMick Jagger – lead vocals, acoustic guitar , castanets , maracas , electric guitar -\nKeith Richards – electric guitar , acoustic guitar, backing vocals -\nMick Taylor – electric guitar , acoustic guitar- \nBill Wyman – bass , electri","duration":234,"embed":true},{"uri":"https://www.youtube.com/watch?v=Lez49-z3-3w","title":"Rolling Stones Unreleased: Sway (early take, 1970) #rollingstones","description":"In 1968, The Rolling Stones acquired their own mobile recording studio, famously called the “Rolling Stones Mobile.” The idea came up when...\nRead more: https://rollingstonesdata.com/unreleased/sway-alternate-mix-unreleased-1970/\n\n*If you like this please","duration":214,"embed":true},{"uri":"https://www.youtube.com/watch?v=MataC_UxH4M","title":"The Rolling Stones - Sway (Remastered by RS 2023)","description":"","duration":233,"embed":true},{"uri":"https://www.youtube.com/watch?v=TIir-DHVYBs","title":"Rolling Stones “Sway” Sticky Fingers Fonda Theatre CA USA 2015 HD","description":"","duration":210,"embed":true},{"uri":"https://www.youtube.com/watch?v=g_gyv7N9KMA","title":"The Rolling Stones - Sway","description":"Here's the second track from the 1971 album \"Sticky Fingers\", unanimously considered one of the peak points in the Rolling Stones' recording career. Featuring Mick Jagger on rhythm guitar (actually, Keith only sings background vocals in this track) and so","duration":235,"embed":true},{"uri":"https://www.youtube.com/watch?v=clH4IrBulVY","title":"The Rolling Stones - Sway","description":"Album: Sticky Fingers (1971)\nRolling Stones Records – 1C 064-63 152, EMI Electrola – 1C 064-63 152\nvinyl rip (HD repost)","duration":232,"embed":true},{"uri":"https://www.youtube.com/watch?v=T8mE5FkFi2c","title":"Sway (Live at the Roxy Theatre, West Hollywood, CA March 4, 1990 (Remastered 2022))","description":"Provided to YouTube by Redeye Worldwide\n\nSway (Live at the Roxy Theatre, West Hollywood, CA March 4, 1990 (Remastered 2022)) · Carla Olson · Mick Taylor\n\nSway: The Best Of Carla Olson & Mick Taylor\n\n℗ 2022 Sunset Blvd Records\n\nReleased on: 2022-04-08\n\nMus","duration":417,"embed":true},{"uri":"https://www.youtube.com/watch?v=zKveTxc9OhM","title":"The Rolling Stones - Sway (Sticky Fingers Live)","description":"The Rolling Stones performing their album 'Sticky Fingers' live at the Fonda Theatre on May 20, 2015.","duration":218,"embed":true},{"uri":"https://www.youtube.com/watch?v=Rp45d9HF6-8","title":"ROLLING STONES SWAY-IN HD","description":"Rolling Stones Sway off Sticky Fingers in HD and 3D with lyrics\n\nLyrics\n\nDid you ever wake up to find\nA day that broke up your mind\nDestroyed your notion of circular time\n\nIt's just that demon life has got you in its sway\nIt's just that demon life has got","duration":232,"embed":true},{"uri":"https://www.youtube.com/watch?v=KQAjecedQ-8","title":"The Rolling Stones   Sway with Lyrics in Description","description":"Track 2 from their eleventh album “Sticky Fingers” released in 1971 copyright Rolling Stones Records, their newly-formed label. Thinking they had fulfilled their contract with Decca Records, they were informed that they still owed the company another sing","duration":232,"embed":true},{"uri":"https://www.youtube.com/watch?v=Il1StYO3hKU","title":"The Rolling Stones - Sway Subtitulada","description":"1971 Jagger/Richards\nSígueme en Twitter: @BowieD45","duration":234,"embed":true}],"genres":["Rock"],"styles":["Blues Rock","Classic Rock"],"tracklist":[{"position":"A1","type_":"track","title":"Brown Sugar","duration":"3:50"},{"position":"A2","type_":"track","title":"Sway","duration":"3:45"},{"position":"A3","type_":"track","title":"Wild Horses","duration":"5:41"},{"position":"A4","type_":"track","title":"Can't You Hear Me Knocking","duration":"7:17"},{"position":"A5","type_":"track","title":"You Gotta Move","extraartists":[{"name":"Fred McDowell","anv":"","join":"","role":"Written-By","tracks":"","id":401272,"resource_url":"https://api.discogs.com/artists/401272"}],"duration":"2:32"},{"position":"B1","type_":"track","title":"Bitch","duration":"3:42"},{"position":"B2","type_":"track","title":"I Got The Blues","duration":"4:00"},{"position":"B3","type_":"track","title":"Sister Morphine","duration":"5:34"},{"position":"B4","type_":"track","title":"Dead Flowers","duration":"4:05"},{"position":"B5","type_":"track","title":"Moonlight Mile","duration":"5:56"}],"extraartists":[{"name":"Andy Warhol","anv":"","join":"","role":"Cover","tracks":"","id":240120,"resource_url":"https://api.discogs.com/artists/240120"},{"name":"Jimmy Miller","anv":"","join":"","role":"Producer","tracks":"","id":17207,"resource_url":"https://api.discogs.com/artists/17207"},{"name":"Jagger-Richards","anv":"Mick Jagger-Keith Richard","join":"","role":"Written-By","tracks":"A1 to A4, B1 to B5","id":845581,"resource_url":"https://api.discogs.com/artists/845581"}],"images":[{"type":"primary","uri":"https://i.discogs.com/27FKkQh55BnaaEm5mHz6La1DjntJzZ0ZaDYbKw8QOFE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTQ2MzIyOTg4/Mi0zOTQ5LmpwZWc.jpeg","resource_url":"https://i.discogs.com/27FKkQh55BnaaEm5mHz6La1DjntJzZ0ZaDYbKw8QOFE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTQ2MzIyOTg4/Mi0zOTQ5LmpwZWc.jpeg","uri150":"https://i.discogs.com/PtFvA4_5b69WisBgsCV5GCNl7xdQpqvBVZ-8aKsHuRo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTQ2MzIyOTg4/Mi0zOTQ5LmpwZWc.jpeg","width":600,"height":600},{"type":"secondary","uri":"https://i.discogs.com/GOWf5bg2Vj3pBmXZPsY24mzGPky_e09I0iCKx7HFkOA/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYy/MC02MTIyLmpwZWc.jpeg","resource_url":"https://i.discogs.com/GOWf5bg2Vj3pBmXZPsY24mzGPky_e09I0iCKx7HFkOA/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYy/MC02MTIyLmpwZWc.jpeg","uri150":"https://i.discogs.com/Sk0Ru-s0qtkdA3w6gJQ5--XVOnqgpsvEDHDZF0uU52E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYy/MC02MTIyLmpwZWc.jpeg","width":596,"height":600},{"type":"secondary","uri":"https://i.discogs.com/BfFXC2ursYo9fJnr_MLnXrBfWsi1UXxj5sh-uM09NXw/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYx/Ny05NzM5LmpwZWc.jpeg","resource_url":"https://i.discogs.com/BfFXC2ursYo9fJnr_MLnXrBfWsi1UXxj5sh-uM09NXw/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYx/Ny05NzM5LmpwZWc.jpeg","uri150":"https://i.discogs.com/VGPYBK6sjwPPS0_eFjwvp9wRHi48hIK_xzfO6wtVO24/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYx/Ny05NzM5LmpwZWc.jpeg","width":590,"height":600},{"type":"secondary","uri":"https://i.discogs.com/banytXZfEHa4ebWThrz3hjcr1x2YnZcNbOEssmQJny8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTQ2MzIyOTg4/My05NjU0LmpwZWc.jpeg","resource_url":"https://i.discogs.com/banytXZfEHa4ebWThrz3hjcr1x2YnZcNbOEssmQJny8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTQ2MzIyOTg4/My05NjU0LmpwZWc.jpeg","uri150":"https://i.discogs.com/6mZFnyKd_smRRLdJw5lbif-ZlWinU1WAKDSwkSyibMs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTQ2MzIyOTg4/My05NjU0LmpwZWc.jpeg","width":600,"height":600},{"type":"secondary","uri":"https://i.discogs.com/DzuJtqWQ9jh-1U8fgv-aciOGxQ8hQ26b3-Chhu5ayPQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYz/NC02MzA2LmpwZWc.jpeg","resource_url":"https://i.discogs.com/DzuJtqWQ9jh-1U8fgv-aciOGxQ8hQ26b3-Chhu5ayPQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYz/NC02MzA2LmpwZWc.jpeg","uri150":"https://i.discogs.com/3cr81GBDo-AF8xMSW8Awp4wz_e98bdXJNyJksu4osyM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYz/NC02MzA2LmpwZWc.jpeg","width":600,"height":596},{"type":"secondary","uri":"https://i.discogs.com/jQRF2V3An4DbXQ9A4gIqvuWMUlH22YP1g23fuRY1oro/rs:fit/g:sm/q:90/h:556/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYz/Ni05MjE3LmpwZWc.jpeg","resource_url":"https://i.discogs.com/jQRF2V3An4DbXQ9A4gIqvuWMUlH22YP1g23fuRY1oro/rs:fit/g:sm/q:90/h:556/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYz/Ni05MjE3LmpwZWc.jpeg","uri150":"https://i.discogs.com/d-0Emf90kxeMjhiTZIjKSVw53ni3TChaqPgOJn2nE0w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYz/Ni05MjE3LmpwZWc.jpeg","width":600,"height":556},{"type":"secondary","uri":"https://i.discogs.com/UbWoRbhSg2bLLhLiTgIPdhMvksyzqZoV2GA33SYAcrg/rs:fit/g:sm/q:90/h:432/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTY3MDg3NzYx/Ni01NzAzLmpwZWc.jpeg","resource_url":"https://i.discogs.com/UbWoRbhSg2bLLhLiTgIPdhMvksyzqZoV2GA33SYAcrg/rs:fit/g:sm/q:90/h:432/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTY3MDg3NzYx/Ni01NzAzLmpwZWc.jpeg","uri150":"https://i.discogs.com/AUg6rnIpVFKx5R0UxcUkdTT58kBSqajRPNKOWaNqGnY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTY3MDg3NzYx/Ni01NzAzLmpwZWc.jpeg","width":600,"height":432},{"type":"secondary","uri":"https://i.discogs.com/_fdCmyPByz0revwKDoAvYp5C3bl-bxvyKb-Wm5RmcIw/rs:fit/g:sm/q:90/h:300/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTM5NzIxODY1/MC0xNzM2LmpwZWc.jpeg","resource_url":"https://i.discogs.com/_fdCmyPByz0revwKDoAvYp5C3bl-bxvyKb-Wm5RmcIw/rs:fit/g:sm/q:90/h:300/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTM5NzIxODY1/MC0xNzM2LmpwZWc.jpeg","uri150":"https://i.discogs.com/wtlwosz4_aDhkR6DJhd7_Lz6r1QZwqicC55oLhi7QD0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTM5NzIxODY1/MC0xNzM2LmpwZWc.jpeg","width":400,"height":300},{"type":"secondary","uri":"https://i.discogs.com/fbMw7eZvucoC2Y9YHcyucxbRwkPT44Nw9LmfdlIgAhE/rs:fit/g:sm/q:90/h:500/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzY0/OC05MzMwLmpwZWc.jpeg","resource_url":"https://i.discogs.com/fbMw7eZvucoC2Y9YHcyucxbRwkPT44Nw9LmfdlIgAhE/rs:fit/g:sm/q:90/h:500/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzY0/OC05MzMwLmpwZWc.jpeg","uri150":"https://i.discogs.com/dEgfkAvsppe3qw24jCzInLRjnqJ-bwrWJ4v5pEda7IE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzY0/OC05MzMwLmpwZWc.jpeg","width":600,"height":500},{"type":"secondary","uri":"https://i.discogs.com/TdGoBgDhsDG9h40p9SON3ykdNl49zx4d6R3WUkQdAnY/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzY0/OC05NTk1LmpwZWc.jpeg","resource_url":"https://i.discogs.com/TdGoBgDhsDG9h40p9SON3ykdNl49zx4d6R3WUkQdAnY/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzY0/OC05NTk1LmpwZWc.jpeg","uri150":"https://i.discogs.com/35bca1ktxcr7HQAj_YJxpDE3OK3Q0UFK6KyoQ54dAB8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzY0/OC05NTk1LmpwZWc.jpeg","width":600,"height":530}],"thumb":"https://i.discogs.com/PtFvA4_5b69WisBgsCV5GCNl7xdQpqvBVZ-8aKsHuRo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTQ2MzIyOTg4/Mi0zOTQ5LmpwZWc.jpeg","estimated_weight":230,"blocked_from_sale":false,"is_offensive":false},"fetched_at":1797497976402}
+{
+    "value": {
+        "id": 5583299,
+        "status": "Accepted",
+        "year": 1971,
+        "resource_url": "https://api.discogs.com/releases/5583299",
+        "uri": "https://www.discogs.com/release/5583299-The-Rolling-Stones-Sticky-Fingers",
+        "artists": [
+            {
+                "name": "The Rolling Stones",
+                "anv": "",
+                "join": "",
+                "role": "",
+                "tracks": "",
+                "id": 20991,
+                "resource_url": "https://api.discogs.com/artists/20991",
+                "thumbnail_url": "https://i.discogs.com/SKVv6IV3G9qYXZwYk6lAao1OnVbogks50GvVk6eISqk/rs:fit/g:sm/q:90/h:600/w:521/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTIwOTkx/LTE2NTY5NjI2MTUt/OTA3Ny5qcGVn.jpeg"
+            }
+        ],
+        "artists_sort": "Rolling Stones, The",
+        "labels": [
+            {
+                "name": "Rolling Stones Records",
+                "catno": "COC 59100",
+                "entity_type": "1",
+                "entity_type_name": "Label",
+                "id": 33962,
+                "resource_url": "https://api.discogs.com/labels/33962",
+                "thumbnail_url": "https://i.discogs.com/quOCHnuCamP6CtR7lrq9EkaU46OPf0CETLhZOz6CTDA/rs:fit/g:sm/q:90/h:562/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMzOTYy/LTE3OTIzMTcxNTUt/MTc1NS5qcGVn.jpeg"
+            }
+        ],
+        "series": [],
+        "companies": [
+            {
+                "name": "Kinney Record Group International",
+                "catno": "",
+                "entity_type": "9",
+                "entity_type_name": "Distributed By",
+                "id": 640338,
+                "resource_url": "https://api.discogs.com/labels/640338"
+            },
+            {
+                "name": "Mirage Music",
+                "catno": "",
+                "entity_type": "21",
+                "entity_type_name": "Published By",
+                "id": 266163,
+                "resource_url": "https://api.discogs.com/labels/266163",
+                "thumbnail_url": "https://i.discogs.com/FYS48dqm0oT1SUculaB-VC6QX0AJmRuawsISWvJr-2s/rs:fit/g:sm/q:90/h:145/w:170/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NjE2/My0xNjMyMDUzNTU0/LTY2MjIuanBlZw.jpeg"
+            }
+        ],
+        "formats": [
+            {
+                "name": "Vinyl",
+                "qty": "1",
+                "descriptions": ["LP", "Album"],
+                "text": "Gatefold Zipper cover"
+            }
+        ],
+        "data_quality": "Needs Vote",
+        "community": {
+            "have": 3011,
+            "want": 2802,
+            "rating": { "count": 263, "average": 4.33 },
+            "submitter": {
+                "username": "stivesrecords",
+                "resource_url": "https://api.discogs.com/users/stivesrecords"
+            },
+            "contributors": [
+                {
+                    "username": "stivesrecords",
+                    "resource_url": "https://api.discogs.com/users/stivesrecords"
+                },
+                {
+                    "username": "valparaiso",
+                    "resource_url": "https://api.discogs.com/users/valparaiso"
+                },
+                {
+                    "username": "Tarantxon",
+                    "resource_url": "https://api.discogs.com/users/Tarantxon"
+                },
+                {
+                    "username": "DiscogsUpdateBot",
+                    "resource_url": "https://api.discogs.com/users/DiscogsUpdateBot"
+                },
+                {
+                    "username": "holeforce",
+                    "resource_url": "https://api.discogs.com/users/holeforce"
+                },
+                { "username": "kosats_", "resource_url": "https://api.discogs.com/users/kosats_" },
+                {
+                    "username": "RECORDSCOUT",
+                    "resource_url": "https://api.discogs.com/users/RECORDSCOUT"
+                },
+                { "username": "Opdiner", "resource_url": "https://api.discogs.com/users/Opdiner" },
+                {
+                    "username": "andrelin",
+                    "resource_url": "https://api.discogs.com/users/andrelin"
+                },
+                {
+                    "username": "MarcelMaria",
+                    "resource_url": "https://api.discogs.com/users/MarcelMaria"
+                },
+                {
+                    "username": "rdvriese",
+                    "resource_url": "https://api.discogs.com/users/rdvriese"
+                },
+                { "username": "ab32365", "resource_url": "https://api.discogs.com/users/ab32365" },
+                { "username": "zelik", "resource_url": "https://api.discogs.com/users/zelik" },
+                {
+                    "username": "Giorgioneone",
+                    "resource_url": "https://api.discogs.com/users/Giorgioneone"
+                },
+                {
+                    "username": "vinylrecycling",
+                    "resource_url": "https://api.discogs.com/users/vinylrecycling"
+                }
+            ],
+            "data_quality": "Needs Vote",
+            "status": "Accepted"
+        },
+        "format_quantity": 1,
+        "date_added": "2014-04-11T05:12:17-07:00",
+        "date_changed": "2025-12-30T01:04:31-08:00",
+        "num_for_sale": 17,
+        "lowest_price": 98.71,
+        "master_id": 23828,
+        "master_url": "https://api.discogs.com/masters/23828",
+        "title": "Sticky Fingers",
+        "country": "UK",
+        "released": "1971",
+        "notes": "\"Small\" metal zipper on front \nA printing error allowed a few copies to leave the factory with a gatefold sleeve instead of a top opening sleeve.\nThe runouts are stamped except for \"T.M.L. ROLLING STONES RECORDS\" which is etched.",
+        "released_formatted": "1971",
+        "identifiers": [
+            { "type": "Matrix / Runout", "value": "COC 59100-A", "description": "Label A" },
+            { "type": "Matrix / Runout", "value": "COC 59100-B", "description": "Label B" },
+            {
+                "type": "Matrix / Runout",
+                "value": "COC 59100 A4 T.M.L. ROLLING STONES RECORDS",
+                "description": "A-Side runout variant 1"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "COC 59100 B3 T.M.L. ROLLING STONES RECORDS",
+                "description": "B-Side runout variant 1"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "COC 59100 A3 T.M.L. ROLLING STONES RECORDS",
+                "description": "A-Side runout variant 2"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "COC 59100 B4 T.M.L. ROLLING STONES RECORDS",
+                "description": "B-Side runout variant 2"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "COC-59100- A4 T.M.L. ROLLING STONES RECORDS",
+                "description": "A-Side runout  variant 3"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "COC 59100 B4 T.M.L. ROLLING STONES RECORDS",
+                "description": "B-Side runout variant 3"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "COC 59100 A3 T.M.L. ROLLING STONES RECORDS",
+                "description": "A-Side runout variant 4"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "COC 59100 B3 T.M.L. ROLLING STONES RECORDS",
+                "description": "B-Side runout variant 4"
+            }
+        ],
+        "videos": [
+            {
+                "uri": "https://www.youtube.com/watch?v=59K2kF6o9Tk",
+                "title": "the rolling stones   brown sugar",
+                "description": " ",
+                "duration": 231,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=U0c9B1nyuKM",
+                "title": "The Rolling Stones - Sticky Fingers Including Bonus Tracks Full Album (2023)",
+                "description": "The Rolling Stones - Sticky Fingers Including Bonus Tracks Full Album (2023)  \nTrack 01. - \"I Don't Know The Reason Why (Hillside Blues)\" (M. Jagger - K. Richards) Recorded at \"Elektra Studios\", Los Angeles, US (October 1969) - Unreleased\nTrack 02 - \"Silv",
+                "duration": 0,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=2Nf90YKfQXA",
+                "title": "Brown Sugar",
+                "description": "Provided to YouTube by Universal Music Group\n\nBrown Sugar · The Rolling Stones\n\nHot Rocks 1964-1971\n\n℗ 1971 ABKCO Music & Records Inc.\n\nReleased on: 1972-01-11\n\nProducer: Jimmy Miller\nComposer Lyricist: Mick Jagger\nComposer Lyricist: Keith Richards\n\nAuto-",
+                "duration": 230,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=qpB8XyFSY5E",
+                "title": "Moonlight Mile (2009 Mix)",
+                "description": "Provided to YouTube by Universal Music Group\n\nMoonlight Mile (2009 Mix) · The Rolling Stones\n\nSticky Fingers\n\n℗ 1971 Promotone B.V., under exclusive licence to Universal International Music B.V\n\nReleased on: 2009-01-01\n\nBassvocalist: Bill Wyman\nComposer L",
+                "duration": 358,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=3B0Y3LUqr1Q",
+                "title": "Rolling Stones - Brown Sugar - 1971 - Top of The Pops - BBC UK.",
+                "description": " ",
+                "duration": 226,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=UFLJFl7ws_0",
+                "title": "Rolling Stones-Wild Horses",
+                "description": "From the album sticky fingers....enjoy:D\r\nlyrics:\r\nChildhood living is easy to do\r\nThe things you wanted I bought them for you\r\nGraceless lady you know who I am\r\nYou know I cant let you slide through my hands\r\n\r\nWild horses couldnt drag me away\r\nWild, wil",
+                "duration": 341,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=hxXV2UftL7Q",
+                "title": "The Rolling Stones - Brown Sugar (Top of the Pops 1971)",
+                "description": "The Rolling Stones perform 'Brown Sugar' live on Top of the Pops in March 1971.",
+                "duration": 247,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=Mu6-yRSXGR0",
+                "title": "The Rolling Stones - Sticky Fingers - (B1- B4)",
+                "description": "he Rolling Stones - Sticky Fingers - (B1-B4)\nRecorded: March 22-31, 1969 December 2-4, 1969\nStudio: Muscle Shoals Sound Studios, Alabama Olympic and Trident Studios, London Stargroves Studios, Newbury\nProducer: Jimmy Miller \nReleased: April 23, 1971 \nLabe",
+                "duration": 0,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=WkV0_p4abWM",
+                "title": "Brown sugar - Rolling Stones live (subtitulada)",
+                "description": "Brown Sugar es un tema rock compuesto por Mick Jagger y Keith Richards para su banda, The Rolling Stones, incluido en el álbum Sticky Fingers de 1971 y lanzado como sencillo.\nLa letra refleja el abuso de los terratenientes ingleses frente a sus esclavos n",
+                "duration": 228,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=Avrv8t_nEI0",
+                "title": "Dead Flowers (2009 Mix)",
+                "description": "Provided to YouTube by Universal Music Group\n\nDead Flowers (2009 Mix) · The Rolling Stones\n\nSticky Fingers\n\n℗ 1971 Promotone B.V., under exclusive licence to Universal International Music B.V\n\nReleased on: 2009-01-01\n\nBassvocalist: Bill Wyman\nVocalist, Co",
+                "duration": 245,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=MYLD4Fh_9vI",
+                "title": "The Rolling Stones - Brown Sugar [Live] HD  Marquee Club 1971 NEW",
+                "description": "The show was an intimate, rare club appearance and very little footage has been released, until now. Part of the “From The Vault” series of live concerts from the band’s archive, The Rolling Stones From The Vault: The Marquee – Live In 1971\n\nThe Rolling S",
+                "duration": 268,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=0ym_57YSHa4",
+                "title": "Sway (2009 Mix)",
+                "description": "Provided to YouTube by Universal Music Group\n\nSway (2009 Mix) · The Rolling Stones\n\nSticky Fingers\n\n℗ 1971 Promotone B.V., under exclusive licence to Universal International Music B.V\n\nReleased on: 2009-01-01\n\nComposer Lyricist: Keith Richards\nBassvocalis",
+                "duration": 233,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=r9M1xPuul4Y",
+                "title": "The Rolling Stones Explain \"Brown Sugar\"",
+                "description": "The Rolling Stones Explain \"Brown Sugar\"",
+                "duration": 154,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=JpMYjvHWqaY",
+                "title": "The Rolling Stones – Sticky Fingers -  1971 -  Album Side B - 5.1 surround STEREO in",
+                "description": "The Rolling Stones – Sticky Fingers -  1971 -  Album Side B - 5.1 surround  M1Z",
+                "duration": 0,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=n0JaJsdyrfY",
+                "title": "The Rolling Stones: Brown Sugar -  With Lyrics",
+                "description": "The Rolling Stones: Brown Sugar -  With Lyrics\n\nA collection of songs of the channel's most popular Shorts, from the 70's, complete with song lyrics.\n\nCopyright Disclaimer: According to Section 107 of the Copyright Act of 1976, certain uses of copyrighted",
+                "duration": 228,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=pxrWuOsGFmU",
+                "title": "The Rolling Stones - Sticky Fingers (1971) LP",
+                "description": "The Rolling Stones - Sticky Fingers 🎶 1971 First Press. Made in England🇬🇧👖\nTriple platinum masterpiece of musical industry. This is the coolest cover art, I've ever met. Courageous and stylish, fresh and screaming, just like Andy Warhol's style. It's been",
+                "duration": 16,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=low5u_zGaB0",
+                "title": "Rolling Stones “Brown Sugar” Live At The Max Los Angeles USA 1990 Full HD",
+                "description": "",
+                "duration": 284,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=-IvOo-R1DTU",
+                "title": "The Rolling Stones Recording of Sticky Fingers",
+                "description": "the rolling stones recording of sticky fingers\n\n0:00 Intro\n02:40 Hyde Park Concert\n03:20 Ned Kelly\n03:41 Trouble with Marriane Faithful\n05:50 Tate Murder\n07:30 US Tour\n11:20 You Gotta Move\n12:05 Brown Sugar\n13:13 Wild Horses\n15:50 Altamont Festival\n20:10 ",
+                "duration": 0,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=C0bxMWdOMbs",
+                "title": "Rolling Stones - Brown Sugar (live) HD",
+                "description": "Live A Bigger Bang Tour. Austin, Texas. 2006",
+                "duration": 416,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=m_8ASC23gXI",
+                "title": "Brown Sugar (Remastered)",
+                "description": "Provided to YouTube by Universal Music Group\n\nBrown Sugar (Remastered) · The Rolling Stones\n\n1971: The Year That Music Changed Everything\n\n℗ 1971 Promotone B.V.\n\nReleased on: 2021-05-21\n\nComposer Lyricist, Vocalist: Mick Jagger\nComposer Lyricist: Keith Ri",
+                "duration": 229,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=4rlGoDD-Vt8",
+                "title": "The Stones Brown Sugar Relax in the Hotel (1969) Rock & Roll's Star System",
+                "description": "Fragmento del Documental \"Gimme Shelter\"",
+                "duration": 116,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=GuVax7iMM6Y",
+                "title": "The Rolling Stones - BROWN SUGAR (ALTERNATE VERSION FEAT. ERIC CLAPTON) ft. Eric Clapton",
+                "description": "Rolling Stones LIVE with Jimmy Fallon\nTalking new album, new music, new era\nStreaming globally here on Youtube from Hackney, London…\nThis Wednesday September 6th 2023\n \nWelcome to Hackney Diamonds 💥\n \nGlobal times below //\n \n2.30PM BST\n6.30AM PST\n9.30AM E",
+                "duration": 249,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=R57-wRf2u0w",
+                "title": "Mick Jagger & Tina Turner - Brown Sugar [HD] - Live in Tokyo, Japan (1988)",
+                "description": "Mick Jagger & Tina Turner - Brown Sugar [HD] - Live in Tokyo, Japan (1988)\n\n🔔 Subscribe to Live & Loud channel: http://bit.ly/44hzHM1\n\nMick Jagger and Tina Turner stand as two of the most influential figures in popular music history, each defining the tra",
+                "duration": 232,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=T3wQeKgWeV8",
+                "title": "The Rolling Stones - Brown Sugar (Havana Moon)",
+                "description": "- A brand new studio album from The Rolling Stones… Hackney Diamonds 💥\nOut October 20th & available to pre-order now:\nhttps://therollingstones.lnk.to/Hackn...\n \nWatch the band introduce the album LIVE in conversation with Jimmy Fallon:\nhttps://therollings",
+                "duration": 384,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=DYjfJfoWmt4",
+                "title": "The Rolling Stones - Brown Sugar (A Bigger Bang Live On Copacabana Beach)",
+                "description": "- A brand new studio album from The Rolling Stones… Hackney Diamonds 💥\nOut October 20th & available to pre-order now:\nhttps://therollingstones.lnk.to/Hackn...\n \nWatch the band introduce the album LIVE in conversation with Jimmy Fallon:\nhttps://therollings",
+                "duration": 339,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=cdjjafcNsQU",
+                "title": "Brown Sugar (Live / Remastered 2009)",
+                "description": "Provided to YouTube by Universal Music Group\n\nBrown Sugar (Live / Remastered 2009) · The Rolling Stones\n\nLove You Live\n\n℗ 2009 Promotone B.V., under exclusive licence to Universal International Music B.V.\n\nReleased on: 1977-09-23\n\nComposer Lyricist, Vocal",
+                "duration": 191,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=ZmouFs9ErVI",
+                "title": "The Rolling Stones – Brown Sugar",
+                "description": "Steel Wheels/Urban Jungle tour - Live at the Max\nWembley Stadium, London, England - 25th August 1990.\nEnglish closed captions available [CC].",
+                "duration": 323,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=s5aMoWGeaV8",
+                "title": "The Rolling Stones - Brown Sugar (Live At The Fonda Theatre 2015)",
+                "description": "- A brand new studio album from The Rolling Stones… Hackney Diamonds 💥\nOut October 20th & available to pre-order now:\nhttps://therollingstones.lnk.to/Hackn...\n \nWatch the band introduce the album LIVE in conversation with Jimmy Fallon:\nhttps://therollings",
+                "duration": 427,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=Fmfi3UbDPnQ",
+                "title": "The Rolling Stones - Brown Sugar (Live) - OFFICIAL",
+                "description": "- A brand new studio album from The Rolling Stones… Hackney Diamonds 💥\nOut October 20th & available to pre-order now:\nhttps://therollingstones.lnk.to/Hackn...\n \nWatch the band introduce the album LIVE in conversation with Jimmy Fallon:\nhttps://therollings",
+                "duration": 203,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=ryWIbjsnndo",
+                "title": "The Rolling Stones - Sway - Live  OFFICIAL",
+                "description": "- A brand new studio album from The Rolling Stones… Hackney Diamonds 💥\nOut October 20th & available to pre-order now:\nhttps://therollingstones.lnk.to/Hackn...\n \nWatch the band introduce the album LIVE in conversation with Jimmy Fallon:\nhttps://therollings",
+                "duration": 236,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=r0BLg9NXpSY",
+                "title": "Sway (2009 Mix)",
+                "description": "Provided to YouTube by Universal Music Group\n\nSway (2009 Mix) · The Rolling Stones\n\nSticky Fingers\n\n℗ 1971 Promotone B.V., under exclusive licence to Universal International Music B.V\n\nReleased on: 1971-04-23\n\nComposer Lyricist: Keith Richards\nBassvocalis",
+                "duration": 233,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=y0xbggIRxF8",
+                "title": "The Rolling Stones - Sway 1970",
+                "description": "",
+                "duration": 207,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=hZ8Bc6jz-W8",
+                "title": "Rolling Stones-Sway",
+                "description": "the song \"sway\" off the album \"sticky fingers\"",
+                "duration": 234,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=u9BagHtCQvQ",
+                "title": "Sway ((Original Single Stereo Version))",
+                "description": "Provided to YouTube by Universal Music Group\n\nSway ((Original Single Stereo Version)) · The Rolling Stones\n\nSingles 1968-1971\n\n℗ 1994 EMI Music Netherlands B.V. under license courtesy of Virgin Records Ltd.\n\nReleased on: 1964-01-01\n\nComposer Lyricist: Mic",
+                "duration": 228,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=fj8Obro0cyo",
+                "title": "ROLLING STONES: Sway (7\" Single-Version)",
+                "description": "B-Side of US-Wild Horses 7\" Single (Released: 12th June 1971)\nRecorded: 21st October - November 1970, Newbury, Stargroves (Mick Jagger’s House)\nwith Rolling Stones Mobile and Olympic Sound Studios, London.\nNicky Hopkins on Piano. Producer: Jimmy Miller. S",
+                "duration": 208,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=wk0crTGCwfE",
+                "title": "The Rolling Stones - Sway (Lyrics)",
+                "description": "The Rolling Stones - Sway with lyrics",
+                "duration": 234,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=YBreA78I8kw",
+                "title": "Sway - Rolling Stones",
+                "description": "",
+                "duration": 345,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=6gAWWQ0vahg",
+                "title": "THE ROLLING STONES  Sway",
+                "description": "Released 23 April 1971-\nMick Jagger – lead vocals, acoustic guitar , castanets , maracas , electric guitar -\nKeith Richards – electric guitar , acoustic guitar, backing vocals -\nMick Taylor – electric guitar , acoustic guitar- \nBill Wyman – bass , electri",
+                "duration": 234,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=Lez49-z3-3w",
+                "title": "Rolling Stones Unreleased: Sway (early take, 1970) #rollingstones",
+                "description": "In 1968, The Rolling Stones acquired their own mobile recording studio, famously called the “Rolling Stones Mobile.” The idea came up when...\nRead more: https://rollingstonesdata.com/unreleased/sway-alternate-mix-unreleased-1970/\n\n*If you like this please",
+                "duration": 214,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=MataC_UxH4M",
+                "title": "The Rolling Stones - Sway (Remastered by RS 2023)",
+                "description": "",
+                "duration": 233,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=TIir-DHVYBs",
+                "title": "Rolling Stones “Sway” Sticky Fingers Fonda Theatre CA USA 2015 HD",
+                "description": "",
+                "duration": 210,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=g_gyv7N9KMA",
+                "title": "The Rolling Stones - Sway",
+                "description": "Here's the second track from the 1971 album \"Sticky Fingers\", unanimously considered one of the peak points in the Rolling Stones' recording career. Featuring Mick Jagger on rhythm guitar (actually, Keith only sings background vocals in this track) and so",
+                "duration": 235,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=clH4IrBulVY",
+                "title": "The Rolling Stones - Sway",
+                "description": "Album: Sticky Fingers (1971)\nRolling Stones Records – 1C 064-63 152, EMI Electrola – 1C 064-63 152\nvinyl rip (HD repost)",
+                "duration": 232,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=T8mE5FkFi2c",
+                "title": "Sway (Live at the Roxy Theatre, West Hollywood, CA March 4, 1990 (Remastered 2022))",
+                "description": "Provided to YouTube by Redeye Worldwide\n\nSway (Live at the Roxy Theatre, West Hollywood, CA March 4, 1990 (Remastered 2022)) · Carla Olson · Mick Taylor\n\nSway: The Best Of Carla Olson & Mick Taylor\n\n℗ 2022 Sunset Blvd Records\n\nReleased on: 2022-04-08\n\nMus",
+                "duration": 417,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=zKveTxc9OhM",
+                "title": "The Rolling Stones - Sway (Sticky Fingers Live)",
+                "description": "The Rolling Stones performing their album 'Sticky Fingers' live at the Fonda Theatre on May 20, 2015.",
+                "duration": 218,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=Rp45d9HF6-8",
+                "title": "ROLLING STONES SWAY-IN HD",
+                "description": "Rolling Stones Sway off Sticky Fingers in HD and 3D with lyrics\n\nLyrics\n\nDid you ever wake up to find\nA day that broke up your mind\nDestroyed your notion of circular time\n\nIt's just that demon life has got you in its sway\nIt's just that demon life has got",
+                "duration": 232,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=KQAjecedQ-8",
+                "title": "The Rolling Stones   Sway with Lyrics in Description",
+                "description": "Track 2 from their eleventh album “Sticky Fingers” released in 1971 copyright Rolling Stones Records, their newly-formed label. Thinking they had fulfilled their contract with Decca Records, they were informed that they still owed the company another sing",
+                "duration": 232,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=Il1StYO3hKU",
+                "title": "The Rolling Stones - Sway Subtitulada",
+                "description": "1971 Jagger/Richards\nSígueme en Twitter: @BowieD45",
+                "duration": 234,
+                "embed": true
+            }
+        ],
+        "genres": ["Rock"],
+        "styles": ["Blues Rock", "Classic Rock"],
+        "tracklist": [
+            { "position": "A1", "type_": "track", "title": "Brown Sugar", "duration": "3:50" },
+            { "position": "A2", "type_": "track", "title": "Sway", "duration": "3:45" },
+            { "position": "A3", "type_": "track", "title": "Wild Horses", "duration": "5:41" },
+            {
+                "position": "A4",
+                "type_": "track",
+                "title": "Can't You Hear Me Knocking",
+                "duration": "7:17"
+            },
+            {
+                "position": "A5",
+                "type_": "track",
+                "title": "You Gotta Move",
+                "extraartists": [
+                    {
+                        "name": "Fred McDowell",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 401272,
+                        "resource_url": "https://api.discogs.com/artists/401272"
+                    }
+                ],
+                "duration": "2:32"
+            },
+            { "position": "B1", "type_": "track", "title": "Bitch", "duration": "3:42" },
+            { "position": "B2", "type_": "track", "title": "I Got The Blues", "duration": "4:00" },
+            { "position": "B3", "type_": "track", "title": "Sister Morphine", "duration": "5:34" },
+            { "position": "B4", "type_": "track", "title": "Dead Flowers", "duration": "4:05" },
+            { "position": "B5", "type_": "track", "title": "Moonlight Mile", "duration": "5:56" }
+        ],
+        "extraartists": [
+            {
+                "name": "Andy Warhol",
+                "anv": "",
+                "join": "",
+                "role": "Cover",
+                "tracks": "",
+                "id": 240120,
+                "resource_url": "https://api.discogs.com/artists/240120"
+            },
+            {
+                "name": "Jimmy Miller",
+                "anv": "",
+                "join": "",
+                "role": "Producer",
+                "tracks": "",
+                "id": 17207,
+                "resource_url": "https://api.discogs.com/artists/17207"
+            },
+            {
+                "name": "Jagger-Richards",
+                "anv": "Mick Jagger-Keith Richard",
+                "join": "",
+                "role": "Written-By",
+                "tracks": "A1 to A4, B1 to B5",
+                "id": 845581,
+                "resource_url": "https://api.discogs.com/artists/845581"
+            }
+        ],
+        "images": [
+            {
+                "type": "primary",
+                "uri": "https://i.discogs.com/27FKkQh55BnaaEm5mHz6La1DjntJzZ0ZaDYbKw8QOFE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTQ2MzIyOTg4/Mi0zOTQ5LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/27FKkQh55BnaaEm5mHz6La1DjntJzZ0ZaDYbKw8QOFE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTQ2MzIyOTg4/Mi0zOTQ5LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/PtFvA4_5b69WisBgsCV5GCNl7xdQpqvBVZ-8aKsHuRo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTQ2MzIyOTg4/Mi0zOTQ5LmpwZWc.jpeg",
+                "width": 600,
+                "height": 600
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/GOWf5bg2Vj3pBmXZPsY24mzGPky_e09I0iCKx7HFkOA/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYy/MC02MTIyLmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/GOWf5bg2Vj3pBmXZPsY24mzGPky_e09I0iCKx7HFkOA/rs:fit/g:sm/q:90/h:600/w:596/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYy/MC02MTIyLmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/Sk0Ru-s0qtkdA3w6gJQ5--XVOnqgpsvEDHDZF0uU52E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYy/MC02MTIyLmpwZWc.jpeg",
+                "width": 596,
+                "height": 600
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/BfFXC2ursYo9fJnr_MLnXrBfWsi1UXxj5sh-uM09NXw/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYx/Ny05NzM5LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/BfFXC2ursYo9fJnr_MLnXrBfWsi1UXxj5sh-uM09NXw/rs:fit/g:sm/q:90/h:600/w:590/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYx/Ny05NzM5LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/VGPYBK6sjwPPS0_eFjwvp9wRHi48hIK_xzfO6wtVO24/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYx/Ny05NzM5LmpwZWc.jpeg",
+                "width": 590,
+                "height": 600
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/banytXZfEHa4ebWThrz3hjcr1x2YnZcNbOEssmQJny8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTQ2MzIyOTg4/My05NjU0LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/banytXZfEHa4ebWThrz3hjcr1x2YnZcNbOEssmQJny8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTQ2MzIyOTg4/My05NjU0LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/6mZFnyKd_smRRLdJw5lbif-ZlWinU1WAKDSwkSyibMs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTQ2MzIyOTg4/My05NjU0LmpwZWc.jpeg",
+                "width": 600,
+                "height": 600
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/DzuJtqWQ9jh-1U8fgv-aciOGxQ8hQ26b3-Chhu5ayPQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYz/NC02MzA2LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/DzuJtqWQ9jh-1U8fgv-aciOGxQ8hQ26b3-Chhu5ayPQ/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYz/NC02MzA2LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/3cr81GBDo-AF8xMSW8Awp4wz_e98bdXJNyJksu4osyM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYz/NC02MzA2LmpwZWc.jpeg",
+                "width": 600,
+                "height": 596
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/jQRF2V3An4DbXQ9A4gIqvuWMUlH22YP1g23fuRY1oro/rs:fit/g:sm/q:90/h:556/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYz/Ni05MjE3LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/jQRF2V3An4DbXQ9A4gIqvuWMUlH22YP1g23fuRY1oro/rs:fit/g:sm/q:90/h:556/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYz/Ni05MjE3LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/d-0Emf90kxeMjhiTZIjKSVw53ni3TChaqPgOJn2nE0w/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzYz/Ni05MjE3LmpwZWc.jpeg",
+                "width": 600,
+                "height": 556
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/UbWoRbhSg2bLLhLiTgIPdhMvksyzqZoV2GA33SYAcrg/rs:fit/g:sm/q:90/h:432/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTY3MDg3NzYx/Ni01NzAzLmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/UbWoRbhSg2bLLhLiTgIPdhMvksyzqZoV2GA33SYAcrg/rs:fit/g:sm/q:90/h:432/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTY3MDg3NzYx/Ni01NzAzLmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/AUg6rnIpVFKx5R0UxcUkdTT58kBSqajRPNKOWaNqGnY/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTY3MDg3NzYx/Ni01NzAzLmpwZWc.jpeg",
+                "width": 600,
+                "height": 432
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/_fdCmyPByz0revwKDoAvYp5C3bl-bxvyKb-Wm5RmcIw/rs:fit/g:sm/q:90/h:300/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTM5NzIxODY1/MC0xNzM2LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/_fdCmyPByz0revwKDoAvYp5C3bl-bxvyKb-Wm5RmcIw/rs:fit/g:sm/q:90/h:300/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTM5NzIxODY1/MC0xNzM2LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/wtlwosz4_aDhkR6DJhd7_Lz6r1QZwqicC55oLhi7QD0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTM5NzIxODY1/MC0xNzM2LmpwZWc.jpeg",
+                "width": 400,
+                "height": 300
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/fbMw7eZvucoC2Y9YHcyucxbRwkPT44Nw9LmfdlIgAhE/rs:fit/g:sm/q:90/h:500/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzY0/OC05MzMwLmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/fbMw7eZvucoC2Y9YHcyucxbRwkPT44Nw9LmfdlIgAhE/rs:fit/g:sm/q:90/h:500/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzY0/OC05MzMwLmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/dEgfkAvsppe3qw24jCzInLRjnqJ-bwrWJ4v5pEda7IE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzY0/OC05MzMwLmpwZWc.jpeg",
+                "width": 600,
+                "height": 500
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/TdGoBgDhsDG9h40p9SON3ykdNl49zx4d6R3WUkQdAnY/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzY0/OC05NTk1LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/TdGoBgDhsDG9h40p9SON3ykdNl49zx4d6R3WUkQdAnY/rs:fit/g:sm/q:90/h:530/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzY0/OC05NTk1LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/35bca1ktxcr7HQAj_YJxpDE3OK3Q0UFK6KyoQ54dAB8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTYxMDAyNzY0/OC05NTk1LmpwZWc.jpeg",
+                "width": 600,
+                "height": 530
+            }
+        ],
+        "thumb": "https://i.discogs.com/PtFvA4_5b69WisBgsCV5GCNl7xdQpqvBVZ-8aKsHuRo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODMy/OTktMTQ2MzIyOTg4/Mi0zOTQ5LmpwZWc.jpeg",
+        "estimated_weight": 230,
+        "blocked_from_sale": false,
+        "is_offensive": false
+    },
+    "fetched_at": 1797497976402
+}

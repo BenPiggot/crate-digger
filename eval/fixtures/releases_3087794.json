@@ -1,1 +1,756 @@
-{"value":{"id":3087794,"status":"Accepted","year":1977,"resource_url":"https://api.discogs.com/releases/3087794","uri":"https://www.discogs.com/release/3087794-Fleetwood-Mac-Rumours","artists":[{"name":"Fleetwood Mac","anv":"","join":"","role":"","tracks":"","id":47333,"resource_url":"https://api.discogs.com/artists/47333","thumbnail_url":"https://i.discogs.com/mFpLK1pH2AmmXuZiuoU81KfXGqyvlOosOTGUxPcnQRM/rs:fit/g:sm/q:90/h:600/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ3MzMz/LTE1NjY1NjE1NDkt/MzM1NS5qcGVn.jpeg"}],"artists_sort":"Fleetwood Mac","labels":[{"name":"Warner Bros. Records","catno":"BSK 3010","entity_type":"1","entity_type_name":"Label","id":1000,"resource_url":"https://api.discogs.com/labels/1000","thumbnail_url":"https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"}],"series":[],"companies":[{"name":"Warner Bros. Records Inc.","catno":"","entity_type":"14","entity_type_name":"Copyright (c)","id":90718,"resource_url":"https://api.discogs.com/labels/90718","thumbnail_url":"https://i.discogs.com/0p_FtS_A52grt0La9_L96khb4zeprvXbonLRFPgm9nk/rs:fit/g:sm/q:90/h:107/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNzE4/LTE3NzYzNDQzMjEt/MTI2MS5qcGVn.jpeg"},{"name":"Warner Bros. Records Inc.","catno":"","entity_type":"13","entity_type_name":"Phonographic Copyright (p)","id":90718,"resource_url":"https://api.discogs.com/labels/90718","thumbnail_url":"https://i.discogs.com/0p_FtS_A52grt0La9_L96khb4zeprvXbonLRFPgm9nk/rs:fit/g:sm/q:90/h:107/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNzE4/LTE3NzYzNDQzMjEt/MTI2MS5qcGVn.jpeg"},{"name":"Record Plant, Sausalito","catno":"","entity_type":"23","entity_type_name":"Recorded At","id":304325,"resource_url":"https://api.discogs.com/labels/304325","thumbnail_url":"https://i.discogs.com/QXh8YXz_LxZ_xChVOrqoiQvqWpUHiLCbgfFeiRdZf6o/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNDMy/NS0xMzU4MDQxNzM2/LTcyOTguanBlZw.jpeg"},{"name":"Record Plant, Los Angeles","catno":"","entity_type":"23","entity_type_name":"Recorded At","id":304319,"resource_url":"https://api.discogs.com/labels/304319","thumbnail_url":"https://i.discogs.com/LLydeqd2WB6jXG6OABBkFMMrbbqIdDVIpSzaaYGD1qY/rs:fit/g:sm/q:90/h:252/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNDMx/OS0xNjQ1MjMzMjE0/LTkxODcuanBlZw.jpeg"},{"name":"Wally Heider Recording Studio, Los Angeles","catno":"","entity_type":"23","entity_type_name":"Recorded At","id":1098261,"resource_url":"https://api.discogs.com/labels/1098261","thumbnail_url":"https://i.discogs.com/1rGQccvkqZph6b5JU7fVrUF4YRmM5QqZUb9wVw9ccP0/rs:fit/g:sm/q:90/h:272/w:559/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwOTgy/NjEtMTY0NzgzNzI1/Ny0yMzc5LmpwZWc.jpeg"},{"name":"Criteria Recording Studios","catno":"","entity_type":"23","entity_type_name":"Recorded At","id":269412,"resource_url":"https://api.discogs.com/labels/269412","thumbnail_url":"https://i.discogs.com/mXg2wEwOwICm3wjhw9qGdCoPtqOiXznmRWLfgWoDn2c/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2OTQx/Mi0xNjIzOTE2OTI1/LTg2ODQuanBlZw.jpeg"},{"name":"Davlen Sound Studios","catno":"","entity_type":"23","entity_type_name":"Recorded At","id":267075,"resource_url":"https://api.discogs.com/labels/267075","thumbnail_url":"https://i.discogs.com/jtwQc4yNLcoSzeinajF0oDCr3EXUKarWZnYaYYmXitY/rs:fit/g:sm/q:90/h:75/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NzA3/NS0xMzM5MDM4MzY4/LTg0NzAuanBlZw.jpeg"},{"name":"Zellerbach Auditorium","catno":"","entity_type":"23","entity_type_name":"Recorded At","id":288353,"resource_url":"https://api.discogs.com/labels/288353","thumbnail_url":"https://i.discogs.com/pVejagwAg6lKUymlHBUDfq_YJsp5qOJNmpeJfKdt9OI/rs:fit/g:sm/q:90/h:425/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4ODM1/My0xMzIzOTA4MzI3/LmpwZWc.jpeg"},{"name":"Sound City Studios","catno":"","entity_type":"27","entity_type_name":"Mixed At","id":269124,"resource_url":"https://api.discogs.com/labels/269124","thumbnail_url":"https://i.discogs.com/6k-qVBU86Q3AA4offspXEun5mCwAHCqeb0t-jpTJKBs/rs:fit/g:sm/q:90/h:181/w:180/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2OTEy/NC0xMzE2NDI1Mzgx/LmpwZWc.jpeg"},{"name":"Record Plant, Los Angeles","catno":"","entity_type":"27","entity_type_name":"Mixed At","id":304319,"resource_url":"https://api.discogs.com/labels/304319","thumbnail_url":"https://i.discogs.com/LLydeqd2WB6jXG6OABBkFMMrbbqIdDVIpSzaaYGD1qY/rs:fit/g:sm/q:90/h:252/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNDMx/OS0xNjQ1MjMzMjE0/LTkxODcuanBlZw.jpeg"},{"name":"RCA Records Pressing Plant, Indianapolis","catno":"","entity_type":"17","entity_type_name":"Pressed By","id":406973,"resource_url":"https://api.discogs.com/labels/406973","thumbnail_url":"https://i.discogs.com/p_Qla4SdKYhhQnjY9s-VoLNzHOitiwfDGxLvhjBaBX0/rs:fit/g:sm/q:90/h:294/w:288/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwNjk3/My0xNDY0MDU5OTcz/LTk3MDMuanBlZw.jpeg"},{"name":"Gentoo Music, Inc.","catno":"","entity_type":"21","entity_type_name":"Published By","id":297024,"resource_url":"https://api.discogs.com/labels/297024"},{"name":"Now Sounds Music","catno":"","entity_type":"21","entity_type_name":"Published By","id":313002,"resource_url":"https://api.discogs.com/labels/313002","thumbnail_url":"https://i.discogs.com/zytnUnAr5pNwSPDxjdR5hCeNi7Nl72z178gxcB2HRvA/rs:fit/g:sm/q:90/h:134/w:502/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMzAw/Mi0xNjYzOTgyMDg0/LTg4NzcuanBlZw.jpeg"},{"name":"Welsh Witch Music","catno":"","entity_type":"21","entity_type_name":"Published By","id":290825,"resource_url":"https://api.discogs.com/labels/290825","thumbnail_url":"https://i.discogs.com/-JnmrUJBB4A0Mt9TK2ekkEXHpmXe6W99xuYjRmI2E0c/rs:fit/g:sm/q:90/h:85/w:162/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5MDgy/NS0xNjU5MzkzMTY4/LTY3NjYuanBlZw.jpeg"},{"name":"Screen Gems-EMI Music Inc.","catno":"","entity_type":"21","entity_type_name":"Published By","id":271521,"resource_url":"https://api.discogs.com/labels/271521","thumbnail_url":"https://i.discogs.com/oNcSzXGcjlTNaA0PT09jqCMMUDwVRrFKPy15tBKIROo/rs:fit/g:sm/q:90/h:45/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3MTUy/MS0xNzMxNjcwOTgz/LTQ0NjUuanBlZw.jpeg"},{"name":"RCA Music Service","catno":"R-124025","entity_type":"10","entity_type_name":"Manufactured By","id":112766,"resource_url":"https://api.discogs.com/labels/112766","thumbnail_url":"https://i.discogs.com/o8kT05drtrBcMAKKzD3MqWl3eKNztYSw7C0UPW9r9u8/rs:fit/g:sm/q:90/h:580/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExMjc2/Ni0xNjE3MjExNDMz/LTM2MzguanBlZw.jpeg"}],"formats":[{"name":"Vinyl","qty":"1","descriptions":["LP","Album","Club Edition","Stereo"],"text":"RCA"}],"data_quality":"Needs Vote","community":{"have":2118,"want":1510,"rating":{"count":143,"average":4.54},"submitter":{"username":"Diognes_The_Fox","resource_url":"https://api.discogs.com/users/Diognes_The_Fox"},"contributors":[{"username":"Diognes_The_Fox","resource_url":"https://api.discogs.com/users/Diognes_The_Fox"},{"username":"THX1138X","resource_url":"https://api.discogs.com/users/THX1138X"},{"username":"Chapp33.3","resource_url":"https://api.discogs.com/users/Chapp33.3"},{"username":"TwinHook","resource_url":"https://api.discogs.com/users/TwinHook"},{"username":"allvinyl2","resource_url":"https://api.discogs.com/users/allvinyl2"},{"username":"summersteps","resource_url":"https://api.discogs.com/users/summersteps"},{"username":"GeoffTrowbridge","resource_url":"https://api.discogs.com/users/GeoffTrowbridge"},{"username":"wordboy","resource_url":"https://api.discogs.com/users/wordboy"},{"username":"Dr_gumbercules","resource_url":"https://api.discogs.com/users/Dr_gumbercules"},{"username":"Drmrsdad","resource_url":"https://api.discogs.com/users/Drmrsdad"},{"username":"Pacheku71","resource_url":"https://api.discogs.com/users/Pacheku71"}],"data_quality":"Needs Vote","status":"Accepted"},"format_quantity":1,"date_added":"2011-09-04T06:46:15-07:00","date_changed":"2025-01-28T15:07:18-08:00","num_for_sale":7,"lowest_price":18,"master_id":38722,"master_url":"https://api.discogs.com/masters/38722","title":"Rumours","country":"US","released":"1977","notes":"Issued with 11\" x 22\" foldout lyric/credit/photo insert. Textured cover.\n\n\n","released_formatted":"1977","identifiers":[{"type":"Matrix / Runout","value":"R-124025-A","description":"Label side A"},{"type":"Matrix / Runout","value":"R-124025-B","description":"Label side B"},{"type":"Matrix / Runout","value":"R-124025A-1 I A3B","description":"Runout Side A, Etched "},{"type":"Matrix / Runout","value":"R-124025B-1 I A2H","description":"Runout Side B, Etched "},{"type":"Matrix / Runout","value":"R-124025A-2 0-1 I A1","description":"Runout side A, var. 2, etched exc. I A1 stamped"},{"type":"Matrix / Runout","value":"R-124025B-1 0-1 I A1","description":"Runout side A, var. 2, etched exc. I A1 stamped"},{"type":"Pressing Plant ID","value":"I"},{"type":"Price Code","value":"0798","description":"Spine"},{"type":"Rights Society","value":"BMI"},{"type":"Matrix / Runout","value":"R-124025A-1 I A1G","description":"Runout Side A, Variant 3, Etched"},{"type":"Matrix / Runout","value":"R-124025B-1 I A2K","description":"Runout Side B, Variant 3, Etched"},{"type":"Matrix / Runout","value":"R-124025A-1 I A4F","description":"Runout Side A, Variant 4, Etched"},{"type":"Matrix / Runout","value":"R-124025B-1 I A1J","description":"Runout Side B, Variant 4, Etched"},{"type":"Matrix / Runout","value":"R-124025A-1 I A1G","description":"Runout Side A, Variant 5, Etched"},{"type":"Matrix / Runout","value":"R-124025B-1 I A2J","description":"Runout Side B, Variant 5, Etched"}],"videos":[{"uri":"https://www.youtube.com/watch?v=kBYHwH1Vb-c","title":"Fleetwood Mac - The Chain (Official Music Video) [HD]","description":"Fleetwood Mac perform \"The Chain\" live at Warner Bros. Studios in Burbank, CA in May 1997 -  remastered in HD.\n\nSubscribe to the channel! https://fm.lnk.to/YTS\n\nWatch all the Fleetwood Mac videos https://fm.lnk.to/GHP\n\nStay in touch with Fleetwood Mac...\n","duration":295,"embed":true},{"uri":"https://www.youtube.com/watch?v=-uFU79MGj00","title":"Fleetwood Mac - Rumours [Full Album]","description":"Fleetwood Mac - Rumours [Full Album]\n\n🔔 Subscribe to Warner Vault’s channel: https://bit.ly/4abQfXK\n\nTrack List:\n\n00:00 Second Hand News \n02:48 Dreams \n07:07 Never Going Back Again \n09:11 Don't Stop \n12:25 Go Your Own Way \n16:09 Silver Springs \n20:42 The ","duration":0,"embed":true}],"genres":["Rock"],"styles":["Pop Rock"],"tracklist":[{"position":"A1","type_":"track","title":"Second Hand News","extraartists":[{"name":"Lindsey Buckingham","anv":"","join":"","role":"Written-By","tracks":"","id":264436,"resource_url":"https://api.discogs.com/artists/264436"}],"duration":"2:43"},{"position":"A2","type_":"track","title":"Dreams","extraartists":[{"name":"Stevie Nicks","anv":"","join":"","role":"Written-By","tracks":"","id":13735,"resource_url":"https://api.discogs.com/artists/13735"}],"duration":"4:14"},{"position":"A3","type_":"track","title":"Never Going Back Again","extraartists":[{"name":"Lindsey Buckingham","anv":"","join":"","role":"Written-By","tracks":"","id":264436,"resource_url":"https://api.discogs.com/artists/264436"}],"duration":"2:02"},{"position":"A4","type_":"track","title":"Don't Stop","extraartists":[{"name":"Christine McVie","anv":"","join":"","role":"Written-By","tracks":"","id":205020,"resource_url":"https://api.discogs.com/artists/205020"}],"duration":"3:11"},{"position":"A5","type_":"track","title":"Go Your Own Way","extraartists":[{"name":"Lindsey Buckingham","anv":"","join":"","role":"Written-By","tracks":"","id":264436,"resource_url":"https://api.discogs.com/artists/264436"}],"duration":"3:38"},{"position":"A6","type_":"track","title":"Songbird","extraartists":[{"name":"Christine McVie","anv":"","join":"","role":"Written-By","tracks":"","id":205020,"resource_url":"https://api.discogs.com/artists/205020"}],"duration":"3:20"},{"position":"B1","type_":"track","title":"The Chain","extraartists":[{"name":"Christine McVie","anv":"C. McVie","join":"","role":"Written-By","tracks":"","id":205020,"resource_url":"https://api.discogs.com/artists/205020"},{"name":"John McVie","anv":"J. McVie","join":"","role":"Written-By","tracks":"","id":273840,"resource_url":"https://api.discogs.com/artists/273840"},{"name":"Lindsey Buckingham","anv":"L. Buckingham","join":"","role":"Written-By","tracks":"","id":264436,"resource_url":"https://api.discogs.com/artists/264436"},{"name":"Mick Fleetwood","anv":"M. Fleetwood","join":"","role":"Written-By","tracks":"","id":273841,"resource_url":"https://api.discogs.com/artists/273841"},{"name":"Stevie Nicks","anv":"S. Nicks","join":"","role":"Written-By","tracks":"","id":13735,"resource_url":"https://api.discogs.com/artists/13735"}],"duration":"4:28"},{"position":"B2","type_":"track","title":"You Make Loving Fun","extraartists":[{"name":"Christine McVie","anv":"","join":"","role":"Written-By","tracks":"","id":205020,"resource_url":"https://api.discogs.com/artists/205020"}],"duration":"3:31"},{"position":"B3","type_":"track","title":"I Don't Want To Know","extraartists":[{"name":"Stevie Nicks","anv":"","join":"","role":"Written-By","tracks":"","id":13735,"resource_url":"https://api.discogs.com/artists/13735"}],"duration":"3:11"},{"position":"B4","type_":"track","title":"Oh Daddy","extraartists":[{"name":"Christine McVie","anv":"","join":"","role":"Written-By","tracks":"","id":205020,"resource_url":"https://api.discogs.com/artists/205020"}],"duration":"3:54"},{"position":"B5","type_":"track","title":"Gold Dust Woman","extraartists":[{"name":"Stevie Nicks","anv":"","join":"","role":"Written-By","tracks":"","id":13735,"resource_url":"https://api.discogs.com/artists/13735"}],"duration":"4:51"}],"extraartists":[{"name":"John McVie","anv":"","join":"","role":"Bass","tracks":"","id":273840,"resource_url":"https://api.discogs.com/artists/273840"},{"name":"Jeff Jacobs","anv":"","join":"","role":"Crew [Studio Crew]","tracks":"","id":273589,"resource_url":"https://api.discogs.com/artists/273589"},{"name":"Ray Lindsey","anv":"","join":"","role":"Crew [Studio Crew]","tracks":"","id":338813,"resource_url":"https://api.discogs.com/artists/338813"},{"name":"Rhyno","anv":"","join":"","role":"Crew [Studio Crew]","tracks":"","id":1401502,"resource_url":"https://api.discogs.com/artists/1401502"},{"name":"Desmond Strobel","anv":"","join":"","role":"Design [Album]","tracks":"","id":441677,"resource_url":"https://api.discogs.com/artists/441677"},{"name":"Mick Fleetwood","anv":"","join":"","role":"Drums, Percussion","tracks":"","id":273841,"resource_url":"https://api.discogs.com/artists/273841"},{"name":"Chris Morris (2)","anv":"Cris Morris","join":"","role":"Engineer [Assistant]","tracks":"","id":338783,"resource_url":"https://api.discogs.com/artists/338783"},{"name":"Ken Caillat","anv":"","join":"","role":"Engineer, Co-producer [With]","tracks":"","id":257502,"resource_url":"https://api.discogs.com/artists/257502"},{"name":"Richard Dashut","anv":"","join":"","role":"Engineer, Co-producer [With]","tracks":"","id":257503,"resource_url":"https://api.discogs.com/artists/257503"},{"name":"Lindsey Buckingham","anv":"","join":"","role":"Guitar, Vocals","tracks":"","id":264436,"resource_url":"https://api.discogs.com/artists/264436"},{"name":"Christine McVie","anv":"","join":"","role":"Keyboards, Synthesizer, Vocals","tracks":"","id":205020,"resource_url":"https://api.discogs.com/artists/205020"},{"name":"Seedy Management","anv":"","join":"","role":"Management","tracks":"","id":1806597,"resource_url":"https://api.discogs.com/artists/1806597"},{"name":"Ken Perry","anv":"","join":"","role":"Mastered By [KP in runouts]","tracks":"","id":368321,"resource_url":"https://api.discogs.com/artists/368321"},{"name":"Herbert Wheeler Worthington III","anv":"Herbert Worthington","join":"","role":"Photography By, Design Concept","tracks":"","id":2023937,"resource_url":"https://api.discogs.com/artists/2023937"},{"name":"Fleetwood Mac","anv":"","join":"","role":"Producer, Design Concept","tracks":"","id":47333,"resource_url":"https://api.discogs.com/artists/47333"},{"name":"Larry Vigon","anv":"","join":"","role":"Typography [Hand Lettering]","tracks":"","id":450261,"resource_url":"https://api.discogs.com/artists/450261"},{"name":"Stevie Nicks","anv":"","join":"","role":"Vocals","tracks":"","id":13735,"resource_url":"https://api.discogs.com/artists/13735"}],"images":[{"type":"primary","uri":"https://i.discogs.com/i6dx4hbonWBsRpGWfy0ZvqJkakzUpJ_Abfc821RaXag/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTMxNTE0NDQw/My5qcGVn.jpeg","resource_url":"https://i.discogs.com/i6dx4hbonWBsRpGWfy0ZvqJkakzUpJ_Abfc821RaXag/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTMxNTE0NDQw/My5qcGVn.jpeg","uri150":"https://i.discogs.com/pDSEl1xHJikD8yotjnqMrNJVFYDuYUI2oMvuEkSLcwk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTMxNTE0NDQw/My5qcGVn.jpeg","width":600,"height":597},{"type":"secondary","uri":"https://i.discogs.com/CBBsi24GkEtwKNJdRT2GJdg54dI28WBvc8gNpi33IxU/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0zNDU3LmpwZWc.jpeg","resource_url":"https://i.discogs.com/CBBsi24GkEtwKNJdRT2GJdg54dI28WBvc8gNpi33IxU/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0zNDU3LmpwZWc.jpeg","uri150":"https://i.discogs.com/snCVfKgZBeCivxKCZruNi5S15ISFWL7_mxoqqO553Kw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0zNDU3LmpwZWc.jpeg","width":600,"height":582},{"type":"secondary","uri":"https://i.discogs.com/ac1hDrv9qd6q6TBWZ6ewQ0U8BQtsEqGPVyTv5-TCxAE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTMxNTE0Mzk2/Ni5qcGVn.jpeg","resource_url":"https://i.discogs.com/ac1hDrv9qd6q6TBWZ6ewQ0U8BQtsEqGPVyTv5-TCxAE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTMxNTE0Mzk2/Ni5qcGVn.jpeg","uri150":"https://i.discogs.com/2015R6m1iW4HHJnTz-0thZrIQtTMucm7QaucVByRXVc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTMxNTE0Mzk2/Ni5qcGVn.jpeg","width":600,"height":595},{"type":"secondary","uri":"https://i.discogs.com/f97BMAs7uyIiXVRFAqRmhYFA8OQYuaVuBrS0qRbrb4g/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0xODQ2LmpwZWc.jpeg","resource_url":"https://i.discogs.com/f97BMAs7uyIiXVRFAqRmhYFA8OQYuaVuBrS0qRbrb4g/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0xODQ2LmpwZWc.jpeg","uri150":"https://i.discogs.com/qkIjgSTo51nxjc_MmCaoZpTriNlTLBDQRrBBN0R87Kc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0xODQ2LmpwZWc.jpeg","width":600,"height":594},{"type":"secondary","uri":"https://i.discogs.com/LvmAJpFS_bSGjlsVcH268dDNeW4SKqodgolFOvtdcHY/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0zMDk5LmpwZWc.jpeg","resource_url":"https://i.discogs.com/LvmAJpFS_bSGjlsVcH268dDNeW4SKqodgolFOvtdcHY/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0zMDk5LmpwZWc.jpeg","uri150":"https://i.discogs.com/Sz5X6GlIOQeoTLy1MScZnGh0qIsDYcBK_B5ehvMWLdw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0zMDk5LmpwZWc.jpeg","width":600,"height":450}],"thumb":"https://i.discogs.com/pDSEl1xHJikD8yotjnqMrNJVFYDuYUI2oMvuEkSLcwk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTMxNTE0NDQw/My5qcGVn.jpeg","estimated_weight":230,"blocked_from_sale":false,"is_offensive":false},"fetched_at":1797497963410}
+{
+    "value": {
+        "id": 3087794,
+        "status": "Accepted",
+        "year": 1977,
+        "resource_url": "https://api.discogs.com/releases/3087794",
+        "uri": "https://www.discogs.com/release/3087794-Fleetwood-Mac-Rumours",
+        "artists": [
+            {
+                "name": "Fleetwood Mac",
+                "anv": "",
+                "join": "",
+                "role": "",
+                "tracks": "",
+                "id": 47333,
+                "resource_url": "https://api.discogs.com/artists/47333",
+                "thumbnail_url": "https://i.discogs.com/mFpLK1pH2AmmXuZiuoU81KfXGqyvlOosOTGUxPcnQRM/rs:fit/g:sm/q:90/h:600/w:498/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTQ3MzMz/LTE1NjY1NjE1NDkt/MzM1NS5qcGVn.jpeg"
+            }
+        ],
+        "artists_sort": "Fleetwood Mac",
+        "labels": [
+            {
+                "name": "Warner Bros. Records",
+                "catno": "BSK 3010",
+                "entity_type": "1",
+                "entity_type_name": "Label",
+                "id": 1000,
+                "resource_url": "https://api.discogs.com/labels/1000",
+                "thumbnail_url": "https://i.discogs.com/GO-baqlieZvkZypxRJOHC9sgGPzAinoiWBc7_LwuZ10/rs:fit/g:sm/q:90/h:358/w:380/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwMDAt/MTY0NDg3NDIwMS01/ODI0LmpwZWc.jpeg"
+            }
+        ],
+        "series": [],
+        "companies": [
+            {
+                "name": "Warner Bros. Records Inc.",
+                "catno": "",
+                "entity_type": "14",
+                "entity_type_name": "Copyright (c)",
+                "id": 90718,
+                "resource_url": "https://api.discogs.com/labels/90718",
+                "thumbnail_url": "https://i.discogs.com/0p_FtS_A52grt0La9_L96khb4zeprvXbonLRFPgm9nk/rs:fit/g:sm/q:90/h:107/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNzE4/LTE3NzYzNDQzMjEt/MTI2MS5qcGVn.jpeg"
+            },
+            {
+                "name": "Warner Bros. Records Inc.",
+                "catno": "",
+                "entity_type": "13",
+                "entity_type_name": "Phonographic Copyright (p)",
+                "id": 90718,
+                "resource_url": "https://api.discogs.com/labels/90718",
+                "thumbnail_url": "https://i.discogs.com/0p_FtS_A52grt0La9_L96khb4zeprvXbonLRFPgm9nk/rs:fit/g:sm/q:90/h:107/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTkwNzE4/LTE3NzYzNDQzMjEt/MTI2MS5qcGVn.jpeg"
+            },
+            {
+                "name": "Record Plant, Sausalito",
+                "catno": "",
+                "entity_type": "23",
+                "entity_type_name": "Recorded At",
+                "id": 304325,
+                "resource_url": "https://api.discogs.com/labels/304325",
+                "thumbnail_url": "https://i.discogs.com/QXh8YXz_LxZ_xChVOrqoiQvqWpUHiLCbgfFeiRdZf6o/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNDMy/NS0xMzU4MDQxNzM2/LTcyOTguanBlZw.jpeg"
+            },
+            {
+                "name": "Record Plant, Los Angeles",
+                "catno": "",
+                "entity_type": "23",
+                "entity_type_name": "Recorded At",
+                "id": 304319,
+                "resource_url": "https://api.discogs.com/labels/304319",
+                "thumbnail_url": "https://i.discogs.com/LLydeqd2WB6jXG6OABBkFMMrbbqIdDVIpSzaaYGD1qY/rs:fit/g:sm/q:90/h:252/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNDMx/OS0xNjQ1MjMzMjE0/LTkxODcuanBlZw.jpeg"
+            },
+            {
+                "name": "Wally Heider Recording Studio, Los Angeles",
+                "catno": "",
+                "entity_type": "23",
+                "entity_type_name": "Recorded At",
+                "id": 1098261,
+                "resource_url": "https://api.discogs.com/labels/1098261",
+                "thumbnail_url": "https://i.discogs.com/1rGQccvkqZph6b5JU7fVrUF4YRmM5QqZUb9wVw9ccP0/rs:fit/g:sm/q:90/h:272/w:559/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTEwOTgy/NjEtMTY0NzgzNzI1/Ny0yMzc5LmpwZWc.jpeg"
+            },
+            {
+                "name": "Criteria Recording Studios",
+                "catno": "",
+                "entity_type": "23",
+                "entity_type_name": "Recorded At",
+                "id": 269412,
+                "resource_url": "https://api.discogs.com/labels/269412",
+                "thumbnail_url": "https://i.discogs.com/mXg2wEwOwICm3wjhw9qGdCoPtqOiXznmRWLfgWoDn2c/rs:fit/g:sm/q:90/h:400/w:400/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2OTQx/Mi0xNjIzOTE2OTI1/LTg2ODQuanBlZw.jpeg"
+            },
+            {
+                "name": "Davlen Sound Studios",
+                "catno": "",
+                "entity_type": "23",
+                "entity_type_name": "Recorded At",
+                "id": 267075,
+                "resource_url": "https://api.discogs.com/labels/267075",
+                "thumbnail_url": "https://i.discogs.com/jtwQc4yNLcoSzeinajF0oDCr3EXUKarWZnYaYYmXitY/rs:fit/g:sm/q:90/h:75/w:583/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2NzA3/NS0xMzM5MDM4MzY4/LTg0NzAuanBlZw.jpeg"
+            },
+            {
+                "name": "Zellerbach Auditorium",
+                "catno": "",
+                "entity_type": "23",
+                "entity_type_name": "Recorded At",
+                "id": 288353,
+                "resource_url": "https://api.discogs.com/labels/288353",
+                "thumbnail_url": "https://i.discogs.com/pVejagwAg6lKUymlHBUDfq_YJsp5qOJNmpeJfKdt9OI/rs:fit/g:sm/q:90/h:425/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI4ODM1/My0xMzIzOTA4MzI3/LmpwZWc.jpeg"
+            },
+            {
+                "name": "Sound City Studios",
+                "catno": "",
+                "entity_type": "27",
+                "entity_type_name": "Mixed At",
+                "id": 269124,
+                "resource_url": "https://api.discogs.com/labels/269124",
+                "thumbnail_url": "https://i.discogs.com/6k-qVBU86Q3AA4offspXEun5mCwAHCqeb0t-jpTJKBs/rs:fit/g:sm/q:90/h:181/w:180/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI2OTEy/NC0xMzE2NDI1Mzgx/LmpwZWc.jpeg"
+            },
+            {
+                "name": "Record Plant, Los Angeles",
+                "catno": "",
+                "entity_type": "27",
+                "entity_type_name": "Mixed At",
+                "id": 304319,
+                "resource_url": "https://api.discogs.com/labels/304319",
+                "thumbnail_url": "https://i.discogs.com/LLydeqd2WB6jXG6OABBkFMMrbbqIdDVIpSzaaYGD1qY/rs:fit/g:sm/q:90/h:252/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMwNDMx/OS0xNjQ1MjMzMjE0/LTkxODcuanBlZw.jpeg"
+            },
+            {
+                "name": "RCA Records Pressing Plant, Indianapolis",
+                "catno": "",
+                "entity_type": "17",
+                "entity_type_name": "Pressed By",
+                "id": 406973,
+                "resource_url": "https://api.discogs.com/labels/406973",
+                "thumbnail_url": "https://i.discogs.com/p_Qla4SdKYhhQnjY9s-VoLNzHOitiwfDGxLvhjBaBX0/rs:fit/g:sm/q:90/h:294/w:288/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTQwNjk3/My0xNDY0MDU5OTcz/LTk3MDMuanBlZw.jpeg"
+            },
+            {
+                "name": "Gentoo Music, Inc.",
+                "catno": "",
+                "entity_type": "21",
+                "entity_type_name": "Published By",
+                "id": 297024,
+                "resource_url": "https://api.discogs.com/labels/297024"
+            },
+            {
+                "name": "Now Sounds Music",
+                "catno": "",
+                "entity_type": "21",
+                "entity_type_name": "Published By",
+                "id": 313002,
+                "resource_url": "https://api.discogs.com/labels/313002",
+                "thumbnail_url": "https://i.discogs.com/zytnUnAr5pNwSPDxjdR5hCeNi7Nl72z178gxcB2HRvA/rs:fit/g:sm/q:90/h:134/w:502/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTMxMzAw/Mi0xNjYzOTgyMDg0/LTg4NzcuanBlZw.jpeg"
+            },
+            {
+                "name": "Welsh Witch Music",
+                "catno": "",
+                "entity_type": "21",
+                "entity_type_name": "Published By",
+                "id": 290825,
+                "resource_url": "https://api.discogs.com/labels/290825",
+                "thumbnail_url": "https://i.discogs.com/-JnmrUJBB4A0Mt9TK2ekkEXHpmXe6W99xuYjRmI2E0c/rs:fit/g:sm/q:90/h:85/w:162/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI5MDgy/NS0xNjU5MzkzMTY4/LTY3NjYuanBlZw.jpeg"
+            },
+            {
+                "name": "Screen Gems-EMI Music Inc.",
+                "catno": "",
+                "entity_type": "21",
+                "entity_type_name": "Published By",
+                "id": 271521,
+                "resource_url": "https://api.discogs.com/labels/271521",
+                "thumbnail_url": "https://i.discogs.com/oNcSzXGcjlTNaA0PT09jqCMMUDwVRrFKPy15tBKIROo/rs:fit/g:sm/q:90/h:45/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTI3MTUy/MS0xNzMxNjcwOTgz/LTQ0NjUuanBlZw.jpeg"
+            },
+            {
+                "name": "RCA Music Service",
+                "catno": "R-124025",
+                "entity_type": "10",
+                "entity_type_name": "Manufactured By",
+                "id": 112766,
+                "resource_url": "https://api.discogs.com/labels/112766",
+                "thumbnail_url": "https://i.discogs.com/o8kT05drtrBcMAKKzD3MqWl3eKNztYSw7C0UPW9r9u8/rs:fit/g:sm/q:90/h:580/w:580/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9MLTExMjc2/Ni0xNjE3MjExNDMz/LTM2MzguanBlZw.jpeg"
+            }
+        ],
+        "formats": [
+            {
+                "name": "Vinyl",
+                "qty": "1",
+                "descriptions": ["LP", "Album", "Club Edition", "Stereo"],
+                "text": "RCA"
+            }
+        ],
+        "data_quality": "Needs Vote",
+        "community": {
+            "have": 2118,
+            "want": 1510,
+            "rating": { "count": 143, "average": 4.54 },
+            "submitter": {
+                "username": "Diognes_The_Fox",
+                "resource_url": "https://api.discogs.com/users/Diognes_The_Fox"
+            },
+            "contributors": [
+                {
+                    "username": "Diognes_The_Fox",
+                    "resource_url": "https://api.discogs.com/users/Diognes_The_Fox"
+                },
+                {
+                    "username": "THX1138X",
+                    "resource_url": "https://api.discogs.com/users/THX1138X"
+                },
+                {
+                    "username": "Chapp33.3",
+                    "resource_url": "https://api.discogs.com/users/Chapp33.3"
+                },
+                {
+                    "username": "TwinHook",
+                    "resource_url": "https://api.discogs.com/users/TwinHook"
+                },
+                {
+                    "username": "allvinyl2",
+                    "resource_url": "https://api.discogs.com/users/allvinyl2"
+                },
+                {
+                    "username": "summersteps",
+                    "resource_url": "https://api.discogs.com/users/summersteps"
+                },
+                {
+                    "username": "GeoffTrowbridge",
+                    "resource_url": "https://api.discogs.com/users/GeoffTrowbridge"
+                },
+                { "username": "wordboy", "resource_url": "https://api.discogs.com/users/wordboy" },
+                {
+                    "username": "Dr_gumbercules",
+                    "resource_url": "https://api.discogs.com/users/Dr_gumbercules"
+                },
+                {
+                    "username": "Drmrsdad",
+                    "resource_url": "https://api.discogs.com/users/Drmrsdad"
+                },
+                {
+                    "username": "Pacheku71",
+                    "resource_url": "https://api.discogs.com/users/Pacheku71"
+                }
+            ],
+            "data_quality": "Needs Vote",
+            "status": "Accepted"
+        },
+        "format_quantity": 1,
+        "date_added": "2011-09-04T06:46:15-07:00",
+        "date_changed": "2025-01-28T15:07:18-08:00",
+        "num_for_sale": 7,
+        "lowest_price": 18,
+        "master_id": 38722,
+        "master_url": "https://api.discogs.com/masters/38722",
+        "title": "Rumours",
+        "country": "US",
+        "released": "1977",
+        "notes": "Issued with 11\" x 22\" foldout lyric/credit/photo insert. Textured cover.\n\n\n",
+        "released_formatted": "1977",
+        "identifiers": [
+            { "type": "Matrix / Runout", "value": "R-124025-A", "description": "Label side A" },
+            { "type": "Matrix / Runout", "value": "R-124025-B", "description": "Label side B" },
+            {
+                "type": "Matrix / Runout",
+                "value": "R-124025A-1 I A3B",
+                "description": "Runout Side A, Etched "
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "R-124025B-1 I A2H",
+                "description": "Runout Side B, Etched "
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "R-124025A-2 0-1 I A1",
+                "description": "Runout side A, var. 2, etched exc. I A1 stamped"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "R-124025B-1 0-1 I A1",
+                "description": "Runout side A, var. 2, etched exc. I A1 stamped"
+            },
+            { "type": "Pressing Plant ID", "value": "I" },
+            { "type": "Price Code", "value": "0798", "description": "Spine" },
+            { "type": "Rights Society", "value": "BMI" },
+            {
+                "type": "Matrix / Runout",
+                "value": "R-124025A-1 I A1G",
+                "description": "Runout Side A, Variant 3, Etched"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "R-124025B-1 I A2K",
+                "description": "Runout Side B, Variant 3, Etched"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "R-124025A-1 I A4F",
+                "description": "Runout Side A, Variant 4, Etched"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "R-124025B-1 I A1J",
+                "description": "Runout Side B, Variant 4, Etched"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "R-124025A-1 I A1G",
+                "description": "Runout Side A, Variant 5, Etched"
+            },
+            {
+                "type": "Matrix / Runout",
+                "value": "R-124025B-1 I A2J",
+                "description": "Runout Side B, Variant 5, Etched"
+            }
+        ],
+        "videos": [
+            {
+                "uri": "https://www.youtube.com/watch?v=kBYHwH1Vb-c",
+                "title": "Fleetwood Mac - The Chain (Official Music Video) [HD]",
+                "description": "Fleetwood Mac perform \"The Chain\" live at Warner Bros. Studios in Burbank, CA in May 1997 -  remastered in HD.\n\nSubscribe to the channel! https://fm.lnk.to/YTS\n\nWatch all the Fleetwood Mac videos https://fm.lnk.to/GHP\n\nStay in touch with Fleetwood Mac...\n",
+                "duration": 295,
+                "embed": true
+            },
+            {
+                "uri": "https://www.youtube.com/watch?v=-uFU79MGj00",
+                "title": "Fleetwood Mac - Rumours [Full Album]",
+                "description": "Fleetwood Mac - Rumours [Full Album]\n\n🔔 Subscribe to Warner Vault’s channel: https://bit.ly/4abQfXK\n\nTrack List:\n\n00:00 Second Hand News \n02:48 Dreams \n07:07 Never Going Back Again \n09:11 Don't Stop \n12:25 Go Your Own Way \n16:09 Silver Springs \n20:42 The ",
+                "duration": 0,
+                "embed": true
+            }
+        ],
+        "genres": ["Rock"],
+        "styles": ["Pop Rock"],
+        "tracklist": [
+            {
+                "position": "A1",
+                "type_": "track",
+                "title": "Second Hand News",
+                "extraartists": [
+                    {
+                        "name": "Lindsey Buckingham",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 264436,
+                        "resource_url": "https://api.discogs.com/artists/264436"
+                    }
+                ],
+                "duration": "2:43"
+            },
+            {
+                "position": "A2",
+                "type_": "track",
+                "title": "Dreams",
+                "extraartists": [
+                    {
+                        "name": "Stevie Nicks",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 13735,
+                        "resource_url": "https://api.discogs.com/artists/13735"
+                    }
+                ],
+                "duration": "4:14"
+            },
+            {
+                "position": "A3",
+                "type_": "track",
+                "title": "Never Going Back Again",
+                "extraartists": [
+                    {
+                        "name": "Lindsey Buckingham",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 264436,
+                        "resource_url": "https://api.discogs.com/artists/264436"
+                    }
+                ],
+                "duration": "2:02"
+            },
+            {
+                "position": "A4",
+                "type_": "track",
+                "title": "Don't Stop",
+                "extraartists": [
+                    {
+                        "name": "Christine McVie",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 205020,
+                        "resource_url": "https://api.discogs.com/artists/205020"
+                    }
+                ],
+                "duration": "3:11"
+            },
+            {
+                "position": "A5",
+                "type_": "track",
+                "title": "Go Your Own Way",
+                "extraartists": [
+                    {
+                        "name": "Lindsey Buckingham",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 264436,
+                        "resource_url": "https://api.discogs.com/artists/264436"
+                    }
+                ],
+                "duration": "3:38"
+            },
+            {
+                "position": "A6",
+                "type_": "track",
+                "title": "Songbird",
+                "extraartists": [
+                    {
+                        "name": "Christine McVie",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 205020,
+                        "resource_url": "https://api.discogs.com/artists/205020"
+                    }
+                ],
+                "duration": "3:20"
+            },
+            {
+                "position": "B1",
+                "type_": "track",
+                "title": "The Chain",
+                "extraartists": [
+                    {
+                        "name": "Christine McVie",
+                        "anv": "C. McVie",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 205020,
+                        "resource_url": "https://api.discogs.com/artists/205020"
+                    },
+                    {
+                        "name": "John McVie",
+                        "anv": "J. McVie",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 273840,
+                        "resource_url": "https://api.discogs.com/artists/273840"
+                    },
+                    {
+                        "name": "Lindsey Buckingham",
+                        "anv": "L. Buckingham",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 264436,
+                        "resource_url": "https://api.discogs.com/artists/264436"
+                    },
+                    {
+                        "name": "Mick Fleetwood",
+                        "anv": "M. Fleetwood",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 273841,
+                        "resource_url": "https://api.discogs.com/artists/273841"
+                    },
+                    {
+                        "name": "Stevie Nicks",
+                        "anv": "S. Nicks",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 13735,
+                        "resource_url": "https://api.discogs.com/artists/13735"
+                    }
+                ],
+                "duration": "4:28"
+            },
+            {
+                "position": "B2",
+                "type_": "track",
+                "title": "You Make Loving Fun",
+                "extraartists": [
+                    {
+                        "name": "Christine McVie",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 205020,
+                        "resource_url": "https://api.discogs.com/artists/205020"
+                    }
+                ],
+                "duration": "3:31"
+            },
+            {
+                "position": "B3",
+                "type_": "track",
+                "title": "I Don't Want To Know",
+                "extraartists": [
+                    {
+                        "name": "Stevie Nicks",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 13735,
+                        "resource_url": "https://api.discogs.com/artists/13735"
+                    }
+                ],
+                "duration": "3:11"
+            },
+            {
+                "position": "B4",
+                "type_": "track",
+                "title": "Oh Daddy",
+                "extraartists": [
+                    {
+                        "name": "Christine McVie",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 205020,
+                        "resource_url": "https://api.discogs.com/artists/205020"
+                    }
+                ],
+                "duration": "3:54"
+            },
+            {
+                "position": "B5",
+                "type_": "track",
+                "title": "Gold Dust Woman",
+                "extraartists": [
+                    {
+                        "name": "Stevie Nicks",
+                        "anv": "",
+                        "join": "",
+                        "role": "Written-By",
+                        "tracks": "",
+                        "id": 13735,
+                        "resource_url": "https://api.discogs.com/artists/13735"
+                    }
+                ],
+                "duration": "4:51"
+            }
+        ],
+        "extraartists": [
+            {
+                "name": "John McVie",
+                "anv": "",
+                "join": "",
+                "role": "Bass",
+                "tracks": "",
+                "id": 273840,
+                "resource_url": "https://api.discogs.com/artists/273840"
+            },
+            {
+                "name": "Jeff Jacobs",
+                "anv": "",
+                "join": "",
+                "role": "Crew [Studio Crew]",
+                "tracks": "",
+                "id": 273589,
+                "resource_url": "https://api.discogs.com/artists/273589"
+            },
+            {
+                "name": "Ray Lindsey",
+                "anv": "",
+                "join": "",
+                "role": "Crew [Studio Crew]",
+                "tracks": "",
+                "id": 338813,
+                "resource_url": "https://api.discogs.com/artists/338813"
+            },
+            {
+                "name": "Rhyno",
+                "anv": "",
+                "join": "",
+                "role": "Crew [Studio Crew]",
+                "tracks": "",
+                "id": 1401502,
+                "resource_url": "https://api.discogs.com/artists/1401502"
+            },
+            {
+                "name": "Desmond Strobel",
+                "anv": "",
+                "join": "",
+                "role": "Design [Album]",
+                "tracks": "",
+                "id": 441677,
+                "resource_url": "https://api.discogs.com/artists/441677"
+            },
+            {
+                "name": "Mick Fleetwood",
+                "anv": "",
+                "join": "",
+                "role": "Drums, Percussion",
+                "tracks": "",
+                "id": 273841,
+                "resource_url": "https://api.discogs.com/artists/273841"
+            },
+            {
+                "name": "Chris Morris (2)",
+                "anv": "Cris Morris",
+                "join": "",
+                "role": "Engineer [Assistant]",
+                "tracks": "",
+                "id": 338783,
+                "resource_url": "https://api.discogs.com/artists/338783"
+            },
+            {
+                "name": "Ken Caillat",
+                "anv": "",
+                "join": "",
+                "role": "Engineer, Co-producer [With]",
+                "tracks": "",
+                "id": 257502,
+                "resource_url": "https://api.discogs.com/artists/257502"
+            },
+            {
+                "name": "Richard Dashut",
+                "anv": "",
+                "join": "",
+                "role": "Engineer, Co-producer [With]",
+                "tracks": "",
+                "id": 257503,
+                "resource_url": "https://api.discogs.com/artists/257503"
+            },
+            {
+                "name": "Lindsey Buckingham",
+                "anv": "",
+                "join": "",
+                "role": "Guitar, Vocals",
+                "tracks": "",
+                "id": 264436,
+                "resource_url": "https://api.discogs.com/artists/264436"
+            },
+            {
+                "name": "Christine McVie",
+                "anv": "",
+                "join": "",
+                "role": "Keyboards, Synthesizer, Vocals",
+                "tracks": "",
+                "id": 205020,
+                "resource_url": "https://api.discogs.com/artists/205020"
+            },
+            {
+                "name": "Seedy Management",
+                "anv": "",
+                "join": "",
+                "role": "Management",
+                "tracks": "",
+                "id": 1806597,
+                "resource_url": "https://api.discogs.com/artists/1806597"
+            },
+            {
+                "name": "Ken Perry",
+                "anv": "",
+                "join": "",
+                "role": "Mastered By [KP in runouts]",
+                "tracks": "",
+                "id": 368321,
+                "resource_url": "https://api.discogs.com/artists/368321"
+            },
+            {
+                "name": "Herbert Wheeler Worthington III",
+                "anv": "Herbert Worthington",
+                "join": "",
+                "role": "Photography By, Design Concept",
+                "tracks": "",
+                "id": 2023937,
+                "resource_url": "https://api.discogs.com/artists/2023937"
+            },
+            {
+                "name": "Fleetwood Mac",
+                "anv": "",
+                "join": "",
+                "role": "Producer, Design Concept",
+                "tracks": "",
+                "id": 47333,
+                "resource_url": "https://api.discogs.com/artists/47333"
+            },
+            {
+                "name": "Larry Vigon",
+                "anv": "",
+                "join": "",
+                "role": "Typography [Hand Lettering]",
+                "tracks": "",
+                "id": 450261,
+                "resource_url": "https://api.discogs.com/artists/450261"
+            },
+            {
+                "name": "Stevie Nicks",
+                "anv": "",
+                "join": "",
+                "role": "Vocals",
+                "tracks": "",
+                "id": 13735,
+                "resource_url": "https://api.discogs.com/artists/13735"
+            }
+        ],
+        "images": [
+            {
+                "type": "primary",
+                "uri": "https://i.discogs.com/i6dx4hbonWBsRpGWfy0ZvqJkakzUpJ_Abfc821RaXag/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTMxNTE0NDQw/My5qcGVn.jpeg",
+                "resource_url": "https://i.discogs.com/i6dx4hbonWBsRpGWfy0ZvqJkakzUpJ_Abfc821RaXag/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTMxNTE0NDQw/My5qcGVn.jpeg",
+                "uri150": "https://i.discogs.com/pDSEl1xHJikD8yotjnqMrNJVFYDuYUI2oMvuEkSLcwk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTMxNTE0NDQw/My5qcGVn.jpeg",
+                "width": 600,
+                "height": 597
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/CBBsi24GkEtwKNJdRT2GJdg54dI28WBvc8gNpi33IxU/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0zNDU3LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/CBBsi24GkEtwKNJdRT2GJdg54dI28WBvc8gNpi33IxU/rs:fit/g:sm/q:90/h:582/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0zNDU3LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/snCVfKgZBeCivxKCZruNi5S15ISFWL7_mxoqqO553Kw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0zNDU3LmpwZWc.jpeg",
+                "width": 600,
+                "height": 582
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/ac1hDrv9qd6q6TBWZ6ewQ0U8BQtsEqGPVyTv5-TCxAE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTMxNTE0Mzk2/Ni5qcGVn.jpeg",
+                "resource_url": "https://i.discogs.com/ac1hDrv9qd6q6TBWZ6ewQ0U8BQtsEqGPVyTv5-TCxAE/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTMxNTE0Mzk2/Ni5qcGVn.jpeg",
+                "uri150": "https://i.discogs.com/2015R6m1iW4HHJnTz-0thZrIQtTMucm7QaucVByRXVc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTMxNTE0Mzk2/Ni5qcGVn.jpeg",
+                "width": 600,
+                "height": 595
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/f97BMAs7uyIiXVRFAqRmhYFA8OQYuaVuBrS0qRbrb4g/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0xODQ2LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/f97BMAs7uyIiXVRFAqRmhYFA8OQYuaVuBrS0qRbrb4g/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0xODQ2LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/qkIjgSTo51nxjc_MmCaoZpTriNlTLBDQRrBBN0R87Kc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0xODQ2LmpwZWc.jpeg",
+                "width": 600,
+                "height": 594
+            },
+            {
+                "type": "secondary",
+                "uri": "https://i.discogs.com/LvmAJpFS_bSGjlsVcH268dDNeW4SKqodgolFOvtdcHY/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0zMDk5LmpwZWc.jpeg",
+                "resource_url": "https://i.discogs.com/LvmAJpFS_bSGjlsVcH268dDNeW4SKqodgolFOvtdcHY/rs:fit/g:sm/q:90/h:450/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0zMDk5LmpwZWc.jpeg",
+                "uri150": "https://i.discogs.com/Sz5X6GlIOQeoTLy1MScZnGh0qIsDYcBK_B5ehvMWLdw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTU3ODA3ODYx/OC0zMDk5LmpwZWc.jpeg",
+                "width": 600,
+                "height": 450
+            }
+        ],
+        "thumb": "https://i.discogs.com/pDSEl1xHJikD8yotjnqMrNJVFYDuYUI2oMvuEkSLcwk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwODc3/OTQtMTMxNTE0NDQw/My5qcGVn.jpeg",
+        "estimated_weight": 230,
+        "blocked_from_sale": false,
+        "is_offensive": false
+    },
+    "fetched_at": 1797497963410
+}

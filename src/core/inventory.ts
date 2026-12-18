@@ -181,7 +181,7 @@ export class InventoryIndex {
                 };
                 await this.save(partialScan);
                 return partialScan;
-            }       
+            }
             return {
                 seller,
                 listings: [],
