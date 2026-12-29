@@ -1,4 +1,5 @@
 import Fastify, { type FastifyError } from "fastify";
+import cors from "@fastify/cors";
 import type { Anthropic } from "@anthropic-ai/sdk";
 import { fileURLToPath } from "node:url";
 import { readFile } from "node:fs/promises";
@@ -61,6 +62,10 @@ export function createApp(
     });
 
     app.register(searchRoutes);
+
+    app.register(cors, {
+        origin: "http://localhost:5173",
+    });
 
     app.get("/", async (_request, reply) => {
         const html = await readFile(INDEX, "utf8");
