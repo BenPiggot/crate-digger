@@ -9,6 +9,7 @@ import { DiscogsError } from "../core/discogs.js";
 import type { Client } from "@modelcontextprotocol/sdk/client";
 import type { ChatMessage } from "./llm.js";
 import { runChat } from "./chat.js";
+import { searchRoutes } from "./routes/search.js";
 
 export interface CreateAppOptions {
     crateDigger?: CrateDigger;
@@ -58,6 +59,8 @@ export function createApp(
     const app = Fastify({
         logger: true,
     });
+
+    app.register(searchRoutes);
 
     app.get("/", async (_request, reply) => {
         const html = await readFile(INDEX, "utf8");

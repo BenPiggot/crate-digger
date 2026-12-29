@@ -20,11 +20,11 @@ export async function runChat(
     let text = "";
     const convo = [...messages];
     for (let round = 0; round < 10; round++) {
-        const response = await llm?.messages.create({
+        const response = await llm.messages.create({
             model: "claude-sonnet-5-5",
             max_tokens: 1024,
             messages: convo,
-            tools: tools ?? []
+            tools: tools
         });
 
         if (response.stop_reason === "tool_use") {
