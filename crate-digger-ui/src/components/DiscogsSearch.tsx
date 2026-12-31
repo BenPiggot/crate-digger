@@ -14,12 +14,8 @@ export function DiscogsSearch() {
     type Status = "idle" | "loading" | "error" | "empty" | "results";
 
     useEffect(() => {
-        if (!debouncedQuery.length) {
-            setResults([]);
-            setError(null);
-            setLoading(false);
-            return;
-        }
+        if (!debouncedQuery.length) return;
+
         const controller = new AbortController();
         async function fetchAlbums() {
             setLoading(true);
@@ -28,10 +24,10 @@ export function DiscogsSearch() {
                 const data = await searchReleases(debouncedQuery, page, controller.signal);
                 setResults(data.items);
                 setTotal(data.total);
-            } catch (error: any) {
+            } catch (error) {
                 if (controller.signal.aborted) return; // if not a real error
                 console.error("Error fetching search results:", error);
-                setError(error.message);
+                setError("Error fetching search results");
             } finally {
                 if (!controller.signal.aborted) setLoading(false);
             }

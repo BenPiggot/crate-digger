@@ -18,3 +18,18 @@ jobs:
             - run: npm run format:check
             - run: npm test
             - run: npm run build
+    ui:
+        runs-on: ubuntu-latest
+        defaults:
+            run:
+                working-directory: crate-digger-ui
+        steps:
+            - uses: actions/checkout@v4
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: 24
+                  cache: npm
+                  cache-dependency-path: crate-digger-ui/package-lock.json
+            - run: npm ci
+            - run: npm run lint
+            - run: npm run build
