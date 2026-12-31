@@ -219,8 +219,13 @@ export class DiscogsClient {
             }
             if (resp.status === 429 && attempt < this.maxRetries) {
                 // Back off: Discogs' window is a moving 60 seconds.
-                const retryAfter = Number(resp.headers.get("Retry-After"));
-                await sleep(retryAfter > 0 ? retryAfter * 1000 : 10_000 * (attempt + 1));
+                const header = resp.headers.get("Retry-After");
+                const retryAfter = header === null ? NaN : Number(header);
+                await sleep(
+                    Number.isFinite(retryAfter) && retryAfter >= 0 ? 
+                        retryAfter * 1000 : 
+                        10_000 * (attempt + 1)
+                    );
                 continue;
             }
             if (resp.status === 404) throw new DiscogsError(`Not found on Discogs: ${path}`, 404);

@@ -14,12 +14,8 @@ export function DiscogsSearch() {
     type Status = "idle" | "loading" | "error" | "empty" | "results";
 
     useEffect(() => {
-        if (!debouncedQuery.length) {
-            setResults([] as DiscogsAlbum[]);
-            setError(null);
-            setLoading(false);
-            return;
-        }
+        if (!debouncedQuery.length) return;
+    
         const controller = new AbortController();
         async function fetchAlbums() {
             setLoading(true);
