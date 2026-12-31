@@ -15,7 +15,7 @@ export function DiscogsSearch() {
 
     useEffect(() => {
         if (!debouncedQuery.length) return;
-    
+
         const controller = new AbortController();
         async function fetchAlbums() {
             setLoading(true);
@@ -27,7 +27,7 @@ export function DiscogsSearch() {
             } catch (error: any) {
                 if (controller.signal.aborted) return; // if not a real error
                 console.error("Error fetching search results:", error);
-                setError(error.message);
+                setError("Error fetching search results");
             } finally {
                 if (!controller.signal.aborted) setLoading(false);
             }
