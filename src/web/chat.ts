@@ -1,7 +1,6 @@
 import type { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import type { Anthropic } from "@anthropic-ai/sdk";
 
-
 export interface ChatResult {
     /** The model's final text answer. */
     answer: string;
@@ -11,23 +10,22 @@ export interface ChatResult {
     stoppedEarly: boolean;
 }
 
-
 export async function runChat(
     messages: Anthropic.MessageParam[],
-    { mcp, llm, tools }: { mcp: Client; llm: Anthropic; tools: Anthropic.Tool[] }
+    { mcp, llm, tools }: { mcp: Client; llm: Anthropic; tools: Anthropic.Tool[] },
 ): Promise<ChatResult> {
     const toolCalls: ChatResult["toolCalls"] = [];
     let text = "";
     const convo = [...messages];
-    console.log(convo)
+    console.log(convo);
     for (let round = 0; round < 10; round++) {
         const response = await llm.messages.create({
             model: "claude-sonnet-5-5",
             max_tokens: 1024,
             messages: convo,
-            tools: tools
+            tools: tools,
         });
-        console.log(response)
+        console.log(response);
 
         if (response.stop_reason === "tool_use") {
             convo.push({ role: "assistant", content: response.content });
@@ -40,7 +38,7 @@ export async function runChat(
                 try {
                     const result = await mcp.callTool({
                         name: block.name,
-                        arguments: input
+                        arguments: input,
                     });
                     results.push({
                         type: "tool_result",
@@ -48,8 +46,7 @@ export async function runChat(
                         content: toToolResultContent(result.content),
                         is_error: result.isError === true,
                     });
-                }
-                catch (error) {
+                } catch (error) {
                     console.error(`Error calling tool ${block.name}:`, error);
                     results.push({
                         type: "tool_result",
@@ -58,21 +55,17 @@ export async function runChat(
                         is_error: true,
                     });
                 }
-
- 
             }
             convo.push({ role: "user", content: results });
-
-        }
-        else {
+        } else {
             text = response.content
-                .filter(block => block.type === "text")
-                .map(block => block.text)
+                .filter((block) => block.type === "text")
+                .map((block) => block.text)
                 .join("");
-            return {answer: text, toolCalls, stoppedEarly: false};
+            return { answer: text, toolCalls, stoppedEarly: false };
         }
     }
-    return {answer: text, toolCalls, stoppedEarly: true};
+    return { answer: text, toolCalls, stoppedEarly: true };
 }
 /**
  * MCP tool results use MCP content blocks; Anthropic expects its own block types.
@@ -83,6 +76,6 @@ function toToolResultContent(content: unknown): Anthropic.TextBlockParam[] {
     return content.map((item: { type?: string; text?: unknown }) =>
         item.type === "text" && typeof item.text === "string"
             ? { type: "text", text: item.text }
-            : { type: "text", text: JSON.stringify(item) }
+            : { type: "text", text: JSON.stringify(item) },
     );
 }

@@ -118,18 +118,16 @@ export function createApp(
     });
 
     app.post("/api/chat", async (request, reply) => {
-
         const { messages } = request.body as { messages: ChatMessage[] };
-        console.log(messages)
+        console.log(messages);
         if (!mcp || !llm || !tools) {
             return reply.status(503).send({ detail: "Chat is not configured on this server." });
         }
         try {
             const answer = await runChat(messages, { mcp, llm, tools });
-            return reply.send({ answer })
-        }
-        catch(e) {
-            console.log(e)
+            return reply.send({ answer });
+        } catch (e) {
+            console.log(e);
         }
     });
 

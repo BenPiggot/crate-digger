@@ -54,7 +54,7 @@ interface RawSearchResult {
     format?: string[];
     thumb?: string;
 }
-    
+
 interface RawPagination {
     page?: number;
     pages?: number;
@@ -220,9 +220,7 @@ export class DiscogsClient {
             if (resp.status === 429 && attempt < this.maxRetries) {
                 // Back off: Discogs' window is a moving 60 seconds.
                 const retryAfter = Number(resp.headers.get("Retry-After"));
-                await sleep(
-                    retryAfter > 0 ? retryAfter * 1000 : 10_000 * (attempt + 1),
-                );
+                await sleep(retryAfter > 0 ? retryAfter * 1000 : 10_000 * (attempt + 1));
                 continue;
             }
             if (resp.status === 404) throw new DiscogsError(`Not found on Discogs: ${path}`, 404);
@@ -253,11 +251,14 @@ export class DiscogsClient {
             barcode: barcode || undefined,
             format: format || undefined,
         });
-        return (data.results ?? []).map((r) => (toReleaseSearchResult(r)));
+        return (data.results ?? []).map((r) => toReleaseSearchResult(r));
     }
 
-    async searchPage(q: string, page = 1, limit = 10): 
-        Promise<{ items: ReleaseSearchResult[], total: number, page: number, limit: number }> {
+    async searchPage(
+        q: string,
+        page = 1,
+        limit = 10,
+    ): Promise<{ items: ReleaseSearchResult[]; total: number; page: number; limit: number }> {
         if (!this.token)
             throw new DiscogsError("Searching Discogs requires DISCOGS_TOKEN to be set.");
 
@@ -267,15 +268,15 @@ export class DiscogsClient {
             q: q || undefined,
             format: "Vinyl",
             page,
-        })
-        if (data.pagination?.items === undefined) 
+        });
+        if (data.pagination?.items === undefined)
             throw new DiscogsError("Discogs response has no pagination.");
-        const items = (data.results ?? []).map((r) => (toReleaseSearchResult(r)));
-        return { 
-            items, 
-            total: data.pagination.items, 
-            page, 
-            limit 
+        const items = (data.results ?? []).map((r) => toReleaseSearchResult(r));
+        return {
+            items,
+            total: data.pagination.items,
+            page,
+            limit,
         };
     }
 

@@ -10,7 +10,7 @@ export async function connectMcp(): Promise<Client> {
     // The same server Claude Desktop uses, connected to one end instead of stdio.
     const server = createServer();
     await server.connect(serverTransport);
-    
+
     // The client on the other end. The name identifies it to the server, like Claude Desktop's does.
     const client = new Client({ name: "crate-digger-web", version: "1.0.0" });
     await client.connect(clientTransport);
