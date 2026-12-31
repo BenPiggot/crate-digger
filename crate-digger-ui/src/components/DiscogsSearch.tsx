@@ -15,7 +15,7 @@ export function DiscogsSearch() {
 
     useEffect(() => {
         if (!debouncedQuery.length) {
-            setResults([]);
+            setResults([] as DiscogsAlbum[]);
             setError(null);
             setLoading(false);
             return;
