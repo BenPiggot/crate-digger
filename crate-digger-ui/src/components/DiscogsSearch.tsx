@@ -24,7 +24,7 @@ export function DiscogsSearch() {
                 const data = await searchReleases(debouncedQuery, page, controller.signal);
                 setResults(data.items);
                 setTotal(data.total);
-            } catch (error: any) {
+            } catch (error) {
                 if (controller.signal.aborted) return; // if not a real error
                 console.error("Error fetching search results:", error);
                 setError("Error fetching search results");
