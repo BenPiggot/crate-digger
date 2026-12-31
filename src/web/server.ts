@@ -1,10 +1,23 @@
 import Fastify, { type FastifyError } from "fastify";
+import cors from "@fastify/cors";
+import type { Anthropic } from "@anthropic-ai/sdk";
 import { fileURLToPath } from "node:url";
 import { readFile } from "node:fs/promises";
 
 import { CrateDigger, InvalidInputError } from "../core/service.js";
 import { settingsFromEnv } from "../core/config.js";
 import { DiscogsError } from "../core/discogs.js";
+import type { Client } from "@modelcontextprotocol/sdk/client";
+import type { ChatMessage } from "./llm.js";
+import { runChat } from "./chat.js";
+import { searchRoutes } from "./routes/search.js";
+
+export interface CreateAppOptions {
+    crateDigger?: CrateDigger;
+    mcp?: Client;
+    llm?: Anthropic;
+    tools?: Anthropic.Tool[];
+}
 
 const INDEX = fileURLToPath(new URL("../../static/index.html", import.meta.url));
 
@@ -39,10 +52,19 @@ const copiesSchema = {
 };
 
 export function createApp(
+    mcp?: Client,
+    llm?: Anthropic,
+    tools?: Anthropic.Tool[],
     crateDigger = new CrateDigger(settingsFromEnv(process.env, { loadDotenv: true })),
 ) {
     const app = Fastify({
         logger: true,
+    });
+
+    app.register(searchRoutes);
+
+    app.register(cors, {
+        origin: "http://localhost:5173",
     });
 
     app.get("/", async (_request, reply) => {
@@ -93,6 +115,20 @@ export function createApp(
             maxPrice: max_price ?? null,
             withDetails: with_details ?? false,
         });
+    });
+
+    app.post("/api/chat", async (request, reply) => {
+        const { messages } = request.body as { messages: ChatMessage[] };
+        console.log(messages);
+        if (!mcp || !llm || !tools) {
+            return reply.status(503).send({ detail: "Chat is not configured on this server." });
+        }
+        try {
+            const answer = await runChat(messages, { mcp, llm, tools });
+            return reply.send({ answer });
+        } catch (e) {
+            console.log(e);
+        }
     });
 
     app.setErrorHandler<FastifyError>((error, _request, reply) => {
