@@ -4,7 +4,8 @@ import { Anthropic } from "@anthropic-ai/sdk";
 
 const mcp = await connectMcp();
 const { tools } = await mcp.listTools();
-const llm = new Anthropic();
+console.log(process.env.ANTHROPIC_API_KEY)
+const llm = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY});
 
 const llmTools = tools.map(({ name, description, inputSchema}) => ({
     name,

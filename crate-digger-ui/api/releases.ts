@@ -25,3 +25,24 @@ export async function searchReleases(q: string, page: number, signal: AbortSigna
   if (!response.ok) throw new Error(`Search returned ${response.status}`)
   return response.json()
 }
+
+export async function askMcp(message: string) {
+    const messages = [
+        {
+            role: 'user',
+            content: message
+        }
+    ]
+    const response = await fetch(
+        `${API_BASE_URL}/api/chat`, {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({messages})
+        }
+    );
+    console.log(response)
+    if (!response.ok) throw new Error(`Server failed to respond, ${response.status}`)
+    return response.json();
+}

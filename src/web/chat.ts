@@ -19,6 +19,7 @@ export async function runChat(
     const toolCalls: ChatResult["toolCalls"] = [];
     let text = "";
     const convo = [...messages];
+    console.log(convo)
     for (let round = 0; round < 10; round++) {
         const response = await llm.messages.create({
             model: "claude-sonnet-5-5",
@@ -26,6 +27,7 @@ export async function runChat(
             messages: convo,
             tools: tools
         });
+        console.log(response)
 
         if (response.stop_reason === "tool_use") {
             convo.push({ role: "assistant", content: response.content });

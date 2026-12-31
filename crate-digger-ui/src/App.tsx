@@ -1,9 +1,7 @@
 import { useState, useEffect } from 'react'
 import './App.css'
 import { searchReleases, PAGE_SIZE, type DiscogsAlbum } from '../api/releases';
-
-
-
+import { DiscogsChat } from './DiscogsChat';
 
 function App() {
     const [query, setQuery] = useState('');
@@ -114,6 +112,9 @@ function App() {
                 </div>
             </>
         }
+            <>
+                <DiscogsChat />
+            </>
         </>
     )
 }
